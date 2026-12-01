@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "last_synced": "2026-11-30 06:20:41Z",
+  "last_synced": "2026-12-01 14:26:49Z",
   "total_repositories": 153,
   "repositories": {
     "adelo31/omniroute": {
@@ -24,14 +24,14 @@
       "owner": "DietrichGebert",
       "html_url": "https://github.com/DietrichGebert/ponytail",
       "description": "Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.",
-      "stars": 201638,
-      "stars_formatted": "202k",
-      "forks": 11500,
-      "open_issues": 369,
+      "stars": 202669,
+      "stars_formatted": "203k",
+      "forks": 11589,
+      "open_issues": 372,
       "version": "v5.3.3",
       "license": "MIT",
       "last_updated": "2026-11-22",
-      "fetched_at": "2026-11-30 06:19:08Z"
+      "fetched_at": "2026-12-01 14:24:19Z"
     },
     "graphify-labs/graphify": {
       "repo": "Graphify-Labs/graphify",
@@ -39,14 +39,14 @@
       "owner": "Graphify-Labs",
       "html_url": "https://github.com/Graphify-Labs/graphify",
       "description": "Turn any codebase, with its docs, SQL schemas, configs, and PDFs, into a queryable knowledge graph. A /graphify skill for Claude Code, Cursor, Codex, and Gemini CLI: local deterministic AST parsing, every edge explained, no vector store.",
-      "stars": 155095,
-      "stars_formatted": "155k",
-      "forks": 14939,
-      "open_issues": 1775,
+      "stars": 155724,
+      "stars_formatted": "156k",
+      "forks": 14985,
+      "open_issues": 1781,
       "version": "v1.0.0",
       "license": "Apache-2.0",
-      "last_updated": "2026-11-28",
-      "fetched_at": "2026-11-30 06:19:11Z"
+      "last_updated": "2026-11-30",
+      "fetched_at": "2026-12-01 14:24:22Z"
     },
     "kotlin/kotlin-agent-skills": {
       "repo": "Kotlin/kotlin-agent-skills",
@@ -54,14 +54,14 @@
       "owner": "Kotlin",
       "html_url": "https://github.com/Kotlin/kotlin-agent-skills",
       "description": "A collection of AI agent skills useful for projects using Kotlin language",
-      "stars": 1151,
-      "stars_formatted": "1.2k",
+      "stars": 1150,
+      "stars_formatted": "1.1k",
       "forks": 46,
-      "open_issues": 22,
+      "open_issues": 23,
       "version": "latest",
       "license": "Apache-2.0",
-      "last_updated": "2026-11-27",
-      "fetched_at": "2026-11-30 06:19:12Z"
+      "last_updated": "2026-12-01",
+      "fetched_at": "2026-12-01 14:24:24Z"
     },
     "mempalace/mempalace": {
       "repo": "MemPalace/mempalace",
@@ -69,14 +69,14 @@
       "owner": "MemPalace",
       "html_url": "https://github.com/MemPalace/mempalace",
       "description": "The best-benchmarked open-source AI memory system. And it's free.",
-      "stars": 60762,
+      "stars": 60774,
       "stars_formatted": "60.8k",
-      "forks": 7675,
-      "open_issues": 848,
+      "forks": 7682,
+      "open_issues": 829,
       "version": "v3.12.0",
       "license": "MIT",
-      "last_updated": "2026-11-27",
-      "fetched_at": "2026-11-30 06:19:13Z"
+      "last_updated": "2026-12-01",
+      "fetched_at": "2026-12-01 14:24:27Z"
     },
     "openhands/openhands": {
       "repo": "OpenHands/OpenHands",
@@ -84,14 +84,14 @@
       "owner": "OpenHands",
       "html_url": "https://github.com/OpenHands/OpenHands",
       "description": "🙌 OpenHands: AI-Driven Development",
-      "stars": 94582,
-      "stars_formatted": "94.6k",
-      "forks": 12699,
-      "open_issues": 1258,
+      "stars": 94678,
+      "stars_formatted": "94.7k",
+      "forks": 12716,
+      "open_issues": 1255,
       "version": "v1.47.0",
       "license": "MIT",
-      "last_updated": "2026-11-30",
-      "fetched_at": "2026-11-30 06:19:16Z"
+      "last_updated": "2026-12-01",
+      "fetched_at": "2026-12-01 14:24:31Z"
     },
     "affaan-m/ecc": {
       "repo": "affaan-m/ECC",
@@ -99,14 +99,14 @@
       "owner": "affaan-m",
       "html_url": "https://github.com/affaan-m/ECC",
       "description": "The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond.",
-      "stars": 313136,
-      "stars_formatted": "313k",
-      "forks": 45979,
-      "open_issues": 249,
+      "stars": 314170,
+      "stars_formatted": "314k",
+      "forks": 46104,
+      "open_issues": 256,
       "version": "v2.2.3",
       "license": "MIT",
       "last_updated": "2026-11-30",
-      "fetched_at": "2026-11-30 06:19:19Z"
+      "fetched_at": "2026-12-01 14:24:36Z"
     },
     "android/skills": {
       "repo": "android/skills",
@@ -114,14 +114,14 @@
       "owner": "android",
       "html_url": "https://github.com/android/skills",
       "description": "",
-      "stars": 10812,
+      "stars": 10825,
       "stars_formatted": "10.8k",
-      "forks": 711,
-      "open_issues": 32,
+      "forks": 713,
+      "open_issues": 27,
       "version": "v1.0.24",
       "license": "Apache-2.0",
       "last_updated": "2026-11-23",
-      "fetched_at": "2026-11-30 06:19:21Z"
+      "fetched_at": "2026-12-01 14:24:39Z"
     },
     "avdlee/swiftui-agent-skill": {
       "repo": "AvdLee/SwiftUI-Agent-Skill",
@@ -129,14 +129,14 @@
       "owner": "AvdLee",
       "html_url": "https://github.com/AvdLee/SwiftUI-Agent-Skill",
       "description": "Add expert SwiftUI Best Practices guidance to your AI coding tool (Agent Skills open format).",
-      "stars": 3948,
-      "stars_formatted": "3.9k",
+      "stars": 3950,
+      "stars_formatted": "4.0k",
       "forks": 189,
       "open_issues": 6,
       "version": "5.3.0",
       "license": "MIT",
       "last_updated": "2026-11-06",
-      "fetched_at": "2026-11-30 06:19:26Z"
+      "fetched_at": "2026-12-01 14:24:46Z"
     },
     "coderabbitai/antigravity-plugin": {
       "repo": "coderabbitai/antigravity-plugin",
@@ -159,29 +159,29 @@
       "owner": "coderabbitai",
       "html_url": "https://github.com/coderabbitai/skills",
       "description": "",
-      "stars": 230,
-      "stars_formatted": "230",
-      "forks": 29,
-      "open_issues": 44,
+      "stars": 231,
+      "stars_formatted": "231",
+      "forks": 30,
+      "open_issues": 45,
       "version": "v1.2.2",
       "license": "MIT",
-      "last_updated": "2026-11-28",
-      "fetched_at": "2026-11-30 06:19:34Z"
+      "last_updated": "2026-12-01",
+      "fetched_at": "2026-12-01 14:24:59Z"
     },
     "garrytan/gstack": {
       "repo": "garrytan/gstack",
       "name": "gstack",
       "owner": "garrytan",
       "html_url": "https://github.com/garrytan/gstack",
-      "description": "Use Garry Tan's exact Claude Code setup: 23 opinionated tools that serve as CEO, Designer, Eng Manager, Release Manager, Doc Engineer, and QA",
-      "stars": 143056,
+      "description": "Ship agent-written code you can trust: review, QA, a destructive-command guard and PRs that carry their own evidence, for Claude Code and other coding agents.",
+      "stars": 143168,
       "stars_formatted": "143k",
-      "forks": 21102,
-      "open_issues": 42,
-      "version": "v1.104.5.0",
+      "forks": 21112,
+      "open_issues": 41,
+      "version": "v1.106.1.0",
       "license": "MIT",
-      "last_updated": "2026-11-30",
-      "fetched_at": "2026-11-30 06:19:46Z"
+      "last_updated": "2026-12-01",
+      "fetched_at": "2026-12-01 14:25:21Z"
     },
     "google-research/harness2": {
       "repo": "google-research/harness2",
@@ -189,14 +189,14 @@
       "owner": "google-research",
       "html_url": "https://github.com/google-research/harness2",
       "description": "",
-      "stars": 25768,
-      "stars_formatted": "25.8k",
-      "forks": 2576,
-      "open_issues": 193,
+      "stars": 26207,
+      "stars_formatted": "26.2k",
+      "forks": 2604,
+      "open_issues": 194,
       "version": "latest",
       "license": "Apache-2.0",
       "last_updated": "2026-11-02",
-      "fetched_at": "2026-11-30 06:19:48Z"
+      "fetched_at": "2026-12-01 14:25:26Z"
     },
     "google/agents-cli": {
       "repo": "google/agents-cli",
@@ -204,14 +204,14 @@
       "owner": "google",
       "html_url": "https://github.com/google/agents-cli",
       "description": "The CLI and skills that turn any coding assistant into an expert at creating, evaluating, and deploying AI agents on Google Cloud.",
-      "stars": 6462,
+      "stars": 6471,
       "stars_formatted": "6.5k",
       "forks": 745,
       "open_issues": 16,
       "version": "v1.16.0",
       "license": "Apache-2.0",
       "last_updated": "2026-11-24",
-      "fetched_at": "2026-11-30 06:19:49Z"
+      "fetched_at": "2026-12-01 14:25:26Z"
     },
     "googleapis/python-genai": {
       "repo": "googleapis/python-genai",
@@ -219,14 +219,14 @@
       "owner": "googleapis",
       "html_url": "https://github.com/googleapis/python-genai",
       "description": "Google Gen AI Python SDK provides an interface for developers to integrate Google's generative models into their Python applications.",
-      "stars": 4099,
+      "stars": 4106,
       "stars_formatted": "4.1k",
-      "forks": 1074,
-      "open_issues": 360,
+      "forks": 1072,
+      "open_issues": 358,
       "version": "v3.6.1",
       "license": "Apache-2.0",
-      "last_updated": "2026-11-27",
-      "fetched_at": "2026-11-30 06:19:50Z"
+      "last_updated": "2026-12-01",
+      "fetched_at": "2026-12-01 14:25:28Z"
     },
     "kytheros/strata": {
       "repo": "kytheros/strata",
@@ -249,14 +249,14 @@
       "owner": "mattpocock",
       "html_url": "https://github.com/mattpocock/skills",
       "description": "Skills for Real Engineers. Straight from my .agents directory.",
-      "stars": 335762,
-      "stars_formatted": "336k",
-      "forks": 28279,
+      "stars": 336879,
+      "stars_formatted": "337k",
+      "forks": 28393,
       "open_issues": 261,
       "version": "v1.3.2",
       "license": "MIT",
-      "last_updated": "2026-11-29",
-      "fetched_at": "2026-11-30 06:20:05Z"
+      "last_updated": "2026-11-30",
+      "fetched_at": "2026-12-01 14:25:54Z"
     },
     "microsoft/tokeneconomizer": {
       "repo": "microsoft/TokenEconomizer",
@@ -264,14 +264,14 @@
       "owner": "microsoft",
       "html_url": "https://github.com/microsoft/TokenEconomizer",
       "description": "Experience-Driven Black-Box Cost Control for Coding Agents",
-      "stars": 8251,
+      "stars": 8290,
       "stars_formatted": "8.3k",
-      "forks": 588,
-      "open_issues": 63,
+      "forks": 592,
+      "open_issues": 21,
       "version": "v0.1.0",
       "license": "MIT",
-      "last_updated": "2026-11-25",
-      "fetched_at": "2026-11-30 06:20:07Z"
+      "last_updated": "2026-12-01",
+      "fetched_at": "2026-12-01 14:26:00Z"
     },
     "multica-ai/andrej-karpathy-skills": {
       "repo": "multica-ai/andrej-karpathy-skills",
@@ -279,14 +279,14 @@
       "owner": "multica-ai",
       "html_url": "https://github.com/multica-ai/andrej-karpathy-skills",
       "description": "A single CLAUDE.md file to improve Claude Code behavior, derived from Andrej Karpathy's observations on LLM coding pitfalls.",
-      "stars": 237255,
-      "stars_formatted": "237k",
-      "forks": 23568,
+      "stars": 237713,
+      "stars_formatted": "238k",
+      "forks": 23604,
       "open_issues": 139,
       "version": "latest",
       "license": "Other",
       "last_updated": "2026-04-20",
-      "fetched_at": "2026-11-30 06:20:11Z"
+      "fetched_at": "2026-12-01 14:26:05Z"
     },
     "nextlevelbuilder/ui-ux-pro-max-skill": {
       "repo": "nextlevelbuilder/ui-ux-pro-max-skill",
@@ -294,14 +294,14 @@
       "owner": "nextlevelbuilder",
       "html_url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
       "description": "An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.",
-      "stars": 156039,
-      "stars_formatted": "156k",
-      "forks": 16448,
-      "open_issues": 89,
+      "stars": 156779,
+      "stars_formatted": "157k",
+      "forks": 16536,
+      "open_issues": 91,
       "version": "v2.15.0",
       "license": "MIT",
-      "last_updated": "2026-11-28",
-      "fetched_at": "2026-11-30 06:20:13Z"
+      "last_updated": "2026-12-01",
+      "fetched_at": "2026-12-01 14:26:08Z"
     },
     "obra/superpowers": {
       "repo": "obra/superpowers",
@@ -309,14 +309,14 @@
       "owner": "obra",
       "html_url": "https://github.com/obra/superpowers",
       "description": "An agentic skills framework & software development methodology that works.",
-      "stars": 330075,
-      "stars_formatted": "330k",
-      "forks": 29412,
-      "open_issues": 377,
+      "stars": 331383,
+      "stars_formatted": "331k",
+      "forks": 29551,
+      "open_issues": 379,
       "version": "v7.0.2",
       "license": "MIT",
       "last_updated": "2026-11-28",
-      "fetched_at": "2026-11-30 06:20:15Z"
+      "fetched_at": "2026-12-01 14:26:11Z"
     },
     "open-gsd/gsd-core": {
       "repo": "open-gsd/gsd-core",
@@ -324,14 +324,14 @@
       "owner": "open-gsd",
       "html_url": "https://github.com/open-gsd/gsd-core",
       "description": "Git. Ship. Done - Core",
-      "stars": 11935,
-      "stars_formatted": "11.9k",
+      "stars": 11969,
+      "stars_formatted": "12.0k",
       "forks": 862,
-      "open_issues": 478,
+      "open_issues": 487,
       "version": "v1.24.0",
       "license": "MIT",
-      "last_updated": "2026-11-29",
-      "fetched_at": "2026-11-30 06:20:16Z"
+      "last_updated": "2026-12-01",
+      "fetched_at": "2026-12-01 14:26:12Z"
     },
     "open-gsd/gsd-pi": {
       "repo": "open-gsd/gsd-pi",
@@ -339,14 +339,14 @@
       "owner": "open-gsd",
       "html_url": "https://github.com/open-gsd/gsd-pi",
       "description": "A powerful meta-prompting, context engineering and spec-driven development system that enables agents to work for long periods of time autonomously without losing track of the big picture",
-      "stars": 1396,
+      "stars": 1399,
       "stars_formatted": "1.4k",
       "forks": 122,
-      "open_issues": 100,
+      "open_issues": 101,
       "version": "v1.23.0",
       "license": "MIT",
-      "last_updated": "2026-11-28",
-      "fetched_at": "2026-11-30 06:20:16Z"
+      "last_updated": "2026-12-01",
+      "fetched_at": "2026-12-01 14:26:12Z"
     },
     "openai/codex": {
       "repo": "openai/codex",
@@ -354,14 +354,14 @@
       "owner": "openai",
       "html_url": "https://github.com/openai/codex",
       "description": "Lightweight coding agent that runs in your terminal",
-      "stars": 136824,
+      "stars": 136987,
       "stars_formatted": "137k",
-      "forks": 21679,
-      "open_issues": 28945,
+      "forks": 21700,
+      "open_issues": 29140,
       "version": "winget-test-rust-v0.106.0-alpha.9",
       "license": "Apache-2.0",
-      "last_updated": "2026-11-30",
-      "fetched_at": "2026-11-30 06:20:17Z"
+      "last_updated": "2026-12-01",
+      "fetched_at": "2026-12-01 14:26:13Z"
     },
     "pbakaus/impeccable": {
       "repo": "pbakaus/impeccable",
@@ -369,14 +369,14 @@
       "owner": "pbakaus",
       "html_url": "https://github.com/pbakaus/impeccable",
       "description": "The design vocabulary for your coding agent. Steer with polish and bolder, review with critique and audit, catch AI slop before it ships.",
-      "stars": 119107,
-      "stars_formatted": "119k",
-      "forks": 7138,
-      "open_issues": 84,
-      "version": "skill-v4.12.0",
+      "stars": 120059,
+      "stars_formatted": "120k",
+      "forks": 7218,
+      "open_issues": 89,
+      "version": "skill-v4.12.1",
       "license": "Apache-2.0",
-      "last_updated": "2026-11-29",
-      "fetched_at": "2026-11-30 06:20:18Z"
+      "last_updated": "2026-12-01",
+      "fetched_at": "2026-12-01 14:26:15Z"
     },
     "pingdotgg/t3code": {
       "repo": "pingdotgg/t3code",
@@ -384,14 +384,14 @@
       "owner": "pingdotgg",
       "html_url": "https://github.com/pingdotgg/t3code",
       "description": "The best way to control Claude Code, Codex and more from any computer or phone",
-      "stars": 84223,
-      "stars_formatted": "84.2k",
-      "forks": 14761,
-      "open_issues": 3998,
-      "version": "v0.1.14-nightly.20261130.5465",
+      "stars": 85791,
+      "stars_formatted": "85.8k",
+      "forks": 14994,
+      "open_issues": 3959,
+      "version": "v0.1.14-nightly.20261201.5550",
       "license": "MIT",
-      "last_updated": "2026-11-30",
-      "fetched_at": "2026-11-30 06:20:19Z"
+      "last_updated": "2026-12-01",
+      "fetched_at": "2026-12-01 14:26:16Z"
     },
     "snarktank/ralph": {
       "repo": "snarktank/ralph",
@@ -399,14 +399,14 @@
       "owner": "snarktank",
       "html_url": "https://github.com/snarktank/ralph",
       "description": "Ralph is an autonomous AI agent loop that runs repeatedly until all PRD items are complete. ",
-      "stars": 22376,
+      "stars": 22383,
       "stars_formatted": "22.4k",
       "forks": 2123,
       "open_issues": 76,
       "version": "latest",
       "license": "MIT",
       "last_updated": "2026-02-02",
-      "fetched_at": "2026-11-30 06:20:26Z"
+      "fetched_at": "2026-12-01 14:26:27Z"
     },
     "twostraws/swiftui-agent-skill": {
       "repo": "twostraws/SwiftUI-Agent-Skill",
@@ -414,14 +414,14 @@
       "owner": "twostraws",
       "html_url": "https://github.com/twostraws/SwiftUI-Agent-Skill",
       "description": "SwiftUI agent skill for Claude Code, Codex, and other AI tools.",
-      "stars": 6644,
+      "stars": 6648,
       "stars_formatted": "6.6k",
       "forks": 261,
       "open_issues": 9,
       "version": "2.0.0",
       "license": "MIT",
       "last_updated": "2026-10-26",
-      "fetched_at": "2026-11-30 06:20:33Z"
+      "fetched_at": "2026-12-01 14:26:38Z"
     },
     "uizze/uizze": {
       "repo": "uizze/uizze",
@@ -429,14 +429,14 @@
       "owner": "uizze",
       "html_url": "https://github.com/uizze/uizze",
       "description": "Design skills for coding agents.",
-      "stars": 158,
-      "stars_formatted": "158",
-      "forks": 18,
+      "stars": 161,
+      "stars_formatted": "161",
+      "forks": 19,
       "open_issues": 7,
       "version": "v1.3.1",
       "license": "MIT",
       "last_updated": "2026-11-17",
-      "fetched_at": "2026-11-30 06:20:35Z"
+      "fetched_at": "2026-12-01 14:26:40Z"
     },
     "upstash/context7": {
       "repo": "upstash/context7",
@@ -444,14 +444,14 @@
       "owner": "upstash",
       "html_url": "https://github.com/upstash/context7",
       "description": "Context7 Platform -- Up-to-date docs for AI agents",
-      "stars": 65668,
+      "stars": 65736,
       "stars_formatted": "65.7k",
-      "forks": 3285,
-      "open_issues": 57,
+      "forks": 3293,
+      "open_issues": 68,
       "version": "v1.0.30",
       "license": "MIT",
-      "last_updated": "2026-11-28",
-      "fetched_at": "2026-11-30 06:20:36Z"
+      "last_updated": "2026-12-01",
+      "fetched_at": "2026-12-01 14:26:42Z"
     },
     "leonxlnx/taste-skill": {
       "repo": "Leonxlnx/taste-skill",
@@ -459,14 +459,14 @@
       "owner": "Leonxlnx",
       "html_url": "https://github.com/Leonxlnx/taste-skill",
       "description": "Agent skills that give coding agents taste: art direction, reference images and a browser check instead of generic AI pages",
-      "stars": 123196,
-      "stars_formatted": "123k",
-      "forks": 8315,
-      "open_issues": 38,
+      "stars": 123969,
+      "stars_formatted": "124k",
+      "forks": 8385,
+      "open_issues": 40,
       "version": "v2.5.1",
       "license": "MIT",
       "last_updated": "2026-11-26",
-      "fetched_at": "2026-11-30 06:19:13Z"
+      "fetched_at": "2026-12-01 14:24:25Z"
     },
     "agentskills/agentskills": {
       "repo": "agentskills/agentskills",
@@ -474,14 +474,14 @@
       "owner": "agentskills",
       "html_url": "https://github.com/agentskills/agentskills",
       "description": "Specification and documentation for Agent Skills",
-      "stars": 27760,
+      "stars": 27800,
       "stars_formatted": "27.8k",
-      "forks": 2102,
-      "open_issues": 132,
+      "forks": 2103,
+      "open_issues": 133,
       "version": "latest",
       "license": "Apache-2.0",
       "last_updated": "2026-11-04",
-      "fetched_at": "2026-11-30 06:19:20Z"
+      "fetched_at": "2026-12-01 14:24:38Z"
     },
     "anthropics/skills": {
       "repo": "anthropics/skills",
@@ -489,14 +489,14 @@
       "owner": "anthropics",
       "html_url": "https://github.com/anthropics/skills",
       "description": "Public repository for Agent Skills",
-      "stars": 202449,
-      "stars_formatted": "202k",
-      "forks": 23693,
-      "open_issues": 1600,
+      "stars": 203068,
+      "stars_formatted": "203k",
+      "forks": 23771,
+      "open_issues": 1603,
       "version": "latest",
       "license": "Other",
       "last_updated": "2026-11-16",
-      "fetched_at": "2026-11-30 06:19:24Z"
+      "fetched_at": "2026-12-01 14:24:43Z"
     },
     "cloudflare/security-audit-skill": {
       "repo": "cloudflare/security-audit-skill",
@@ -504,14 +504,14 @@
       "owner": "cloudflare",
       "html_url": "https://github.com/cloudflare/security-audit-skill",
       "description": "A coding-agent skill for multi-phase security audits with independently verified, machine-readable findings",
-      "stars": 80213,
-      "stars_formatted": "80.2k",
-      "forks": 5458,
-      "open_issues": 145,
+      "stars": 80966,
+      "stars_formatted": "81.0k",
+      "forks": 5514,
+      "open_issues": 146,
       "version": "latest",
       "license": "MIT",
       "last_updated": "2026-09-14",
-      "fetched_at": "2026-11-30 06:19:33Z"
+      "fetched_at": "2026-12-01 14:24:57Z"
     },
     "google/skills": {
       "repo": "google/skills",
@@ -519,14 +519,14 @@
       "owner": "google",
       "html_url": "https://github.com/google/skills",
       "description": "Agent Skills for Google products and technologies",
-      "stars": 25291,
-      "stars_formatted": "25.3k",
-      "forks": 2095,
+      "stars": 25370,
+      "stars_formatted": "25.4k",
+      "forks": 2099,
       "open_issues": 46,
       "version": "latest",
       "license": "Apache-2.0",
-      "last_updated": "2026-11-30",
-      "fetched_at": "2026-11-30 06:19:50Z"
+      "last_updated": "2026-12-01",
+      "fetched_at": "2026-12-01 14:25:28Z"
     },
     "meta/astryx": {
       "repo": "meta/astryx",
@@ -534,14 +534,14 @@
       "owner": "meta",
       "html_url": "https://github.com/meta/astryx",
       "description": "An open source design system that's fully customizable and agent ready",
-      "stars": 33944,
-      "stars_formatted": "33.9k",
-      "forks": 2647,
-      "open_issues": 832,
+      "stars": 34261,
+      "stars_formatted": "34.3k",
+      "forks": 2666,
+      "open_issues": 853,
       "version": "v0.7.17",
       "license": "MIT",
-      "last_updated": "2026-11-30",
-      "fetched_at": "2026-11-30 06:20:07Z"
+      "last_updated": "2026-12-01",
+      "fetched_at": "2026-12-01 14:25:59Z"
     },
     "ranxianglei/billion-context": {
       "repo": "ranxianglei/billion-context",
@@ -549,14 +549,14 @@
       "owner": "ranxianglei",
       "html_url": "https://github.com/ranxianglei/billion-context",
       "description": "A context-compression plugin for month-long single sessions (billions of tokens)  and small context windows (a 100K context is enough), billion-context is all you need .",
-      "stars": 8751,
+      "stars": 8834,
       "stars_formatted": "8.8k",
-      "forks": 718,
-      "open_issues": 1652,
+      "forks": 721,
+      "open_issues": 1705,
       "version": "v0.1.218",
       "license": "Other",
-      "last_updated": "2026-11-30",
-      "fetched_at": "2026-11-30 06:20:22Z"
+      "last_updated": "2026-12-01",
+      "fetched_at": "2026-12-01 14:26:22Z"
     },
     "composiohq/awesome-claude-skills": {
       "repo": "ComposioHQ/awesome-claude-skills",
@@ -564,14 +564,14 @@
       "owner": "ComposioHQ",
       "html_url": "https://github.com/ComposioHQ/awesome-claude-skills",
       "description": "A curated list of awesome Claude Skills, resources, and tools for customizing Claude AI workflows",
-      "stars": 80650,
-      "stars_formatted": "80.7k",
-      "forks": 9973,
-      "open_issues": 1943,
+      "stars": 80773,
+      "stars_formatted": "80.8k",
+      "forks": 9997,
+      "open_issues": 1945,
       "version": "latest",
       "license": "Other",
       "last_updated": "2026-09-18",
-      "fetched_at": "2026-11-30 06:19:08Z"
+      "fetched_at": "2026-12-01 14:24:18Z"
     },
     "egonex-ai/understand-anything": {
       "repo": "Egonex-AI/Understand-Anything",
@@ -579,14 +579,14 @@
       "owner": "Egonex-AI",
       "html_url": "https://github.com/Egonex-AI/Understand-Anything",
       "description": "Graphs that teach > graphs that impress. Turn any code into an interactive knowledge graph you can explore, search, and ask questions about. Works with Claude Code, Codex, Cursor, Copilot, Gemini CLI, and more.",
-      "stars": 94935,
-      "stars_formatted": "94.9k",
-      "forks": 8082,
-      "open_issues": 384,
+      "stars": 95072,
+      "stars_formatted": "95.1k",
+      "forks": 8096,
+      "open_issues": 385,
       "version": "v2.9.8",
       "license": "MIT",
       "last_updated": "2026-11-25",
-      "fetched_at": "2026-11-30 06:19:09Z"
+      "fetched_at": "2026-12-01 14:24:20Z"
     },
     "addyosmani/agent-skills": {
       "repo": "addyosmani/agent-skills",
@@ -594,14 +594,14 @@
       "owner": "addyosmani",
       "html_url": "https://github.com/addyosmani/agent-skills",
       "description": "Production-grade engineering skills for AI coding agents.",
-      "stars": 121429,
-      "stars_formatted": "121k",
-      "forks": 12635,
-      "open_issues": 120,
+      "stars": 121773,
+      "stars_formatted": "122k",
+      "forks": 12671,
+      "open_issues": 124,
       "version": "0.6.18",
       "license": "MIT",
       "last_updated": "2026-11-24",
-      "fetched_at": "2026-11-30 06:19:18Z"
+      "fetched_at": "2026-12-01 14:24:34Z"
     },
     "juliusbrussee/caveman": {
       "repo": "JuliusBrussee/caveman",
@@ -609,14 +609,14 @@
       "owner": "JuliusBrussee",
       "html_url": "https://github.com/JuliusBrussee/caveman",
       "description": "why use many token when few token do trick. Skill + local proxy for coding agents: shorter answers, smaller tool output, every original recoverable.",
-      "stars": 123758,
+      "stars": 124150,
       "stars_formatted": "124k",
-      "forks": 7243,
-      "open_issues": 122,
+      "forks": 7276,
+      "open_issues": 130,
       "version": "v5.1.0",
       "license": "Apache-2.0",
       "last_updated": "2026-11-30",
-      "fetched_at": "2026-11-30 06:20:00Z"
+      "fetched_at": "2026-12-01 14:25:44Z"
     },
     "tt-a1i/archify": {
       "repo": "tt-a1i/archify",
@@ -624,14 +624,14 @@
       "owner": "tt-a1i",
       "html_url": "https://github.com/tt-a1i/archify",
       "description": "Turn any idea, plan, or codebase into an interactive diagram or one-page answer: 10 diagram types, Architecture Diagnosis, Story video and PR walkthroughs. An Agent Skill for Claude Code, Codex, Cursor and more.",
-      "stars": 101544,
+      "stars": 102040,
       "stars_formatted": "102k",
-      "forks": 6959,
-      "open_issues": 364,
-      "version": "v3.3.2",
+      "forks": 6985,
+      "open_issues": 354,
+      "version": "v3.3.4",
       "license": "Apache-2.0",
-      "last_updated": "2026-11-30",
-      "fetched_at": "2026-11-30 06:20:33Z"
+      "last_updated": "2026-12-01",
+      "fetched_at": "2026-12-01 14:26:38Z"
     },
     "browser-use/browser-use": {
       "repo": "browser-use/browser-use",
@@ -639,14 +639,14 @@
       "owner": "browser-use",
       "html_url": "https://github.com/browser-use/browser-use",
       "description": "Browser Use: open source browser agent infrastructure",
-      "stars": 122372,
+      "stars": 122484,
       "stars_formatted": "122k",
-      "forks": 13696,
-      "open_issues": 595,
-      "version": "1.0.9",
+      "forks": 13710,
+      "open_issues": 599,
+      "version": "1.0.10",
       "license": "MIT",
       "last_updated": "2026-11-30",
-      "fetched_at": "2026-11-30 06:19:31Z"
+      "fetched_at": "2026-12-01 14:24:55Z"
     },
     "cloudflare/skills": {
       "repo": "cloudflare/skills",
@@ -654,14 +654,14 @@
       "owner": "cloudflare",
       "html_url": "https://github.com/cloudflare/skills",
       "description": "Skills for teaching agents how to build on Cloudflare.",
-      "stars": 3529,
-      "stars_formatted": "3.5k",
-      "forks": 372,
-      "open_issues": 50,
+      "stars": 3559,
+      "stars_formatted": "3.6k",
+      "forks": 375,
+      "open_issues": 52,
       "version": "latest",
       "license": "Apache-2.0",
       "last_updated": "2026-11-25",
-      "fetched_at": "2026-11-30 06:19:34Z"
+      "fetched_at": "2026-12-01 14:24:59Z"
     },
     "getsentry/sentry": {
       "repo": "getsentry/sentry",
@@ -669,14 +669,14 @@
       "owner": "getsentry",
       "html_url": "https://github.com/getsentry/sentry",
       "description": "Developer-first error tracking and performance monitoring",
-      "stars": 45904,
+      "stars": 45908,
       "stars_formatted": "45.9k",
-      "forks": 4998,
-      "open_issues": 2296,
+      "forks": 4997,
+      "open_issues": 2259,
       "version": "v1.13.5",
       "license": "Other",
-      "last_updated": "2026-11-30",
-      "fetched_at": "2026-11-30 06:19:46Z"
+      "last_updated": "2026-12-01",
+      "fetched_at": "2026-12-01 14:25:22Z"
     },
     "microsoft/azure-skills": {
       "repo": "microsoft/azure-skills",
@@ -684,14 +684,14 @@
       "owner": "microsoft",
       "html_url": "https://github.com/microsoft/azure-skills",
       "description": "Official agent plugin providing skills and MCP server configurations for Azure scenarios.",
-      "stars": 1685,
+      "stars": 1684,
       "stars_formatted": "1.7k",
-      "forks": 276,
+      "forks": 277,
       "open_issues": 18,
-      "version": "v1.2.133",
+      "version": "v1.2.137",
       "license": "MIT",
-      "last_updated": "2026-11-27",
-      "fetched_at": "2026-11-30 06:20:08Z"
+      "last_updated": "2026-12-01",
+      "fetched_at": "2026-12-01 14:26:00Z"
     },
     "microsoft/playwright-cli": {
       "repo": "microsoft/playwright-cli",
@@ -714,14 +714,14 @@
       "owner": "microsoft",
       "html_url": "https://github.com/microsoft/playwright",
       "description": "Playwright is a framework for Web Testing and Automation. It allows testing Chromium, Firefox and WebKit with a single API. ",
-      "stars": 101362,
+      "stars": 101494,
       "stars_formatted": "101k",
-      "forks": 7014,
-      "open_issues": 70,
+      "forks": 7031,
+      "open_issues": 84,
       "version": "v1.65.1",
       "license": "Apache-2.0",
-      "last_updated": "2026-11-29",
-      "fetched_at": "2026-11-30 06:20:09Z"
+      "last_updated": "2026-12-01",
+      "fetched_at": "2026-12-01 14:26:01Z"
     },
     "ethanplusai/sellbird": {
       "repo": "ethanplusai/sellbird",
@@ -729,14 +729,14 @@
       "owner": "ethanplusai",
       "html_url": "https://github.com/ethanplusai/sellbird",
       "description": "Sellbird (formerly Harvey): the open-source outreach platform that runs on your Claude or ChatGPT plan. Finds companies and decision makers, verifies emails, writes personal cold email, sends it and handles the replies.",
-      "stars": 7633,
-      "stars_formatted": "7.6k",
-      "forks": 1602,
-      "open_issues": 113,
+      "stars": 7721,
+      "stars_formatted": "7.7k",
+      "forks": 1625,
+      "open_issues": 115,
       "version": "v0.5.0",
       "license": "AGPL-3.0",
       "last_updated": "2026-11-29",
-      "fetched_at": "2026-11-30 06:19:40Z"
+      "fetched_at": "2026-12-01 14:25:11Z"
     },
     "NousResearch/hermes-agent": {
       "repo": "NousResearch/hermes-agent",
@@ -759,14 +759,14 @@
       "owner": "garrytan",
       "html_url": "https://github.com/garrytan/gbrain",
       "description": "Garry's Opinionated OpenClaw/Hermes Agent Brain",
-      "stars": 33738,
-      "stars_formatted": "33.7k",
-      "forks": 5052,
-      "open_issues": 394,
-      "version": "v0.60.787.0",
+      "stars": 33791,
+      "stars_formatted": "33.8k",
+      "forks": 5064,
+      "open_issues": 380,
+      "version": "v0.60.792.0",
       "license": "MIT",
-      "last_updated": "2026-11-30",
-      "fetched_at": "2026-11-30 06:19:45Z"
+      "last_updated": "2026-12-01",
+      "fetched_at": "2026-12-01 14:25:21Z"
     },
     "unslothai/unsloth": {
       "repo": "unslothai/unsloth",
@@ -774,14 +774,14 @@
       "owner": "unslothai",
       "html_url": "https://github.com/unslothai/unsloth",
       "description": "Local UI to run and train LLMs and diffusion models. Supports GGUF, MLX, Qwen3.8, DeepSeek-V4.1, MiniMax-H3, Gemma 4, FLUX and more.",
-      "stars": 80540,
-      "stars_formatted": "80.5k",
-      "forks": 7520,
-      "open_issues": 593,
-      "version": "v0.1.925-beta",
+      "stars": 80592,
+      "stars_formatted": "80.6k",
+      "forks": 7540,
+      "open_issues": 622,
+      "version": "v0.1.926-beta",
       "license": "Apache-2.0",
-      "last_updated": "2026-11-30",
-      "fetched_at": "2026-11-30 06:20:35Z"
+      "last_updated": "2026-12-01",
+      "fetched_at": "2026-12-01 14:26:41Z"
     },
     "everyinc/compound-engineering-plugin": {
       "repo": "EveryInc/compound-engineering-plugin",
@@ -789,14 +789,14 @@
       "owner": "EveryInc",
       "html_url": "https://github.com/EveryInc/compound-engineering-plugin",
       "description": "Official Compound Engineering plugin for Claude Code, Codex, Cursor, and more",
-      "stars": 26272,
+      "stars": 26289,
       "stars_formatted": "26.3k",
-      "forks": 2057,
-      "open_issues": 86,
+      "forks": 2055,
+      "open_issues": 89,
       "version": "v2.42.0",
       "license": "MIT",
-      "last_updated": "2026-11-30",
-      "fetched_at": "2026-11-30 06:19:41Z"
+      "last_updated": "2026-12-01",
+      "fetched_at": "2026-12-01 14:25:12Z"
     },
     "21st-dev/cli": {
       "repo": "21st-dev/cli",
@@ -811,7 +811,7 @@
       "version": "latest",
       "license": "Other",
       "last_updated": "2026-01-27",
-      "fetched_at": "2026-11-30 06:19:06Z"
+      "fetched_at": "2026-12-01 14:24:15Z"
     },
     "remotion-dev/skills": {
       "repo": "remotion-dev/skills",
@@ -819,14 +819,14 @@
       "owner": "remotion-dev",
       "html_url": "https://github.com/remotion-dev/skills",
       "description": "Agent Skills",
-      "stars": 8432,
-      "stars_formatted": "8.4k",
-      "forks": 933,
+      "stars": 8529,
+      "stars_formatted": "8.5k",
+      "forks": 942,
       "open_issues": 25,
       "version": "latest",
       "license": "Other",
-      "last_updated": "2026-11-24",
-      "fetched_at": "2026-11-30 06:20:23Z"
+      "last_updated": "2026-11-30",
+      "fetched_at": "2026-12-01 14:26:23Z"
     },
     "shadcn/ui": {
       "repo": "shadcn-ui/ui",
@@ -834,14 +834,14 @@
       "owner": "shadcn-ui",
       "html_url": "https://github.com/shadcn-ui/ui",
       "description": "Composable, accessible components with thoughtful defaults. Build your own component library with code you can customize, extend, and make your own.",
-      "stars": 129486,
-      "stars_formatted": "129k",
-      "forks": 11420,
-      "open_issues": 1761,
+      "stars": 129638,
+      "stars_formatted": "130k",
+      "forks": 11444,
+      "open_issues": 1748,
       "version": "shadcn-ui@0.9.4",
       "license": "MIT",
-      "last_updated": "2026-11-27",
-      "fetched_at": "2026-11-30 06:20:25Z"
+      "last_updated": "2026-12-01",
+      "fetched_at": "2026-12-01 14:26:26Z"
     },
     "stablyai/orca": {
       "repo": "stablyai/orca",
@@ -849,14 +849,14 @@
       "owner": "stablyai",
       "html_url": "https://github.com/stablyai/orca",
       "description": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
-      "stars": 145790,
-      "stars_formatted": "146k",
-      "forks": 9351,
-      "open_issues": 10772,
-      "version": "v1.4.283",
+      "stars": 148832,
+      "stars_formatted": "149k",
+      "forks": 9533,
+      "open_issues": 10185,
+      "version": "v1.4.285",
       "license": "MIT",
-      "last_updated": "2026-11-30",
-      "fetched_at": "2026-11-30 06:20:28Z"
+      "last_updated": "2026-12-01",
+      "fetched_at": "2026-12-01 14:26:30Z"
     },
     "supabase/agent-skills": {
       "repo": "supabase/agent-skills",
@@ -864,14 +864,14 @@
       "owner": "supabase",
       "html_url": "https://github.com/supabase/agent-skills",
       "description": "Agent Skills to help developers using AI agents with Supabase",
-      "stars": 3163,
+      "stars": 3173,
       "stars_formatted": "3.2k",
-      "forks": 282,
-      "open_issues": 537,
+      "forks": 284,
+      "open_issues": 538,
       "version": "v0.1.9",
       "license": "MIT",
       "last_updated": "2026-11-12",
-      "fetched_at": "2026-11-30 06:20:30Z"
+      "fetched_at": "2026-12-01 14:26:34Z"
     },
     "vercel/ai": {
       "repo": "vercel/ai",
@@ -879,14 +879,14 @@
       "owner": "vercel",
       "html_url": "https://github.com/vercel/ai",
       "description": "The AI Toolkit for TypeScript. From the creators of Next.js, the AI SDK is a free open-source library for building AI-powered applications and agents ",
-      "stars": 28285,
+      "stars": 28315,
       "stars_formatted": "28.3k",
-      "forks": 5757,
-      "open_issues": 1786,
+      "forks": 5771,
+      "open_issues": 1825,
       "version": "vundefined",
       "license": "Other",
-      "last_updated": "2026-11-30",
-      "fetched_at": "2026-11-30 06:20:39Z"
+      "last_updated": "2026-12-01",
+      "fetched_at": "2026-12-01 14:26:46Z"
     },
     "vercel/turborepo": {
       "repo": "vercel/turborepo",
@@ -894,14 +894,14 @@
       "owner": "vercel",
       "html_url": "https://github.com/vercel/turborepo",
       "description": "The build system for coding agents.",
-      "stars": 31403,
+      "stars": 31408,
       "stars_formatted": "31.4k",
       "forks": 2508,
-      "open_issues": 76,
+      "open_issues": 46,
       "version": "@vercel/webpack-node-module-trace@0.0.4",
       "license": "MIT",
-      "last_updated": "2026-11-29",
-      "fetched_at": "2026-11-30 06:20:40Z"
+      "last_updated": "2026-12-01",
+      "fetched_at": "2026-12-01 14:26:47Z"
     },
     "addyosmani/web-quality-skills": {
       "repo": "addyosmani/web-quality-skills",
@@ -909,14 +909,14 @@
       "owner": "addyosmani",
       "html_url": "https://github.com/addyosmani/web-quality-skills",
       "description": "Agent Skills for optimizing web quality based on Lighthouse and Core Web Vitals.",
-      "stars": 3150,
-      "stars_formatted": "3.1k",
+      "stars": 3160,
+      "stars_formatted": "3.2k",
       "forks": 273,
       "open_issues": 9,
       "version": "latest",
       "license": "MIT",
       "last_updated": "2026-08-24",
-      "fetched_at": "2026-11-30 06:19:19Z"
+      "fetched_at": "2026-12-01 14:24:35Z"
     },
     "emilkowalski/skills": {
       "repo": "emilkowalski/skills",
@@ -924,14 +924,14 @@
       "owner": "emilkowalski",
       "html_url": "https://github.com/emilkowalski/skills",
       "description": "Skills for Designers and Engineers.",
-      "stars": 61303,
-      "stars_formatted": "61.3k",
-      "forks": 3664,
-      "open_issues": 3,
+      "stars": 61748,
+      "stars_formatted": "61.7k",
+      "forks": 3698,
+      "open_issues": 4,
       "version": "latest",
       "license": "MIT",
       "last_updated": "2026-11-29",
-      "fetched_at": "2026-11-30 06:19:40Z"
+      "fetched_at": "2026-12-01 14:25:10Z"
     },
     "expo/skills": {
       "repo": "expo/skills",
@@ -939,14 +939,14 @@
       "owner": "expo",
       "html_url": "https://github.com/expo/skills",
       "description": "A collection of AI agent skills for working with Expo projects and Expo Application Services",
-      "stars": 4262,
+      "stars": 4275,
       "stars_formatted": "4.3k",
       "forks": 286,
-      "open_issues": 106,
+      "open_issues": 103,
       "version": "latest",
       "license": "MIT",
-      "last_updated": "2026-11-27",
-      "fetched_at": "2026-11-30 06:19:42Z"
+      "last_updated": "2026-11-30",
+      "fetched_at": "2026-12-01 14:25:13Z"
     },
     "googleworkspace/cli": {
       "repo": "googleworkspace/cli",
@@ -954,14 +954,14 @@
       "owner": "googleworkspace",
       "html_url": "https://github.com/googleworkspace/cli",
       "description": " Community CLI for Google Workspace APIs.",
-      "stars": 32575,
+      "stars": 32591,
       "stars_formatted": "32.6k",
       "forks": 2025,
       "open_issues": 136,
       "version": "v0.22.5",
       "license": "Apache-2.0",
       "last_updated": "2026-11-24",
-      "fetched_at": "2026-11-30 06:19:51Z"
+      "fetched_at": "2026-12-01 14:25:29Z"
     },
     "greensock/gsap-skills": {
       "repo": "greensock/gsap-skills",
@@ -969,14 +969,14 @@
       "owner": "greensock",
       "html_url": "https://github.com/greensock/gsap-skills",
       "description": "Official AI skills for GSAP. These skills teach AI coding agents how to correctly use GSAP (GreenSock Animation Platform), including best practices, common animation patterns, and plugin usage.",
-      "stars": 19309,
-      "stars_formatted": "19.3k",
-      "forks": 1244,
+      "stars": 19371,
+      "stars_formatted": "19.4k",
+      "forks": 1249,
       "open_issues": 19,
       "version": "latest",
       "license": "MIT",
       "last_updated": "2026-07-29",
-      "fetched_at": "2026-11-30 06:19:52Z"
+      "fetched_at": "2026-12-01 14:25:31Z"
     },
     "kepano/obsidian-skills": {
       "repo": "obsidianmd/obsidian-skills",
@@ -984,14 +984,14 @@
       "owner": "obsidianmd",
       "html_url": "https://github.com/obsidianmd/obsidian-skills",
       "description": "Teach your agent to use Obsidian and open formats including Markdown, Bases, JSON Canvas.",
-      "stars": 55121,
-      "stars_formatted": "55.1k",
-      "forks": 3920,
-      "open_issues": 8,
+      "stars": 55509,
+      "stars_formatted": "55.5k",
+      "forks": 3936,
+      "open_issues": 10,
       "version": "1.2.3",
       "license": "MIT",
       "last_updated": "2026-11-26",
-      "fetched_at": "2026-11-30 06:20:01Z"
+      "fetched_at": "2026-12-01 14:25:47Z"
     },
     "stripe/ai": {
       "repo": "stripe/ai",
@@ -999,14 +999,14 @@
       "owner": "stripe",
       "html_url": "https://github.com/stripe/ai",
       "description": "One-stop shop for building AI-powered products and businesses with Stripe.",
-      "stars": 2101,
+      "stars": 2106,
       "stars_formatted": "2.1k",
       "forks": 393,
       "open_issues": 53,
       "version": "ai-packages-final",
       "license": "MIT",
       "last_updated": "2026-11-25",
-      "fetched_at": "2026-11-30 06:20:29Z"
+      "fetched_at": "2026-12-01 14:26:32Z"
     },
     "trailofbits/skills": {
       "repo": "trailofbits/skills",
@@ -1014,14 +1014,14 @@
       "owner": "trailofbits",
       "html_url": "https://github.com/trailofbits/skills",
       "description": "Trail of Bits skills for security research, vulnerability detection, and audit workflows",
-      "stars": 8505,
-      "stars_formatted": "8.5k",
-      "forks": 743,
-      "open_issues": 178,
+      "stars": 8571,
+      "stars_formatted": "8.6k",
+      "forks": 747,
+      "open_issues": 179,
       "version": "latest",
       "license": "CC-BY-SA-4.0",
       "last_updated": "2026-11-27",
-      "fetched_at": "2026-11-30 06:20:32Z"
+      "fetched_at": "2026-12-01 14:26:37Z"
     },
     "vercel-labs/agent-skills": {
       "repo": "vercel-labs/agent-skills",
@@ -1029,14 +1029,14 @@
       "owner": "vercel-labs",
       "html_url": "https://github.com/vercel-labs/agent-skills",
       "description": "Vercel's official collection of agent skills",
-      "stars": 35192,
-      "stars_formatted": "35.2k",
-      "forks": 3072,
-      "open_issues": 205,
+      "stars": 35283,
+      "stars_formatted": "35.3k",
+      "forks": 3081,
+      "open_issues": 204,
       "version": "agent-skills-dd089a8c752c966dee8bf0f27cb625ba193ffd9e",
       "license": "Other",
       "last_updated": "2026-11-20",
-      "fetched_at": "2026-11-30 06:20:37Z"
+      "fetched_at": "2026-12-01 14:26:44Z"
     },
     "vercel-labs/skills": {
       "repo": "vercel-labs/skills",
@@ -1044,14 +1044,14 @@
       "owner": "vercel-labs",
       "html_url": "https://github.com/vercel-labs/skills",
       "description": "The open agent skills tool - npx skills",
-      "stars": 41418,
-      "stars_formatted": "41.4k",
-      "forks": 3689,
+      "stars": 41572,
+      "stars_formatted": "41.6k",
+      "forks": 3702,
       "open_issues": 817,
       "version": "v1.9.1",
       "license": "MIT",
-      "last_updated": "2026-11-30",
-      "fetched_at": "2026-11-30 06:20:38Z"
+      "last_updated": "2026-12-01",
+      "fetched_at": "2026-12-01 14:26:45Z"
     },
     "coreyhaines31/marketingskills": {
       "repo": "coreyhaines31/marketingskills",
@@ -1059,14 +1059,14 @@
       "owner": "coreyhaines31",
       "html_url": "https://github.com/coreyhaines31/marketingskills",
       "description": "Marketing skills for Claude Code and AI agents. CRO, copywriting, SEO, analytics, and growth engineering.",
-      "stars": 63479,
-      "stars_formatted": "63.5k",
-      "forks": 9264,
-      "open_issues": 97,
+      "stars": 63731,
+      "stars_formatted": "63.7k",
+      "forks": 9299,
+      "open_issues": 103,
       "version": "v2.14.29",
       "license": "MIT",
       "last_updated": "2026-11-26",
-      "fetched_at": "2026-11-30 06:19:36Z"
+      "fetched_at": "2026-12-01 14:25:02Z"
     },
     "google-labs-code/stitch-skills": {
       "repo": "google-labs-code/stitch-skills",
@@ -1074,14 +1074,14 @@
       "owner": "google-labs-code",
       "html_url": "https://github.com/google-labs-code/stitch-skills",
       "description": "A library of Agent Skills designed to work with the Stitch MCP server. Each skill follows the Agent Skills open standard, for compatibility with coding agents such as Antigravity, Gemini CLI, Claude Code, Cursor.",
-      "stars": 14479,
-      "stars_formatted": "14.5k",
-      "forks": 1759,
-      "open_issues": 25,
+      "stars": 15123,
+      "stars_formatted": "15.1k",
+      "forks": 1811,
+      "open_issues": 33,
       "version": "v1.0",
       "license": "Apache-2.0",
-      "last_updated": "2026-11-30",
-      "fetched_at": "2026-11-30 06:19:48Z"
+      "last_updated": "2026-12-01",
+      "fetched_at": "2026-12-01 14:25:25Z"
     },
     "herdrdev/herdr": {
       "repo": "herdrdev/herdr",
@@ -1089,14 +1089,14 @@
       "owner": "herdrdev",
       "html_url": "https://github.com/herdrdev/herdr",
       "description": "the runtime your coding agents live on",
-      "stars": 53574,
-      "stars_formatted": "53.6k",
-      "forks": 4321,
-      "open_issues": 574,
+      "stars": 53790,
+      "stars_formatted": "53.8k",
+      "forks": 4347,
+      "open_issues": 535,
       "version": "v0.9.5",
       "license": "Apache-2.0",
-      "last_updated": "2026-11-19",
-      "fetched_at": "2026-11-30 06:19:53Z"
+      "last_updated": "2026-12-01",
+      "fetched_at": "2026-12-01 14:25:32Z"
     },
     "heygen-com/hyperframes": {
       "repo": "heygen-com/hyperframes",
@@ -1104,14 +1104,14 @@
       "owner": "heygen-com",
       "html_url": "https://github.com/heygen-com/hyperframes",
       "description": "Open-source AI video editor: edit your own footage, or create and remake any video with Claude Code, Codex or the free Studio app. Write HTML, render MP4. By HeyGen.",
-      "stars": 92877,
-      "stars_formatted": "92.9k",
-      "forks": 8683,
-      "open_issues": 327,
-      "version": "v0.10.0",
+      "stars": 93841,
+      "stars_formatted": "93.8k",
+      "forks": 8789,
+      "open_issues": 318,
+      "version": "v0.10.4",
       "license": "Apache-2.0",
-      "last_updated": "2026-11-30",
-      "fetched_at": "2026-11-30 06:19:54Z"
+      "last_updated": "2026-12-01",
+      "fetched_at": "2026-12-01 14:25:34Z"
     },
     "jakubkrehel/skills": {
       "repo": "jakubkrehel/skills",
@@ -1119,14 +1119,14 @@
       "owner": "jakubkrehel",
       "html_url": "https://github.com/jakubkrehel/skills",
       "description": "A collection of agent skills that help you build great interfaces.",
-      "stars": 13083,
-      "stars_formatted": "13.1k",
-      "forks": 522,
+      "stars": 13156,
+      "stars_formatted": "13.2k",
+      "forks": 531,
       "open_issues": 1,
       "version": "latest",
       "license": "MIT",
       "last_updated": "2026-11-19",
-      "fetched_at": "2026-11-30 06:19:58Z"
+      "fetched_at": "2026-12-01 14:25:39Z"
     },
     "larksuite/cli": {
       "repo": "larksuite/cli",
@@ -1134,14 +1134,14 @@
       "owner": "larksuite",
       "html_url": "https://github.com/larksuite/cli",
       "description": "The official Lark/飞书 CLI tool, maintained by the larksuite team — built for humans and AI Agents. Covers core business domains including Messenger, Docs, Base, Sheets, Calendar, Mail, Tasks, Meetings, and more, with 200+ commands and 20+ AI Agent Skills.",
-      "stars": 18251,
+      "stars": 18265,
       "stars_formatted": "18.3k",
-      "forks": 1379,
-      "open_issues": 741,
+      "forks": 1380,
+      "open_issues": 735,
       "version": "v1.0.100",
       "license": "MIT",
       "last_updated": "2026-11-25",
-      "fetched_at": "2026-11-30 06:20:02Z"
+      "fetched_at": "2026-12-01 14:25:48Z"
     },
     "mcollina/skills": {
       "repo": "mcollina/skills",
@@ -1151,12 +1151,12 @@
       "description": "My own collection of skills for modern Node.js development",
       "stars": 1980,
       "stars_formatted": "2.0k",
-      "forks": 146,
+      "forks": 147,
       "open_issues": 12,
       "version": "latest",
       "license": "MIT",
       "last_updated": "2026-11-16",
-      "fetched_at": "2026-11-30 06:20:06Z"
+      "fetched_at": "2026-12-01 14:25:57Z"
     },
     "nutlope/hallmark": {
       "repo": "Nutlope/hallmark",
@@ -1164,14 +1164,14 @@
       "owner": "Nutlope",
       "html_url": "https://github.com/Nutlope/hallmark",
       "description": "Anti-AI-slop design skill for Claude Code, Cursor, and Codex.",
-      "stars": 63142,
-      "stars_formatted": "63.1k",
-      "forks": 3500,
-      "open_issues": 58,
+      "stars": 64079,
+      "stars_formatted": "64.1k",
+      "forks": 3569,
+      "open_issues": 59,
       "version": "latest",
       "license": "MIT",
       "last_updated": "2026-11-11",
-      "fetched_at": "2026-11-30 06:20:14Z"
+      "fetched_at": "2026-12-01 14:26:10Z"
     },
     "typesafe-ai/skills": {
       "repo": "typesafe-ai/skills",
@@ -1179,14 +1179,14 @@
       "owner": "typesafe-ai",
       "html_url": "https://github.com/typesafe-ai/skills",
       "description": "Agent skills for building with TypeSafe's System One API",
-      "stars": 2929,
+      "stars": 2932,
       "stars_formatted": "2.9k",
-      "forks": 190,
+      "forks": 192,
       "open_issues": 18,
       "version": "v0.6.2",
       "license": "MIT",
       "last_updated": "2026-10-23",
-      "fetched_at": "2026-11-30 06:20:34Z"
+      "fetched_at": "2026-12-01 14:26:39Z"
     },
     "wshobson/agents": {
       "repo": "wshobson/agents",
@@ -1194,14 +1194,14 @@
       "owner": "wshobson",
       "html_url": "https://github.com/wshobson/agents",
       "description": "Plugins, agents, skills, and commands for Claude Code, Codex CLI, Cursor, OpenCode, Antigravity CLI, GitHub Copilot, and Pi, written once in Markdown and adapted to each tool by generators with validation and evals.",
-      "stars": 43076,
+      "stars": 43108,
       "stars_formatted": "43.1k",
-      "forks": 4572,
+      "forks": 4574,
       "open_issues": 13,
       "version": "latest",
       "license": "MIT",
       "last_updated": "2026-11-30",
-      "fetched_at": "2026-11-30 06:20:41Z"
+      "fetched_at": "2026-12-01 14:26:49Z"
     },
     "bradautomates/claude-video": {
       "repo": "bradautomates/claude-video",
@@ -1209,14 +1209,14 @@
       "owner": "bradautomates",
       "html_url": "https://github.com/bradautomates/claude-video",
       "description": "Give Claude the ability to watch any video. /watch downloads, extracts frames, transcribes, hands it all to Claude.",
-      "stars": 22207,
-      "stars_formatted": "22.2k",
-      "forks": 2403,
-      "open_issues": 233,
+      "stars": 22330,
+      "stars_formatted": "22.3k",
+      "forks": 2422,
+      "open_issues": 234,
       "version": "v0.3.2",
       "license": "MIT",
       "last_updated": "2026-09-25",
-      "fetched_at": "2026-11-30 06:19:30Z"
+      "fetched_at": "2026-12-01 14:24:54Z"
     },
     "browser-act/skills": {
       "repo": "browser-act/skills",
@@ -1224,14 +1224,14 @@
       "owner": "browser-act",
       "html_url": "https://github.com/browser-act/skills",
       "description": "Browser automation CLI built for AI agents. Break through anti-bot walls, hand off to humans across platforms when stuck. Parallel multi-task execution, independent multi-session operation, isolated multi-account browsing.",
-      "stars": 6447,
-      "stars_formatted": "6.4k",
-      "forks": 352,
+      "stars": 6450,
+      "stars_formatted": "6.5k",
+      "forks": 353,
       "open_issues": 11,
       "version": "latest",
       "license": "MIT",
       "last_updated": "2026-11-04",
-      "fetched_at": "2026-11-30 06:19:30Z"
+      "fetched_at": "2026-12-01 14:24:55Z"
     },
     "daymade/claude-code-skills": {
       "repo": "daymade/claude-code-skills",
@@ -1239,14 +1239,14 @@
       "owner": "daymade",
       "html_url": "https://github.com/daymade/claude-code-skills",
       "description": "Professional Claude Code skills marketplace featuring production-ready skills for enhanced development workflows.",
-      "stars": 1553,
+      "stars": 1556,
       "stars_formatted": "1.6k",
-      "forks": 238,
+      "forks": 237,
       "open_issues": 11,
       "version": "v3.24.0",
       "license": "MIT",
-      "last_updated": "2026-11-30",
-      "fetched_at": "2026-11-30 06:19:37Z"
+      "last_updated": "2026-12-01",
+      "fetched_at": "2026-12-01 14:25:06Z"
     },
     "gamedev-skills/awesome-gamedev-agent-skills": {
       "repo": "gamedev-skills/awesome-gamedev-agent-skills",
@@ -1254,14 +1254,14 @@
       "owner": "gamedev-skills",
       "html_url": "https://github.com/gamedev-skills/awesome-gamedev-agent-skills",
       "description": "Make games with your AI coding agent: 79 game-dev skills and a router for Godot, Unity, Unreal, Roblox, three.js, Phaser and 6 more engines. Checked on the real engines.",
-      "stars": 12360,
-      "stars_formatted": "12.4k",
-      "forks": 1305,
+      "stars": 12606,
+      "stars_formatted": "12.6k",
+      "forks": 1334,
       "open_issues": 10,
       "version": "v2.0.0",
       "license": "Apache-2.0",
       "last_updated": "2026-11-30",
-      "fetched_at": "2026-11-30 06:19:44Z"
+      "fetched_at": "2026-12-01 14:25:19Z"
     },
     "github/awesome-copilot": {
       "repo": "github/awesome-copilot",
@@ -1269,14 +1269,14 @@
       "owner": "github",
       "html_url": "https://github.com/github/awesome-copilot",
       "description": "Community-contributed instructions, agents, skills, and configurations to help you make the most of GitHub Copilot.",
-      "stars": 41677,
+      "stars": 41732,
       "stars_formatted": "41.7k",
-      "forks": 5462,
-      "open_issues": 138,
+      "forks": 5476,
+      "open_issues": 130,
       "version": "latest",
       "license": "MIT",
-      "last_updated": "2026-11-30",
-      "fetched_at": "2026-11-30 06:19:47Z"
+      "last_updated": "2026-12-01",
+      "fetched_at": "2026-12-01 14:25:24Z"
     },
     "higgsfield-ai/skills": {
       "repo": "higgsfield-ai/skills",
@@ -1284,14 +1284,14 @@
       "owner": "higgsfield-ai",
       "html_url": "https://github.com/higgsfield-ai/skills",
       "description": "",
-      "stars": 2102,
+      "stars": 2115,
       "stars_formatted": "2.1k",
-      "forks": 374,
+      "forks": 375,
       "open_issues": 7,
       "version": "latest",
       "license": "MIT",
       "last_updated": "2026-11-05",
-      "fetched_at": "2026-11-30 06:19:55Z"
+      "fetched_at": "2026-12-01 14:25:35Z"
     },
     "latent-spaces/brag": {
       "repo": "latent-spaces/brag",
@@ -1299,14 +1299,14 @@
       "owner": "latent-spaces",
       "html_url": "https://github.com/latent-spaces/brag",
       "description": "You built it. Now brag. Turn the project you just created into a short, shareable launch video with one command.",
-      "stars": 22949,
-      "stars_formatted": "22.9k",
-      "forks": 1780,
-      "open_issues": 8,
+      "stars": 23065,
+      "stars_formatted": "23.1k",
+      "forks": 1789,
+      "open_issues": 9,
       "version": "v0.6.0",
       "license": "MIT",
       "last_updated": "2026-11-15",
-      "fetched_at": "2026-11-30 06:20:03Z"
+      "fetched_at": "2026-12-01 14:25:50Z"
     },
     "vercel-labs/agent-browser": {
       "repo": "vercel-labs/agent-browser",
@@ -1314,14 +1314,14 @@
       "owner": "vercel-labs",
       "html_url": "https://github.com/vercel-labs/agent-browser",
       "description": "Browser automation CLI for AI agents",
-      "stars": 54690,
-      "stars_formatted": "54.7k",
-      "forks": 3812,
-      "open_issues": 511,
+      "stars": 54926,
+      "stars_formatted": "54.9k",
+      "forks": 3827,
+      "open_issues": 518,
       "version": "v0.45.0",
       "license": "Apache-2.0",
-      "last_updated": "2026-11-27",
-      "fetched_at": "2026-11-30 06:20:36Z"
+      "last_updated": "2026-12-01",
+      "fetched_at": "2026-12-01 14:26:42Z"
     },
     "vercel-labs/agent-desktop": {
       "repo": "vercel-labs/agent-desktop",
@@ -1329,14 +1329,14 @@
       "owner": "vercel-labs",
       "html_url": "https://github.com/vercel-labs/agent-desktop",
       "description": "Computer use CLI for AI agents",
-      "stars": 27433,
-      "stars_formatted": "27.4k",
-      "forks": 2053,
-      "open_issues": 236,
-      "version": "v1.3.1",
+      "stars": 27633,
+      "stars_formatted": "27.6k",
+      "forks": 2069,
+      "open_issues": 237,
+      "version": "v1.4.0",
       "license": "Apache-2.0",
-      "last_updated": "2026-11-29",
-      "fetched_at": "2026-11-30 06:20:37Z"
+      "last_updated": "2026-11-30",
+      "fetched_at": "2026-12-01 14:26:43Z"
     },
     "wheresryan22/anatomy": {
       "repo": "wheresryan22/anatomy",
@@ -1344,14 +1344,14 @@
       "owner": "wheresryan22",
       "html_url": "https://github.com/wheresryan22/anatomy",
       "description": "An agent skill for creating detailed, interactive isometric illustrations of real-world machines and complex systems. Generates polished SVGs with optional WebGL shaders and 3D effects.",
-      "stars": 29807,
-      "stars_formatted": "29.8k",
-      "forks": 2532,
+      "stars": 29992,
+      "stars_formatted": "30.0k",
+      "forks": 2550,
       "open_issues": 72,
       "version": "v1.1.0",
       "license": "MIT",
       "last_updated": "2026-10-18",
-      "fetched_at": "2026-11-30 06:20:40Z"
+      "fetched_at": "2026-12-01 14:26:48Z"
     },
     "barty-bart/motion-graphics": {
       "repo": "Barty-Bart/motion-graphics",
@@ -1359,14 +1359,14 @@
       "owner": "Barty-Bart",
       "html_url": "https://github.com/Barty-Bart/motion-graphics",
       "description": "Motion-graphics skills for Claude Code and Codex.",
-      "stars": 1599,
+      "stars": 1632,
       "stars_formatted": "1.6k",
-      "forks": 205,
+      "forks": 208,
       "open_issues": 3,
       "version": "latest",
       "license": "Other",
       "last_updated": "2026-10-13",
-      "fetched_at": "2026-11-30 06:19:27Z"
+      "fetched_at": "2026-12-01 14:24:47Z"
     },
     "benjitaylor/skills": {
       "repo": "benjitaylor/skills",
@@ -1374,14 +1374,14 @@
       "owner": "benjitaylor",
       "html_url": "https://github.com/benjitaylor/skills",
       "description": "Skills for AI coding agents.",
-      "stars": 4298,
+      "stars": 4337,
       "stars_formatted": "4.3k",
-      "forks": 268,
+      "forks": 270,
       "open_issues": 2,
       "version": "stageshow-v1.1.1",
       "license": "Other",
       "last_updated": "2026-11-05",
-      "fetched_at": "2026-11-30 06:19:27Z"
+      "fetched_at": "2026-12-01 14:24:49Z"
     },
     "binance/binance-skills-hub": {
       "repo": "binance/binance-skills-hub",
@@ -1389,14 +1389,14 @@
       "owner": "binance",
       "html_url": "https://github.com/binance/binance-skills-hub",
       "description": "Binance Skills Hub is an open skills marketplace that gives AI agents native access to crypto",
-      "stars": 1234,
+      "stars": 1235,
       "stars_formatted": "1.2k",
       "forks": 291,
       "open_issues": 41,
       "version": "latest",
       "license": "Other",
       "last_updated": "2026-11-12",
-      "fetched_at": "2026-11-30 06:19:29Z"
+      "fetched_at": "2026-12-01 14:24:52Z"
     },
     "jakubkrehel/make-interfaces-feel-better": {
       "repo": "jakubkrehel/make-interfaces-feel-better",
@@ -1404,14 +1404,14 @@
       "owner": "jakubkrehel",
       "html_url": "https://github.com/jakubkrehel/make-interfaces-feel-better",
       "description": "An agent skill that helps make your interface feel better.",
-      "stars": 4395,
+      "stars": 4421,
       "stars_formatted": "4.4k",
-      "forks": 194,
+      "forks": 195,
       "open_issues": 1,
       "version": "latest",
       "license": "MIT",
       "last_updated": "2026-11-18",
-      "fetched_at": "2026-11-30 06:19:57Z"
+      "fetched_at": "2026-12-01 14:25:38Z"
     },
     "jeremylongshore/tons-of-skills-marketplace": {
       "repo": "jeremylongshore/tons-of-skills-marketplace",
@@ -1419,14 +1419,14 @@
       "owner": "jeremylongshore",
       "html_url": "https://github.com/jeremylongshore/tons-of-skills-marketplace",
       "description": "Model-agnostic agent-skills platform with a harness-free canonical layer, verified adapters, and the ccpi package manager. Explore at tonsofskills.com.",
-      "stars": 2957,
+      "stars": 2961,
       "stars_formatted": "3.0k",
-      "forks": 440,
-      "open_issues": 20,
+      "forks": 439,
+      "open_issues": 22,
       "version": "v4.33.0",
       "license": "MIT",
-      "last_updated": "2026-11-29",
-      "fetched_at": "2026-11-30 06:20:00Z"
+      "last_updated": "2026-12-01",
+      "fetched_at": "2026-12-01 14:25:41Z"
     },
     "2dmurali/review-loop-skill": {
       "repo": "2dmurali/review-loop-skill",
@@ -1441,7 +1441,7 @@
       "version": "latest",
       "license": "Other",
       "last_updated": "2026-05-08",
-      "fetched_at": "2026-11-30 06:19:07Z"
+      "fetched_at": "2026-12-01 14:24:17Z"
     },
     "arvindrk/extract-design-system": {
       "repo": "arvindrk/extract-design-system",
@@ -1449,14 +1449,14 @@
       "owner": "arvindrk",
       "html_url": "https://github.com/arvindrk/extract-design-system",
       "description": "Extract design tokens (colors, typography, spacing, border radius, shadows) from any public website. Generates JSON and CSS custom properties for local projects. Available as an AI agent skill (Claude, Cursor, Codex) and standalone CLI.",
-      "stars": 350,
-      "stars_formatted": "350",
+      "stars": 354,
+      "stars_formatted": "354",
       "forks": 37,
       "open_issues": 4,
       "version": "v0.1.11",
       "license": "MIT",
       "last_updated": "2026-09-05",
-      "fetched_at": "2026-11-30 06:19:24Z"
+      "fetched_at": "2026-12-01 14:24:44Z"
     },
     "better-auth/skills": {
       "repo": "better-auth/skills",
@@ -1464,14 +1464,14 @@
       "owner": "better-auth",
       "html_url": "https://github.com/better-auth/skills",
       "description": "",
-      "stars": 233,
-      "stars_formatted": "233",
+      "stars": 234,
+      "stars_formatted": "234",
       "forks": 37,
       "open_issues": 2,
       "version": "latest",
       "license": "Other",
       "last_updated": "2026-10-19",
-      "fetched_at": "2026-11-30 06:19:28Z"
+      "fetched_at": "2026-12-01 14:24:51Z"
     },
     "convex/agent-skills": {
       "repo": "convex/agent-skills",
@@ -1485,8 +1485,8 @@
       "open_issues": 11,
       "version": "latest",
       "license": "Apache-2.0",
-      "last_updated": "2026-11-20",
-      "fetched_at": "2026-11-30 06:19:35Z"
+      "last_updated": "2026-11-30",
+      "fetched_at": "2026-12-01 14:25:01Z"
     },
     "firecrawl/cli": {
       "repo": "firecrawl/cli",
@@ -1494,14 +1494,14 @@
       "owner": "firecrawl",
       "html_url": "https://github.com/firecrawl/cli",
       "description": "Firecrawl CLI and agent skills: search, scrape, and interact with the web from your terminal or any coding agent, plus parse, crawl, map, Agent and Monitor. Firecrawl is the context API for AI agents.",
-      "stars": 704,
-      "stars_formatted": "704",
-      "forks": 125,
-      "open_issues": 80,
+      "stars": 706,
+      "stars_formatted": "706",
+      "forks": 126,
+      "open_issues": 82,
       "version": "v1.30.0",
       "license": "Other",
-      "last_updated": "2026-11-29",
-      "fetched_at": "2026-11-30 06:19:43Z"
+      "last_updated": "2026-12-01",
+      "fetched_at": "2026-12-01 14:25:16Z"
     },
     "mastra-ai/skills": {
       "repo": "mastra-ai/skills",
@@ -1512,11 +1512,11 @@
       "stars": 108,
       "stars_formatted": "108",
       "forks": 14,
-      "open_issues": 2,
+      "open_issues": 0,
       "version": "latest",
       "license": "Other",
-      "last_updated": "2026-11-26",
-      "fetched_at": "2026-11-30 06:20:04Z"
+      "last_updated": "2026-12-01",
+      "fetched_at": "2026-12-01 14:25:53Z"
     },
     "momentic-ai/skills": {
       "repo": "momentic-ai/skills",
@@ -1530,8 +1530,8 @@
       "open_issues": 0,
       "version": "latest",
       "license": "Other",
-      "last_updated": "2026-11-28",
-      "fetched_at": "2026-11-30 06:20:10Z"
+      "last_updated": "2026-12-01",
+      "fetched_at": "2026-12-01 14:26:04Z"
     },
     "nrwl/nx-ai-agents-config": {
       "repo": "nrwl/nx-ai-agents-config",
@@ -1542,11 +1542,11 @@
       "stars": 29,
       "stars_formatted": "29",
       "forks": 9,
-      "open_issues": 15,
+      "open_issues": 19,
       "version": "latest",
       "license": "MIT",
-      "last_updated": "2026-11-27",
-      "fetched_at": "2026-11-30 06:20:14Z"
+      "last_updated": "2026-12-01",
+      "fetched_at": "2026-12-01 14:26:09Z"
     },
     "scrapegraphai/just-scrape": {
       "repo": "ScrapeGraphAI/just-scrape",
@@ -1554,14 +1554,14 @@
       "owner": "ScrapeGraphAI",
       "html_url": "https://github.com/ScrapeGraphAI/just-scrape",
       "description": "CLI for AI-powered web scraping, structured data extraction, web search, multi-page crawling, and scheduled   page-change monitoring  powered by the ScrapeGraph AI API. Turn any URL into markdown, HTML, screenshots,  links, images, summaries, or brand assets; pull structured JSON with a prompt + schema; watch pages on a cron  with webhook alert",
-      "stars": 77,
-      "stars_formatted": "77",
+      "stars": 78,
+      "stars_formatted": "78",
       "forks": 15,
       "open_issues": 6,
       "version": "latest",
       "license": "MIT",
       "last_updated": "2026-09-21",
-      "fetched_at": "2026-11-30 06:20:24Z"
+      "fetched_at": "2026-12-01 14:26:24Z"
     },
     "spillwavesolutions/design-doc-mermaid": {
       "repo": "SpillwaveSolutions/design-doc-mermaid",
@@ -1569,14 +1569,14 @@
       "owner": "SpillwaveSolutions",
       "html_url": "https://github.com/SpillwaveSolutions/design-doc-mermaid",
       "description": "design-doc-mermaid Claude Skill",
-      "stars": 191,
-      "stars_formatted": "191",
+      "stars": 192,
+      "stars_formatted": "192",
       "forks": 24,
       "open_issues": 11,
       "version": "v1.1.1",
       "license": "Other",
       "last_updated": "2026-08-24",
-      "fetched_at": "2026-11-30 06:20:27Z"
+      "fetched_at": "2026-12-01 14:26:29Z"
     },
     "clerk/skills": {
       "repo": "clerk/skills",
@@ -1586,12 +1586,12 @@
       "description": "AI Skills to enhance working with Clerk",
       "stars": 95,
       "stars_formatted": "95",
-      "forks": 5,
-      "open_issues": 14,
+      "forks": 6,
+      "open_issues": 17,
       "version": "latest",
       "license": "Other",
-      "last_updated": "2026-11-27",
-      "fetched_at": "2026-11-30 06:19:32Z"
+      "last_updated": "2026-12-01",
+      "fetched_at": "2026-12-01 14:24:56Z"
     },
     "currents-dev/playwright-best-practices-skill": {
       "repo": "currents-dev/playwright-best-practices-skill",
@@ -1599,14 +1599,14 @@
       "owner": "currents-dev",
       "html_url": "https://github.com/currents-dev/playwright-best-practices-skill",
       "description": "AI Skill for Playwright Best Practices—made by Currents.dev",
-      "stars": 446,
-      "stars_formatted": "446",
+      "stars": 447,
+      "stars_formatted": "447",
       "forks": 66,
       "open_issues": 0,
       "version": "latest",
       "license": "MIT",
       "last_updated": "2026-11-08",
-      "fetched_at": "2026-11-30 06:19:37Z"
+      "fetched_at": "2026-12-01 14:25:05Z"
     },
     "elevenlabs/skills": {
       "repo": "elevenlabs/skills",
@@ -1614,14 +1614,14 @@
       "owner": "elevenlabs",
       "html_url": "https://github.com/elevenlabs/skills",
       "description": "Collections of skills for building with ElevenLabs",
-      "stars": 601,
-      "stars_formatted": "601",
+      "stars": 602,
+      "stars_formatted": "602",
       "forks": 102,
       "open_issues": 6,
       "version": "latest",
       "license": "MIT",
-      "last_updated": "2026-11-26",
-      "fetched_at": "2026-11-30 06:19:39Z"
+      "last_updated": "2026-12-01",
+      "fetched_at": "2026-12-01 14:25:09Z"
     },
     "firebase/agent-skills": {
       "repo": "firebase/agent-skills",
@@ -1636,7 +1636,7 @@
       "version": "latest",
       "license": "Apache-2.0",
       "last_updated": "2026-11-09",
-      "fetched_at": "2026-11-30 06:19:42Z"
+      "fetched_at": "2026-12-01 14:25:14Z"
     },
     "neondatabase/agent-skills": {
       "repo": "neondatabase/agent-skills",
@@ -1647,11 +1647,11 @@
       "stars": 121,
       "stars_formatted": "121",
       "forks": 28,
-      "open_issues": 47,
+      "open_issues": 48,
       "version": "latest",
       "license": "Apache-2.0",
-      "last_updated": "2026-11-27",
-      "fetched_at": "2026-11-30 06:20:12Z"
+      "last_updated": "2026-11-30",
+      "fetched_at": "2026-12-01 14:26:06Z"
     },
     "prisma/skills": {
       "repo": "prisma/skills",
@@ -1662,11 +1662,11 @@
       "stars": 80,
       "stars_formatted": "80",
       "forks": 10,
-      "open_issues": 7,
+      "open_issues": 6,
       "version": "latest",
       "license": "MIT",
-      "last_updated": "2026-11-26",
-      "fetched_at": "2026-11-30 06:20:21Z"
+      "last_updated": "2026-12-01",
+      "fetched_at": "2026-12-01 14:26:19Z"
     },
     "solana-foundation/solana-dev-skill": {
       "repo": "solana-foundation/solana-dev-skill",
@@ -1674,14 +1674,14 @@
       "owner": "solana-foundation",
       "html_url": "https://github.com/solana-foundation/solana-dev-skill",
       "description": "Skills for agentic development on Solana",
-      "stars": 597,
-      "stars_formatted": "597",
+      "stars": 598,
+      "stars_formatted": "598",
       "forks": 138,
       "open_issues": 4,
       "version": "v2.8.0",
       "license": "MIT",
       "last_updated": "2026-11-04",
-      "fetched_at": "2026-11-30 06:20:26Z"
+      "fetched_at": "2026-12-01 14:26:28Z"
     },
     "stripe/link-cli": {
       "repo": "stripe/link-cli",
@@ -1689,14 +1689,14 @@
       "owner": "stripe",
       "html_url": "https://github.com/stripe/link-cli",
       "description": "Let your agents spend on your behalf. Your payment credentials are never exposed. You approve every purchase.",
-      "stars": 921,
-      "stars_formatted": "921",
-      "forks": 184,
-      "open_issues": 55,
-      "version": "@stripe/link-sdk@3.2.0",
+      "stars": 922,
+      "stars_formatted": "922",
+      "forks": 186,
+      "open_issues": 60,
+      "version": "@stripe/link-sdk@3.3.0",
       "license": "MIT",
-      "last_updated": "2026-11-25",
-      "fetched_at": "2026-11-30 06:20:30Z"
+      "last_updated": "2026-12-01",
+      "fetched_at": "2026-12-01 14:26:33Z"
     },
     "sveltejs/ai-tools": {
       "repo": "sveltejs/ai-tools",
@@ -1704,14 +1704,14 @@
       "owner": "sveltejs",
       "html_url": "https://github.com/sveltejs/ai-tools",
       "description": "The official svelte MCP for all your agentic needs.",
-      "stars": 348,
-      "stars_formatted": "348",
+      "stars": 349,
+      "stars_formatted": "349",
       "forks": 52,
       "open_issues": 44,
       "version": "@sveltejs/pi@0.1.0",
       "license": "MIT",
-      "last_updated": "2026-11-29",
-      "fetched_at": "2026-11-30 06:20:31Z"
+      "last_updated": "2026-12-01",
+      "fetched_at": "2026-12-01 14:26:35Z"
     },
     "atlassian/atlassian-mcp-server": {
       "repo": "atlassian/atlassian-mcp-server",
@@ -1719,14 +1719,14 @@
       "owner": "atlassian",
       "html_url": "https://github.com/atlassian/atlassian-mcp-server",
       "description": "Official remote MCP server for Atlassian. Securely connect Jira, Confluence, Jira Service Management, Bitbucket, and Compass to Claude, ChatGPT, Cursor, VS Code, and other AI tools using OAuth 2.1 or API tokens.",
-      "stars": 1200,
+      "stars": 1202,
       "stars_formatted": "1.2k",
-      "forks": 160,
-      "open_issues": 118,
+      "forks": 162,
+      "open_issues": 119,
       "version": "latest",
       "license": "Apache-2.0",
-      "last_updated": "2026-11-19",
-      "fetched_at": "2026-11-30 06:19:25Z"
+      "last_updated": "2026-11-30",
+      "fetched_at": "2026-12-01 14:24:45Z"
     },
     "semgrep/mcp-marketplace": {
       "repo": "semgrep/mcp-marketplace",
@@ -1749,14 +1749,14 @@
       "owner": "huggingface",
       "html_url": "https://github.com/huggingface/skills",
       "description": "Give your agents the power of the Hugging Face ecosystem",
-      "stars": 11431,
+      "stars": 11443,
       "stars_formatted": "11.4k",
-      "forks": 808,
-      "open_issues": 87,
+      "forks": 810,
+      "open_issues": 89,
       "version": "latest",
       "license": "Apache-2.0",
       "last_updated": "2026-11-26",
-      "fetched_at": "2026-11-30 06:19:56Z"
+      "fetched_at": "2026-12-01 14:25:36Z"
     },
     "greptileai/claude-plugin": {
       "repo": "greptileai/claude-plugin",
@@ -1839,14 +1839,14 @@
       "owner": "anthropics",
       "html_url": "https://github.com/anthropics/claude-plugins-official",
       "description": "Official, Anthropic-managed directory of high quality Claude Code Plugins.",
-      "stars": 48705,
-      "stars_formatted": "48.7k",
-      "forks": 5134,
-      "open_issues": 1348,
+      "stars": 48865,
+      "stars_formatted": "48.9k",
+      "forks": 5159,
+      "open_issues": 1351,
       "version": "latest",
       "license": "Apache-2.0",
-      "last_updated": "2026-11-29",
-      "fetched_at": "2026-11-30 06:19:22Z"
+      "last_updated": "2026-12-01",
+      "fetched_at": "2026-12-01 14:24:40Z"
     },
     "heydamir/unslop": {
       "repo": "heydamir/unslop",
@@ -1854,14 +1854,14 @@
       "owner": "heydamir",
       "html_url": "https://github.com/heydamir/unslop",
       "description": "A Claude skill that turns vibecoded, AI-looking UI into a designed interface",
-      "stars": 23679,
-      "stars_formatted": "23.7k",
-      "forks": 1496,
-      "open_issues": 25,
+      "stars": 24660,
+      "stars_formatted": "24.7k",
+      "forks": 1570,
+      "open_issues": 26,
       "version": "latest",
       "license": "CC-BY-4.0",
       "last_updated": "2026-11-15",
-      "fetched_at": "2026-11-30 06:19:54Z"
+      "fetched_at": "2026-12-01 14:25:33Z"
     },
     "googlechrome/modern-web-guidance-src": {
       "repo": "GoogleChrome/modern-web-guidance-src",
@@ -1869,14 +1869,14 @@
       "owner": "GoogleChrome",
       "html_url": "https://github.com/GoogleChrome/modern-web-guidance-src",
       "description": "Keep your coding agent up to date with the latest web best practices",
-      "stars": 11816,
-      "stars_formatted": "11.8k",
-      "forks": 825,
-      "open_issues": 405,
-      "version": "v1.0.2",
+      "stars": 12176,
+      "stars_formatted": "12.2k",
+      "forks": 798,
+      "open_issues": 390,
+      "version": "v1.0.3",
       "license": "Apache-2.0",
-      "last_updated": "2026-11-29",
-      "fetched_at": "2026-11-30 06:19:10Z"
+      "last_updated": "2026-12-01",
+      "fetched_at": "2026-12-01 14:24:22Z"
     },
     "GoogleCloudPlatform/data-agent-kit": {
       "repo": "GoogleCloudPlatform/data-agent-kit",
@@ -2004,14 +2004,14 @@
       "owner": "NousResearch",
       "html_url": "https://github.com/NousResearch/hermes-agent",
       "description": "The agent that grows with you",
-      "stars": 267075,
+      "stars": 267445,
       "stars_formatted": "267k",
-      "forks": 60709,
-      "open_issues": 54646,
+      "forks": 60845,
+      "open_issues": 54158,
       "version": "v2026.9.24",
       "license": "MIT",
-      "last_updated": "2026-11-30",
-      "fetched_at": "2026-11-30 06:19:15Z"
+      "last_updated": "2026-12-01",
+      "fetched_at": "2026-12-01 14:24:30Z"
     },
     "prime-skills/runcomfy-agent-skills": {
       "repo": "prime-skills/runcomfy-agent-skills",
@@ -2026,7 +2026,7 @@
       "version": "latest",
       "license": "MIT",
       "last_updated": "2026-05-15",
-      "fetched_at": "2026-11-30 06:20:20Z"
+      "fetched_at": "2026-12-01 14:26:18Z"
     },
     "microsoft/react-native-windows-samples": {
       "repo": "microsoft/react-native-windows-samples",
@@ -2037,11 +2037,11 @@
       "stars": 543,
       "stars_formatted": "543",
       "forks": 219,
-      "open_issues": 88,
+      "open_issues": 89,
       "version": "latest",
       "license": "MIT",
-      "last_updated": "2026-11-21",
-      "fetched_at": "2026-11-30 06:20:10Z"
+      "last_updated": "2026-12-01",
+      "fetched_at": "2026-12-01 14:26:02Z"
     },
     "getbusbar/busbar": {
       "repo": "GetBusbar/busbar",
@@ -2055,8 +2055,8 @@
       "open_issues": 4,
       "version": "v1.6.0-dev.5",
       "license": "Apache-2.0",
-      "last_updated": "2026-11-29",
-      "fetched_at": "2026-11-30 06:19:10Z"
+      "last_updated": "2026-12-01",
+      "fetched_at": "2026-12-01 14:24:21Z"
     },
     "modernrelay/omnigraph": {
       "repo": "ModernRelay/omnigraph",
@@ -2064,14 +2064,14 @@
       "owner": "ModernRelay",
       "html_url": "https://github.com/ModernRelay/omnigraph",
       "description": "Object-storage native graph database with branching and typed ontology",
-      "stars": 3360,
+      "stars": 3377,
       "stars_formatted": "3.4k",
-      "forks": 349,
-      "open_issues": 200,
+      "forks": 351,
+      "open_issues": 207,
       "version": "v0.17.1",
       "license": "MIT",
-      "last_updated": "2026-11-30",
-      "fetched_at": "2026-11-30 06:19:14Z"
+      "last_updated": "2026-12-01",
+      "fetched_at": "2026-12-01 14:24:28Z"
     },
     "nvidia/skillspector": {
       "repo": "NVIDIA/SkillSpector",
@@ -2079,14 +2079,14 @@
       "owner": "NVIDIA",
       "html_url": "https://github.com/NVIDIA/SkillSpector",
       "description": "Security scanner for AI agent skills. Detect vulnerabilities, malicious patterns, security risks, prompt injection, data exfiltration, and supply-chain risks in Claude Code, Codex, and MCP skills before you install them.",
-      "stars": 28235,
-      "stars_formatted": "28.2k",
-      "forks": 2538,
-      "open_issues": 186,
+      "stars": 28391,
+      "stars_formatted": "28.4k",
+      "forks": 2554,
+      "open_issues": 191,
       "version": "v2.13.7",
       "license": "Apache-2.0",
       "last_updated": "2026-11-29",
-      "fetched_at": "2026-11-30 06:19:14Z"
+      "fetched_at": "2026-12-01 14:24:29Z"
     },
     "panniantong/agent-reach": {
       "repo": "Panniantong/Agent-Reach",
@@ -2094,14 +2094,14 @@
       "owner": "Panniantong",
       "html_url": "https://github.com/Panniantong/Agent-Reach",
       "description": "Give your AI agent eyes to see the entire internet. Read & search Twitter, Reddit, YouTube, GitHub, Bilibili, XiaoHongShu — one CLI, zero API fees.",
-      "stars": 115986,
+      "stars": 116385,
       "stars_formatted": "116k",
-      "forks": 10452,
-      "open_issues": 172,
+      "forks": 10483,
+      "open_issues": 177,
       "version": "v1.6.1",
       "license": "MIT",
       "last_updated": "2026-11-24",
-      "fetched_at": "2026-11-30 06:19:16Z"
+      "fetched_at": "2026-12-01 14:24:32Z"
     },
     "tiger-ai-lab/websitebench": {
       "repo": "TIGER-AI-Lab/WebsiteBench",
@@ -2109,14 +2109,14 @@
       "owner": "TIGER-AI-Lab",
       "html_url": "https://github.com/TIGER-AI-Lab/WebsiteBench",
       "description": "Can AI agents rebuild websites through browser exploration?",
-      "stars": 857,
-      "stars_formatted": "857",
-      "forks": 55,
-      "open_issues": 102,
+      "stars": 874,
+      "stars_formatted": "874",
+      "forks": 56,
+      "open_issues": 104,
       "version": "latest",
       "license": "Apache-2.0",
       "last_updated": "2026-11-17",
-      "fetched_at": "2026-11-30 06:19:17Z"
+      "fetched_at": "2026-12-01 14:24:33Z"
     },
     "anthropics/defending-code-reference-harness": {
       "repo": "anthropics/defending-code-reference-harness",
@@ -2124,14 +2124,14 @@
       "owner": "anthropics",
       "html_url": "https://github.com/anthropics/defending-code-reference-harness",
       "description": "Skills for threat modeling, scanning, triage, patching, plus an autonomous scanning harness you can /customize",
-      "stars": 7820,
+      "stars": 7822,
       "stars_formatted": "7.8k",
-      "forks": 652,
+      "forks": 653,
       "open_issues": 22,
       "version": "latest",
       "license": "Other",
       "last_updated": "2026-08-06",
-      "fetched_at": "2026-11-30 06:19:23Z"
+      "fetched_at": "2026-12-01 14:24:41Z"
     },
     "anthropics/sandbox-runtime": {
       "repo": "anthropics/sandbox-runtime",
@@ -2139,14 +2139,14 @@
       "owner": "anthropics",
       "html_url": "https://github.com/anthropics/sandbox-runtime",
       "description": "A lightweight sandboxing tool for enforcing filesystem and network restrictions on arbitrary processes at the OS level, without requiring a container.",
-      "stars": 7333,
-      "stars_formatted": "7.3k",
-      "forks": 673,
-      "open_issues": 359,
+      "stars": 7355,
+      "stars_formatted": "7.4k",
+      "forks": 676,
+      "open_issues": 361,
       "version": "v0.0.83",
       "license": "Apache-2.0",
       "last_updated": "2026-11-13",
-      "fetched_at": "2026-11-30 06:19:23Z"
+      "fetched_at": "2026-12-01 14:24:42Z"
     },
     "freecodecamp/freecodecamp": {
       "repo": "freeCodeCamp/freeCodeCamp",
@@ -2154,14 +2154,14 @@
       "owner": "freeCodeCamp",
       "html_url": "https://github.com/freeCodeCamp/freeCodeCamp",
       "description": "freeCodeCamp.org's open-source codebase and curriculum. Learn math, programming, and computer science for free.",
-      "stars": 459751,
+      "stars": 459804,
       "stars_formatted": "460k",
-      "forks": 47355,
-      "open_issues": 155,
+      "forks": 47353,
+      "open_issues": 158,
       "version": "latest",
       "license": "BSD-3-Clause",
-      "last_updated": "2026-11-30",
-      "fetched_at": "2026-11-30 06:19:44Z"
+      "last_updated": "2026-12-01",
+      "fetched_at": "2026-12-01 14:25:18Z"
     },
     "jaywcjlove/github-rank": {
       "repo": "jaywcjlove/github-rank",
@@ -2169,14 +2169,14 @@
       "owner": "jaywcjlove",
       "html_url": "https://github.com/jaywcjlove/github-rank",
       "description": "🕷️Github China/Global User Ranking, Global Warehouse Star Ranking (Github Action is automatically updated daily).",
-      "stars": 2326,
+      "stars": 2325,
       "stars_formatted": "2.3k",
       "forks": 176,
       "open_issues": 12,
       "version": "v26.11.29",
       "license": "MIT",
       "last_updated": "2026-11-29",
-      "fetched_at": "2026-11-30 06:19:59Z"
+      "fetched_at": "2026-12-01 14:25:40Z"
     },
     "lemomo-ai/lemo-opuscar": {
       "repo": "lemomo-ai/lemo-opuscar",
@@ -2184,14 +2184,14 @@
       "owner": "lemomo-ai",
       "html_url": "https://github.com/lemomo-ai/lemo-opuscar",
       "description": "A toolbox of film styles made in code for Claude Code: 99 ready to use, and your own. Each style is a style prompt plus a demo film made entirely in code by Claude Opus 5.5, with no video model. By Lemomo. · 一套用代码做片的风格工具箱：99 种现成风格，也能做出你自己的",
-      "stars": 22938,
-      "stars_formatted": "22.9k",
-      "forks": 3026,
-      "open_issues": 1,
+      "stars": 23535,
+      "stars_formatted": "23.5k",
+      "forks": 3106,
+      "open_issues": 4,
       "version": "web",
       "license": "Other",
       "last_updated": "2026-11-26",
-      "fetched_at": "2026-11-30 06:20:03Z"
+      "fetched_at": "2026-12-01 14:25:51Z"
     },
     "maximhq/bifrost": {
       "repo": "maximhq/bifrost",
@@ -2199,14 +2199,14 @@
       "owner": "maximhq",
       "html_url": "https://github.com/maximhq/bifrost",
       "description": "Open-source, high-performance AI gateway that works as your LLM gateway, MCP gateway and agent gateway. One OpenAI-compatible API for 10,000+ models, with failover, load balancing, semantic caching, virtual keys, budgets and MCP Code Mode. Works with any SDK or agent and adds under 200µs of overhead at 5k RPS.",
-      "stars": 10115,
+      "stars": 10137,
       "stars_formatted": "10.1k",
-      "forks": 1672,
-      "open_issues": 1687,
+      "forks": 1680,
+      "open_issues": 1714,
       "version": "transports/v2.7.0",
       "license": "Apache-2.0",
-      "last_updated": "2026-11-30",
-      "fetched_at": "2026-11-30 06:20:05Z"
+      "last_updated": "2026-12-01",
+      "fetched_at": "2026-12-01 14:25:56Z"
     },
     "star-history/star-history": {
       "repo": "star-history/star-history",
@@ -2214,14 +2214,14 @@
       "owner": "star-history",
       "html_url": "https://github.com/star-history/star-history",
       "description": "The de facto GitHub star history graph.",
-      "stars": 9798,
+      "stars": 9800,
       "stars_formatted": "9.8k",
-      "forks": 380,
+      "forks": 381,
       "open_issues": 10,
       "version": "latest",
       "license": "MIT",
       "last_updated": "2026-11-01",
-      "fetched_at": "2026-11-30 06:20:28Z"
+      "fetched_at": "2026-12-01 14:26:32Z"
     },
     "tashfeenahmed/freellmapi": {
       "repo": "tashfeenahmed/freellmapi",
@@ -2229,14 +2229,14 @@
       "owner": "tashfeenahmed",
       "html_url": "https://github.com/tashfeenahmed/freellmapi",
       "description": "10.1 billion tokens per month. 87 free LLM providers. 1,313 free model endpoints. All behind one /v1 endpoint, plus any custom OpenAI-compatible endpoint. Smart routing, automatic failover, encrypted keys. Personal experimentation only.",
-      "stars": 60322,
-      "stars_formatted": "60.3k",
-      "forks": 8762,
-      "open_issues": 54,
-      "version": "v0.16.55",
+      "stars": 60942,
+      "stars_formatted": "60.9k",
+      "forks": 8871,
+      "open_issues": 25,
+      "version": "v0.16.57",
       "license": "MIT",
-      "last_updated": "2026-11-29",
-      "fetched_at": "2026-11-30 06:20:31Z"
+      "last_updated": "2026-12-01",
+      "fetched_at": "2026-12-01 14:26:36Z"
     },
     "deepseek-ai/deepseek-r1": {
       "repo": "deepseek-ai/DeepSeek-R1",
@@ -2244,14 +2244,14 @@
       "owner": "deepseek-ai",
       "html_url": "https://github.com/deepseek-ai/DeepSeek-R1",
       "description": "",
-      "stars": 92058,
+      "stars": 92057,
       "stars_formatted": "92.1k",
-      "forks": 11657,
+      "forks": 11653,
       "open_issues": 45,
       "version": "v1.0.0",
       "license": "MIT",
       "last_updated": "2025-06-27",
-      "fetched_at": "2026-11-30 06:19:38Z"
+      "fetched_at": "2026-12-01 14:25:08Z"
     },
     "huggingface/smolagents": {
       "repo": "huggingface/smolagents",
@@ -2259,14 +2259,14 @@
       "owner": "huggingface",
       "html_url": "https://github.com/huggingface/smolagents",
       "description": "🤗 smolagents: a barebones library for agents that think in code.",
-      "stars": 30591,
+      "stars": 30613,
       "stars_formatted": "30.6k",
-      "forks": 3265,
-      "open_issues": 609,
+      "forks": 3271,
+      "open_issues": 626,
       "version": "v1.26.0",
       "license": "Apache-2.0",
-      "last_updated": "2026-11-26",
-      "fetched_at": "2026-11-30 06:19:56Z"
+      "last_updated": "2026-11-30",
+      "fetched_at": "2026-12-01 14:25:37Z"
     },
     "openai/openai-agents-python": {
       "repo": "openai/openai-agents-python",
@@ -2274,14 +2274,14 @@
       "owner": "openai",
       "html_url": "https://github.com/openai/openai-agents-python",
       "description": "A lightweight, powerful framework for multi-agent workflows",
-      "stars": 30938,
-      "stars_formatted": "30.9k",
-      "forks": 5142,
-      "open_issues": 84,
+      "stars": 30972,
+      "stars_formatted": "31.0k",
+      "forks": 5151,
+      "open_issues": 44,
       "version": "v1.0.0-alpha.2",
       "license": "MIT",
-      "last_updated": "2026-11-30",
-      "fetched_at": "2026-11-30 06:20:17Z"
+      "last_updated": "2026-12-01",
+      "fetched_at": "2026-12-01 14:26:14Z"
     },
     "pydantic/pydantic-ai": {
       "repo": "pydantic/pydantic-ai",
@@ -2289,14 +2289,14 @@
       "owner": "pydantic",
       "html_url": "https://github.com/pydantic/pydantic-ai",
       "description": "How Python does AI. Agents, realtime voice, image generation, embeddings. Every model, every interface, typed end to end.",
-      "stars": 21456,
+      "stars": 21482,
       "stars_formatted": "21.5k",
-      "forks": 3323,
-      "open_issues": 2190,
+      "forks": 3340,
+      "open_issues": 2463,
       "version": "v2.77.0",
       "license": "MIT",
-      "last_updated": "2026-11-30",
-      "fetched_at": "2026-11-30 06:20:21Z"
+      "last_updated": "2026-12-01",
+      "fetched_at": "2026-12-01 14:26:21Z"
     }
   }
 }
