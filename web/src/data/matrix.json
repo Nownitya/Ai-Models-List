@@ -4,7 +4,7 @@
     "totalFrameworks": 129,
     "totalDocs": 57,
     "totalPrompts": 3,
-    "totalStars": 5564300,
+    "totalStars": 5584951,
     "categories": [
       {
         "id": "01-core-engineering",
@@ -77,31 +77,31 @@
         "repo": "agentskills/agentskills",
         "repoName": "Agent Skills Spec",
         "count": 65,
-        "stars": 27800
+        "stars": 27832
       },
       {
         "repo": "android/skills",
         "repoName": "Android SDK",
         "count": 36,
-        "stars": 10825
+        "stars": 10841
       },
       {
         "repo": "obra/superpowers",
         "repoName": "Superpowers",
         "count": 30,
-        "stars": 331383
+        "stars": 331317
       },
       {
         "repo": "garrytan/gstack",
         "repoName": "gstack",
         "count": 21,
-        "stars": 143168
+        "stars": 143269
       },
       {
         "repo": "mattpocock/skills",
         "repoName": "Matt Pocock",
         "count": 20,
-        "stars": 336879
+        "stars": 337816
       },
       {
         "repo": "GoogleCloudPlatform/data-agent-kit",
@@ -113,13 +113,13 @@
         "repo": "kotlin/kotlin-agent-skills",
         "repoName": "Kotlin & KMP",
         "count": 11,
-        "stars": 1150
+        "stars": 1153
       },
       {
         "repo": "open-gsd/gsd-core",
         "repoName": "GSD Core",
         "count": 7,
-        "stars": 11969
+        "stars": 12004
       },
       {
         "repo": "DietrichGebert/ponytail",
@@ -131,217 +131,217 @@
         "repo": "google/skills",
         "repoName": "Google Agent Skills",
         "count": 4,
-        "stars": 25370
+        "stars": 25473
       },
       {
         "repo": "anthropics/skills",
         "repoName": "Anthropic Skills",
         "count": 3,
-        "stars": 203068
+        "stars": 203603
       },
       {
         "repo": "graphify-labs/graphify",
         "repoName": "Graphify",
         "count": 3,
-        "stars": 155724
+        "stars": 156247
       },
       {
         "repo": "openhands/openhands",
         "repoName": "OpenHands",
         "count": 3,
-        "stars": 94678
+        "stars": 94761
       },
       {
         "repo": "googleapis/python-genai",
         "repoName": "Google GenAI SDK",
         "count": 3,
-        "stars": 4106
+        "stars": 4111
       },
       {
         "repo": "mempalace/mempalace",
         "repoName": "MemPalace",
         "count": 2,
-        "stars": 60774
+        "stars": 60796
       },
       {
         "repo": "kepano/obsidian-skills",
         "repoName": "Obsidian Brain",
         "count": 2,
-        "stars": 55509
+        "stars": 55825
       },
       {
         "repo": "vercel-labs/agent-browser",
         "repoName": "Agent Browser",
         "count": 2,
-        "stars": 54926
+        "stars": 55144
       },
       {
         "repo": "google/agents-cli",
         "repoName": "Google Agents CLI",
         "count": 2,
-        "stars": 6471
+        "stars": 6480
       },
       {
         "repo": "stripe/link-cli",
         "repoName": "Stripe",
         "count": 2,
-        "stars": 922
+        "stars": 925
       },
       {
         "repo": "coderabbitai/skills",
         "repoName": "CodeRabbit",
         "count": 2,
-        "stars": 231
+        "stars": 232
       },
       {
         "repo": "affaan-m/ecc",
         "repoName": "ECC (Everything Claude Code)",
         "count": 1,
-        "stars": 314170
+        "stars": 315209
       },
       {
         "repo": "multica-ai/andrej-karpathy-skills",
         "repoName": "Karpathy Guidelines",
         "count": 1,
-        "stars": 237713
+        "stars": 238047
       },
       {
         "repo": "dietrichgebert/ponytail",
         "repoName": "Ponytail",
         "count": 1,
-        "stars": 202669
+        "stars": 203584
       },
       {
         "repo": "nextlevelbuilder/ui-ux-pro-max-skill",
         "repoName": "UI/UX Pro Max",
         "count": 1,
-        "stars": 156779
+        "stars": 157549
       },
       {
         "repo": "stablyai/orca",
         "repoName": "Orca Agent",
         "count": 1,
-        "stars": 148832
+        "stars": 151420
       },
       {
         "repo": "openai/codex",
         "repoName": "OpenAI Codex",
         "count": 1,
-        "stars": 136987
+        "stars": 137118
       },
       {
         "repo": "shadcn/ui",
         "repoName": "shadcn/ui",
         "count": 1,
-        "stars": 129638
-      },
-      {
-        "repo": "juliusbrussee/caveman",
-        "repoName": "Caveman",
-        "count": 1,
-        "stars": 124150
+        "stars": 129792
       },
       {
         "repo": "leonxlnx/taste-skill",
         "repoName": "Taste Skill",
         "count": 1,
-        "stars": 123969
+        "stars": 124637
+      },
+      {
+        "repo": "juliusbrussee/caveman",
+        "repoName": "Caveman",
+        "count": 1,
+        "stars": 124443
       },
       {
         "repo": "browser-use/browser-use",
         "repoName": "browser-use",
         "count": 1,
-        "stars": 122484
+        "stars": 122583
       },
       {
         "repo": "addyosmani/agent-skills",
         "repoName": "Addy Osmani",
         "count": 1,
-        "stars": 121773
+        "stars": 122080
       },
       {
         "repo": "pbakaus/impeccable",
         "repoName": "Impeccable",
         "count": 1,
-        "stars": 120059
+        "stars": 120891
       },
       {
         "repo": "tt-a1i/archify",
         "repoName": "Archify",
         "count": 1,
-        "stars": 102040
+        "stars": 102492
       },
       {
         "repo": "microsoft/playwright",
         "repoName": "Playwright",
         "count": 1,
-        "stars": 101494
+        "stars": 101617
       },
       {
         "repo": "egonex-ai/understand-anything",
         "repoName": "Understand Anything",
         "count": 1,
-        "stars": 95072
+        "stars": 95187
       },
       {
         "repo": "heygen-com/hyperframes",
         "repoName": "Hyperframes Media",
         "count": 1,
-        "stars": 93841
+        "stars": 94686
       },
       {
         "repo": "pingdotgg/t3code",
         "repoName": "T3 Code",
         "count": 1,
-        "stars": 85791
+        "stars": 87239
       },
       {
         "repo": "cloudflare/security-audit-skill",
         "repoName": "Cloudflare Security",
         "count": 1,
-        "stars": 80966
+        "stars": 81591
       },
       {
         "repo": "composiohq/awesome-claude-skills",
         "repoName": "Composio Gateway",
         "count": 1,
-        "stars": 80773
+        "stars": 80861
       },
       {
         "repo": "unslothai/unsloth",
         "repoName": "Unsloth AI",
         "count": 1,
-        "stars": 80592
+        "stars": 80651
       },
       {
         "repo": "upstash/context7",
         "repoName": "Context7",
         "count": 1,
-        "stars": 65736
+        "stars": 65793
       },
       {
         "repo": "nutlope/hallmark",
         "repoName": "Hallmark",
         "count": 1,
-        "stars": 64079
+        "stars": 65101
       },
       {
         "repo": "coreyhaines31/marketingskills",
         "repoName": "Marketing Skills",
         "count": 1,
-        "stars": 63731
+        "stars": 64003
       },
       {
         "repo": "emilkowalski/skills",
         "repoName": "Emil Kowalski",
         "count": 1,
-        "stars": 61748
+        "stars": 62144
       },
       {
         "repo": "herdrdev/herdr",
         "repoName": "Herdr",
         "count": 1,
-        "stars": 53790
+        "stars": 53940
       },
       {
         "repo": "getcursor/cursor",
@@ -353,13 +353,13 @@
         "repo": "getsentry/sentry",
         "repoName": "Sentry Diagnostics",
         "count": 1,
-        "stars": 45908
+        "stars": 45919
       },
       {
         "repo": "wshobson/agents",
         "repoName": "Agents",
         "count": 1,
-        "stars": 43108
+        "stars": 43153
       },
       {
         "repo": "semgrep/mcp-marketplace",
@@ -368,58 +368,58 @@
         "stars": 42000
       },
       {
-        "repo": "github/awesome-copilot",
-        "repoName": "Awesome Copilot",
-        "count": 1,
-        "stars": 41732
-      },
-      {
         "repo": "vercel-labs/skills",
         "repoName": "Vercel React Patterns",
         "count": 1,
-        "stars": 41572
+        "stars": 41978
+      },
+      {
+        "repo": "github/awesome-copilot",
+        "repoName": "Awesome Copilot",
+        "count": 1,
+        "stars": 41790
       },
       {
         "repo": "meta/astryx",
         "repoName": "Meta Astryx",
         "count": 1,
-        "stars": 34261
+        "stars": 34454
       },
       {
         "repo": "garrytan/gbrain",
         "repoName": "gbrain",
         "count": 1,
-        "stars": 33791
+        "stars": 33826
       },
       {
         "repo": "googleworkspace/cli",
         "repoName": "Google Workspace",
         "count": 1,
-        "stars": 32591
+        "stars": 32608
       },
       {
         "repo": "vercel/turborepo",
         "repoName": "Turborepo",
         "count": 1,
-        "stars": 31408
+        "stars": 31415
       },
       {
         "repo": "openai/openai-agents-python",
         "repoName": "Openai Agents Python",
         "count": 1,
-        "stars": 30972
+        "stars": 30989
       },
       {
         "repo": "huggingface/smolagents",
         "repoName": "Smolagents",
         "count": 1,
-        "stars": 30613
+        "stars": 30633
       },
       {
         "repo": "wheresryan22/anatomy",
         "repoName": "Anatomy",
         "count": 1,
-        "stars": 29992
+        "stars": 30198
       },
       {
         "repo": "greptileai/claude-plugin",
@@ -431,31 +431,31 @@
         "repo": "vercel/ai",
         "repoName": "Vercel AI SDK",
         "count": 1,
-        "stars": 28315
+        "stars": 28335
       },
       {
         "repo": "vercel-labs/agent-desktop",
         "repoName": "Agent Desktop",
         "count": 1,
-        "stars": 27633
-      },
-      {
-        "repo": "everyinc/compound-engineering-plugin",
-        "repoName": "Compound Engineering",
-        "count": 1,
-        "stars": 26289
+        "stars": 27790
       },
       {
         "repo": "google-research/harness2",
         "repoName": "Harness\u00b2",
         "count": 1,
-        "stars": 26207
+        "stars": 26449
+      },
+      {
+        "repo": "everyinc/compound-engineering-plugin",
+        "repoName": "Compound Engineering",
+        "count": 1,
+        "stars": 26306
       },
       {
         "repo": "heydamir/unslop",
         "repoName": "Unslop",
         "count": 1,
-        "stars": 24660
+        "stars": 25213
       },
       {
         "repo": "datadog-labs/claude-code-plugin",
@@ -467,25 +467,25 @@
         "repo": "latent-spaces/brag",
         "repoName": "Brag",
         "count": 1,
-        "stars": 23065
-      },
-      {
-        "repo": "snarktank/ralph",
-        "repoName": "Ralph Loop",
-        "count": 1,
-        "stars": 22383
+        "stars": 23164
       },
       {
         "repo": "bradautomates/claude-video",
         "repoName": "Claude Video",
         "count": 1,
-        "stars": 22330
+        "stars": 22491
+      },
+      {
+        "repo": "snarktank/ralph",
+        "repoName": "Ralph Loop",
+        "count": 1,
+        "stars": 22393
       },
       {
         "repo": "pydantic/pydantic-ai",
         "repoName": "Pydantic Ai",
         "count": 1,
-        "stars": 21482
+        "stars": 21511
       },
       {
         "repo": "posthog/ai-plugin",
@@ -494,16 +494,16 @@
         "stars": 21300
       },
       {
+        "repo": "greensock/gsap-skills",
+        "repoName": "GSAP Animation",
+        "count": 1,
+        "stars": 19445
+      },
+      {
         "repo": "sourcegraph-community/sourcegraph-claudecode-plugin",
         "repoName": "Sourcegraph Claudecode Plugin",
         "count": 1,
         "stars": 19400
-      },
-      {
-        "repo": "greensock/gsap-skills",
-        "repoName": "GSAP Animation",
-        "count": 1,
-        "stars": 19371
       },
       {
         "repo": "NousResearch/hermes-agent",
@@ -521,7 +521,7 @@
         "repo": "larksuite/cli",
         "repoName": "Cli",
         "count": 1,
-        "stars": 18265
+        "stars": 18274
       },
       {
         "repo": "astronomer/agents",
@@ -533,67 +533,67 @@
         "repo": "google-labs-code/stitch-skills",
         "repoName": "Stitch Skills",
         "count": 1,
-        "stars": 15123
+        "stars": 15643
       },
       {
         "repo": "jakubkrehel/skills",
         "repoName": "Skills",
         "count": 1,
-        "stars": 13156
+        "stars": 13277
       },
       {
         "repo": "gamedev-skills/awesome-gamedev-agent-skills",
         "repoName": "Awesome Gamedev Agent Skills",
         "count": 1,
-        "stars": 12606
+        "stars": 12903
       },
       {
         "repo": "huggingface/skills",
         "repoName": "Skills",
         "count": 1,
-        "stars": 11443
+        "stars": 11464
       },
       {
         "repo": "ranxianglei/billion-context",
         "repoName": "Billion-Context",
         "count": 1,
-        "stars": 8834
-      },
-      {
-        "repo": "trailofbits/skills",
-        "repoName": "Trail of Bits",
-        "count": 1,
-        "stars": 8571
+        "stars": 8941
       },
       {
         "repo": "remotion-dev/skills",
         "repoName": "Remotion",
         "count": 1,
-        "stars": 8529
+        "stars": 8623
+      },
+      {
+        "repo": "trailofbits/skills",
+        "repoName": "Trail of Bits",
+        "count": 1,
+        "stars": 8615
       },
       {
         "repo": "microsoft/tokeneconomizer",
         "repoName": "TokenEconomizer",
         "count": 1,
-        "stars": 8290
-      },
-      {
-        "repo": "anthropics/defending-code-reference-harness",
-        "repoName": "Defending Code Reference Harness",
-        "count": 1,
-        "stars": 7822
+        "stars": 8328
       },
       {
         "repo": "ethanplusai/sellbird",
         "repoName": "Sellbird",
         "count": 1,
-        "stars": 7721
+        "stars": 7866
+      },
+      {
+        "repo": "anthropics/defending-code-reference-harness",
+        "repoName": "Defending Code Reference Harness",
+        "count": 1,
+        "stars": 7843
       },
       {
         "repo": "anthropics/sandbox-runtime",
         "repoName": "Sandbox Runtime",
         "count": 1,
-        "stars": 7355
+        "stars": 7374
       },
       {
         "repo": "google-ai-edge/litert",
@@ -611,49 +611,49 @@
         "repo": "browser-act/skills",
         "repoName": "Skills",
         "count": 1,
-        "stars": 6450
+        "stars": 6453
       },
       {
         "repo": "jakubkrehel/make-interfaces-feel-better",
         "repoName": "Make Interfaces Feel Better",
         "count": 1,
-        "stars": 4421
+        "stars": 4443
       },
       {
         "repo": "benjitaylor/skills",
         "repoName": "Skills",
         "count": 1,
-        "stars": 4337
+        "stars": 4392
       },
       {
         "repo": "cloudflare/skills",
         "repoName": "Cloudflare Edge",
         "count": 1,
-        "stars": 3559
+        "stars": 3583
       },
       {
         "repo": "supabase/agent-skills",
         "repoName": "Supabase",
         "count": 1,
-        "stars": 3173
+        "stars": 3178
       },
       {
         "repo": "addyosmani/web-quality-skills",
         "repoName": "Addy Osmani A11y",
         "count": 1,
-        "stars": 3160
+        "stars": 3164
       },
       {
         "repo": "jeremylongshore/tons-of-skills-marketplace",
         "repoName": "Tons Of Skills Marketplace",
         "count": 1,
-        "stars": 2961
+        "stars": 2964
       },
       {
         "repo": "typesafe-ai/skills",
         "repoName": "Skills",
         "count": 1,
-        "stars": 2932
+        "stars": 2936
       },
       {
         "repo": "google-ai-edge/LiteRT-LM",
@@ -665,13 +665,13 @@
         "repo": "higgsfield-ai/skills",
         "repoName": "Skills",
         "count": 1,
-        "stars": 2115
+        "stars": 2131
       },
       {
         "repo": "mcollina/skills",
         "repoName": "Skills",
         "count": 1,
-        "stars": 1980
+        "stars": 1982
       },
       {
         "repo": "pypa/packaging",
@@ -683,25 +683,25 @@
         "repo": "microsoft/azure-skills",
         "repoName": "Microsoft Azure",
         "count": 1,
-        "stars": 1684
+        "stars": 1690
       },
       {
         "repo": "barty-bart/motion-graphics",
         "repoName": "Motion Graphics",
         "count": 1,
-        "stars": 1632
+        "stars": 1648
       },
       {
         "repo": "daymade/claude-code-skills",
         "repoName": "Claude Code Skills",
         "count": 1,
-        "stars": 1556
+        "stars": 1559
       },
       {
         "repo": "open-gsd/gsd-pi",
         "repoName": "GSD Pi",
         "count": 1,
-        "stars": 1399
+        "stars": 1400
       },
       {
         "repo": "binance/binance-skills-hub",
@@ -713,13 +713,13 @@
         "repo": "atlassian/atlassian-mcp-server",
         "repoName": "Atlassian Mcp Server",
         "count": 1,
-        "stars": 1202
+        "stars": 1204
       },
       {
         "repo": "firecrawl/cli",
         "repoName": "Firecrawl",
         "count": 1,
-        "stars": 706
+        "stars": 707
       },
       {
         "repo": "microsoft/react-native-windows-samples",
@@ -731,25 +731,25 @@
         "repo": "firebase/agent-skills",
         "repoName": "Firebase Agent Suite",
         "count": 1,
-        "stars": 533
+        "stars": 534
       },
       {
         "repo": "currents-dev/playwright-best-practices-skill",
         "repoName": "Playwright Best Practices Skill",
         "count": 1,
-        "stars": 447
+        "stars": 448
       },
       {
         "repo": "arvindrk/extract-design-system",
         "repoName": "Extract Design",
         "count": 1,
-        "stars": 354
+        "stars": 358
       },
       {
         "repo": "sveltejs/ai-tools",
         "repoName": "Svelte 5 Runes",
         "count": 1,
-        "stars": 349
+        "stars": 350
       },
       {
         "repo": "better-auth/skills",
@@ -761,13 +761,13 @@
         "repo": "uizze/uizze",
         "repoName": "Uizze UI Taste",
         "count": 1,
-        "stars": 161
+        "stars": 164
       },
       {
         "repo": "neondatabase/agent-skills",
         "repoName": "Neon Postgres",
         "count": 1,
-        "stars": 121
+        "stars": 122
       },
       {
         "repo": "mastra-ai/skills",
@@ -785,7 +785,7 @@
         "repo": "prisma/skills",
         "repoName": "Prisma ORM",
         "count": 1,
-        "stars": 80
+        "stars": 81
       },
       {
         "repo": "scrapegraphai/just-scrape",
@@ -803,7 +803,7 @@
         "repo": "prime-skills/runcomfy-agent-skills",
         "repoName": "RunComfy AI Media",
         "count": 1,
-        "stars": 66
+        "stars": 67
       },
       {
         "repo": "nrwl/nx-ai-agents-config",
@@ -860,7 +860,7 @@
       "repo": "agentskills/agentskills",
       "repoName": "Agent Skills Spec",
       "author": "agentskills",
-      "stars": 27800,
+      "stars": 27832,
       "starsFormatted": "27.8k",
       "description": "Specification and documentation for Agent Skills",
       "skillsCount": 65,
@@ -1404,7 +1404,7 @@
       "repo": "android/skills",
       "repoName": "Android SDK",
       "author": "android",
-      "stars": 10825,
+      "stars": 10841,
       "starsFormatted": "10.8k",
       "description": "Official Google Android developer agent skills covering CameraX, Compose UI, Navigation 3, ANR triage, and Play Store SDKs.",
       "skillsCount": 36,
@@ -1716,7 +1716,7 @@
       "repo": "obra/superpowers",
       "repoName": "Superpowers",
       "author": "obra",
-      "stars": 331383,
+      "stars": 331317,
       "starsFormatted": "331k",
       "description": "An agentic skills framework & software development methodology that works.",
       "skillsCount": 30,
@@ -1980,7 +1980,7 @@
       "repo": "garrytan/gstack",
       "repoName": "gstack",
       "author": "garrytan",
-      "stars": 143168,
+      "stars": 143269,
       "starsFormatted": "143k",
       "description": "Ship agent-written code you can trust: review, QA, a destructive-command guard and PRs that carry their own evidence, for Claude Code and other coding agents.",
       "skillsCount": 21,
@@ -2172,8 +2172,8 @@
       "repo": "mattpocock/skills",
       "repoName": "Matt Pocock",
       "author": "mattpocock",
-      "stars": 336879,
-      "starsFormatted": "337k",
+      "stars": 337816,
+      "starsFormatted": "338k",
       "description": "Skills for Real Engineers. Straight from my .agents directory.",
       "skillsCount": 20,
       "categoryId": "01-core-engineering",
@@ -2492,8 +2492,8 @@
       "repo": "kotlin/kotlin-agent-skills",
       "repoName": "Kotlin & KMP",
       "author": "kotlin",
-      "stars": 1150,
-      "starsFormatted": "1.1k",
+      "stars": 1153,
+      "starsFormatted": "1.2k",
       "description": "A collection of AI agent skills useful for projects using Kotlin language",
       "skillsCount": 11,
       "categoryId": "04-kotlin-kmp",
@@ -2604,7 +2604,7 @@
       "repo": "open-gsd/gsd-core",
       "repoName": "GSD Core",
       "author": "open-gsd",
-      "stars": 11969,
+      "stars": 12004,
       "starsFormatted": "12.0k",
       "description": "Git. Ship. Done - Core",
       "skillsCount": 7,
@@ -2685,7 +2685,7 @@
       "repoName": "Ponytail",
       "author": "DietrichGebert",
       "stars": 0,
-      "starsFormatted": "203k",
+      "starsFormatted": "204k",
       "description": "Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.",
       "skillsCount": 5,
       "categoryId": "09-autonomous-agents",
@@ -2748,8 +2748,8 @@
       "repo": "google/skills",
       "repoName": "Google Agent Skills",
       "author": "google",
-      "stars": 25370,
-      "starsFormatted": "25.4k",
+      "stars": 25473,
+      "starsFormatted": "25.5k",
       "description": "Agent Skills for Google products and technologies",
       "skillsCount": 4,
       "categoryId": "10-ai-infrastructure",
@@ -2804,8 +2804,8 @@
       "repo": "anthropics/skills",
       "repoName": "Anthropic Skills",
       "author": "anthropics",
-      "stars": 203068,
-      "starsFormatted": "203k",
+      "stars": 203603,
+      "starsFormatted": "204k",
       "description": "Public repository for Agent Skills",
       "skillsCount": 3,
       "categoryId": "01-core-engineering",
@@ -2852,7 +2852,7 @@
       "repo": "graphify-labs/graphify",
       "repoName": "Graphify",
       "author": "graphify-labs",
-      "stars": 155724,
+      "stars": 156247,
       "starsFormatted": "156k",
       "description": "Turn any codebase, with its docs, SQL schemas, configs, and PDFs, into a queryable knowledge graph. A /graphify skill for Claude Code, Cursor, Codex, and Gemini CLI: local deterministic AST parsing, every edge explained, no vector store.",
       "skillsCount": 3,
@@ -2900,8 +2900,8 @@
       "repo": "openhands/openhands",
       "repoName": "OpenHands",
       "author": "openhands",
-      "stars": 94678,
-      "starsFormatted": "94.7k",
+      "stars": 94761,
+      "starsFormatted": "94.8k",
       "description": "\ud83d\ude4c OpenHands: AI-Driven Development",
       "skillsCount": 3,
       "categoryId": "09-autonomous-agents",
@@ -2948,7 +2948,7 @@
       "repo": "googleapis/python-genai",
       "repoName": "Google GenAI SDK",
       "author": "googleapis",
-      "stars": 4106,
+      "stars": 4111,
       "starsFormatted": "4.1k",
       "description": "Google Gen AI Python SDK provides an interface for developers to integrate Google's generative models into their Python applications.",
       "skillsCount": 3,
@@ -2996,7 +2996,7 @@
       "repo": "mempalace/mempalace",
       "repoName": "MemPalace",
       "author": "mempalace",
-      "stars": 60774,
+      "stars": 60796,
       "starsFormatted": "60.8k",
       "description": "The best-benchmarked open-source AI memory system. And it's free.",
       "skillsCount": 2,
@@ -3036,8 +3036,8 @@
       "repo": "kepano/obsidian-skills",
       "repoName": "Obsidian Brain",
       "author": "kepano",
-      "stars": 55509,
-      "starsFormatted": "55.5k",
+      "stars": 55825,
+      "starsFormatted": "55.8k",
       "description": "Teach your agent to use Obsidian and open formats including Markdown, Bases, JSON Canvas.",
       "skillsCount": 2,
       "categoryId": "01-core-engineering",
@@ -3076,8 +3076,8 @@
       "repo": "vercel-labs/agent-browser",
       "repoName": "Agent Browser",
       "author": "vercel-labs",
-      "stars": 54926,
-      "starsFormatted": "54.9k",
+      "stars": 55144,
+      "starsFormatted": "55.1k",
       "description": "Browser automation CLI for AI agents",
       "skillsCount": 2,
       "categoryId": "01-core-engineering",
@@ -3116,14 +3116,14 @@
       "repo": "google/agents-cli",
       "repoName": "Google Agents CLI",
       "author": "google",
-      "stars": 6471,
+      "stars": 6480,
       "starsFormatted": "6.5k",
       "description": "The CLI and skills that turn any coding assistant into an expert at creating, evaluating, and deploying AI agents on Google Cloud.",
       "skillsCount": 2,
       "categoryId": "09-autonomous-agents",
       "categoryLabel": "Autonomous Agents",
       "officialUrl": "https://github.com/google/agents-cli",
-      "version": "v1.16.0",
+      "version": "v1.17.0",
       "license": "Apache-2.0",
       "installRecipes": {
         "antigravity": "/agy add google/agents-cli",
@@ -3156,8 +3156,8 @@
       "repo": "stripe/link-cli",
       "repoName": "Stripe",
       "author": "stripe",
-      "stars": 922,
-      "starsFormatted": "922",
+      "stars": 925,
+      "starsFormatted": "925",
       "description": "Let your agents spend on your behalf. Your payment credentials are never exposed. You approve every purchase.",
       "skillsCount": 2,
       "categoryId": "01-core-engineering",
@@ -3196,8 +3196,8 @@
       "repo": "coderabbitai/skills",
       "repoName": "CodeRabbit",
       "author": "coderabbitai",
-      "stars": 231,
-      "starsFormatted": "231",
+      "stars": 232,
+      "starsFormatted": "232",
       "description": "CodeRabbit AI automated code review and pull request intelligence harness.",
       "skillsCount": 2,
       "categoryId": "11-code-review",
@@ -3236,8 +3236,8 @@
       "repo": "affaan-m/ecc",
       "repoName": "ECC (Everything Claude Code)",
       "author": "affaan-m",
-      "stars": 314170,
-      "starsFormatted": "314k",
+      "stars": 315209,
+      "starsFormatted": "315k",
       "description": "The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond.",
       "skillsCount": 1,
       "categoryId": "09-autonomous-agents",
@@ -3268,7 +3268,7 @@
       "repo": "multica-ai/andrej-karpathy-skills",
       "repoName": "Karpathy Guidelines",
       "author": "multica-ai",
-      "stars": 237713,
+      "stars": 238047,
       "starsFormatted": "238k",
       "description": "A single CLAUDE.md file to improve Claude Code behavior, derived from Andrej Karpathy's observations on LLM coding pitfalls.",
       "skillsCount": 1,
@@ -3300,8 +3300,8 @@
       "repo": "dietrichgebert/ponytail",
       "repoName": "Ponytail",
       "author": "dietrichgebert",
-      "stars": 202669,
-      "starsFormatted": "203k",
+      "stars": 203584,
+      "starsFormatted": "204k",
       "description": "Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.",
       "skillsCount": 1,
       "categoryId": "09-autonomous-agents",
@@ -3332,8 +3332,8 @@
       "repo": "nextlevelbuilder/ui-ux-pro-max-skill",
       "repoName": "UI/UX Pro Max",
       "author": "nextlevelbuilder",
-      "stars": 156779,
-      "starsFormatted": "157k",
+      "stars": 157549,
+      "starsFormatted": "158k",
       "description": "An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.",
       "skillsCount": 1,
       "categoryId": "05-ui-ux",
@@ -3364,14 +3364,14 @@
       "repo": "stablyai/orca",
       "repoName": "Orca Agent",
       "author": "stablyai",
-      "stars": 148832,
-      "starsFormatted": "149k",
+      "stars": 151420,
+      "starsFormatted": "151k",
       "description": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
       "skillsCount": 1,
       "categoryId": "09-autonomous-agents",
       "categoryLabel": "Autonomous Agents",
       "officialUrl": "https://github.com/stablyai/orca",
-      "version": "v1.4.285",
+      "version": "v1.4.287",
       "license": "MIT",
       "installRecipes": {
         "antigravity": "git clone https://github.com/stablyai/orca.git ~/.gemini/antigravity/skills/orca",
@@ -3396,7 +3396,7 @@
       "repo": "openai/codex",
       "repoName": "OpenAI Codex",
       "author": "openai",
-      "stars": 136987,
+      "stars": 137118,
       "starsFormatted": "137k",
       "description": "Lightweight coding agent that runs in your terminal",
       "skillsCount": 1,
@@ -3428,7 +3428,7 @@
       "repo": "shadcn/ui",
       "repoName": "shadcn/ui",
       "author": "shadcn",
-      "stars": 129638,
+      "stars": 129792,
       "starsFormatted": "130k",
       "description": "Composable, accessible components with thoughtful defaults. Build your own component library with code you can customize, extend, and make your own.",
       "skillsCount": 1,
@@ -3456,11 +3456,43 @@
       ]
     },
     {
+      "id": "leonxlnx-taste-skill",
+      "repo": "leonxlnx/taste-skill",
+      "repoName": "Taste Skill",
+      "author": "leonxlnx",
+      "stars": 124637,
+      "starsFormatted": "125k",
+      "description": "Agent skills that give coding agents taste: art direction, reference images and a browser check instead of generic AI pages",
+      "skillsCount": 1,
+      "categoryId": "05-ui-ux",
+      "categoryLabel": "UI / UX Design",
+      "officialUrl": "https://github.com/Leonxlnx/taste-skill",
+      "version": "v2.5.1",
+      "license": "MIT",
+      "installRecipes": {
+        "antigravity": "git clone https://github.com/leonxlnx/taste-skill.git ~/.gemini/antigravity/skills/taste-skill",
+        "claude": "git clone https://github.com/leonxlnx/taste-skill.git ~/.claude/skills/taste-skill",
+        "codex": "codex install leonxlnx/taste-skill",
+        "git": "git clone https://github.com/leonxlnx/taste-skill.git",
+        "cli": "python scripts/install-to-project.py --repo leonxlnx/taste-skill"
+      },
+      "skills": [
+        {
+          "id": "taste-skill",
+          "name": "taste-skill",
+          "priority": "P1",
+          "scoped": "ui-taste-skill",
+          "cli": "python scripts/install-to-project.py --skill ui-taste-skill",
+          "description": "Anti-slop frontend web design skill for AI coding agents (Leonxlnx/taste-skill, 111k+ stars). Enforces figma.com/x.ai quality bar: plain authentic voice, one section per screen, equal edges, real photography, hero entrances (data-enter), quiet micro-interactions, shader/3D effects reserved strictly for tech/developer tooling, and automated browser-check finish gates. Works across React, Next.js, Vue, Svelte, Astro, Tailwind, or static HTML/CSS. Install with npx skills add https://github.com/Leonxlnx/taste-skill."
+        }
+      ]
+    },
+    {
       "id": "juliusbrussee-caveman",
       "repo": "juliusbrussee/caveman",
       "repoName": "Caveman",
       "author": "juliusbrussee",
-      "stars": 124150,
+      "stars": 124443,
       "starsFormatted": "124k",
       "description": "why use many token when few token do trick. Skill + local proxy for coding agents: shorter answers, smaller tool output, every original recoverable.",
       "skillsCount": 1,
@@ -3488,50 +3520,18 @@
       ]
     },
     {
-      "id": "leonxlnx-taste-skill",
-      "repo": "leonxlnx/taste-skill",
-      "repoName": "Taste Skill",
-      "author": "leonxlnx",
-      "stars": 123969,
-      "starsFormatted": "124k",
-      "description": "Agent skills that give coding agents taste: art direction, reference images and a browser check instead of generic AI pages",
-      "skillsCount": 1,
-      "categoryId": "05-ui-ux",
-      "categoryLabel": "UI / UX Design",
-      "officialUrl": "https://github.com/Leonxlnx/taste-skill",
-      "version": "v2.5.1",
-      "license": "MIT",
-      "installRecipes": {
-        "antigravity": "git clone https://github.com/leonxlnx/taste-skill.git ~/.gemini/antigravity/skills/taste-skill",
-        "claude": "git clone https://github.com/leonxlnx/taste-skill.git ~/.claude/skills/taste-skill",
-        "codex": "codex install leonxlnx/taste-skill",
-        "git": "git clone https://github.com/leonxlnx/taste-skill.git",
-        "cli": "python scripts/install-to-project.py --repo leonxlnx/taste-skill"
-      },
-      "skills": [
-        {
-          "id": "taste-skill",
-          "name": "taste-skill",
-          "priority": "P1",
-          "scoped": "ui-taste-skill",
-          "cli": "python scripts/install-to-project.py --skill ui-taste-skill",
-          "description": "Anti-slop frontend web design skill for AI coding agents (Leonxlnx/taste-skill, 111k+ stars). Enforces figma.com/x.ai quality bar: plain authentic voice, one section per screen, equal edges, real photography, hero entrances (data-enter), quiet micro-interactions, shader/3D effects reserved strictly for tech/developer tooling, and automated browser-check finish gates. Works across React, Next.js, Vue, Svelte, Astro, Tailwind, or static HTML/CSS. Install with npx skills add https://github.com/Leonxlnx/taste-skill."
-        }
-      ]
-    },
-    {
       "id": "browser-use-browser-use",
       "repo": "browser-use/browser-use",
       "repoName": "browser-use",
       "author": "browser-use",
-      "stars": 122484,
-      "starsFormatted": "122k",
+      "stars": 122583,
+      "starsFormatted": "123k",
       "description": "Browser Use: open source browser agent infrastructure",
       "skillsCount": 1,
       "categoryId": "09-autonomous-agents",
       "categoryLabel": "Autonomous Agents",
       "officialUrl": "https://github.com/browser-use/browser-use",
-      "version": "1.0.10",
+      "version": "1.0.11",
       "license": "MIT",
       "installRecipes": {
         "antigravity": "git clone https://github.com/browser-use/browser-use.git ~/.gemini/antigravity/skills/browser-use",
@@ -3556,7 +3556,7 @@
       "repo": "addyosmani/agent-skills",
       "repoName": "Addy Osmani",
       "author": "addyosmani",
-      "stars": 121773,
+      "stars": 122080,
       "starsFormatted": "122k",
       "description": "Production-grade engineering skills for AI coding agents.",
       "skillsCount": 1,
@@ -3588,14 +3588,14 @@
       "repo": "pbakaus/impeccable",
       "repoName": "Impeccable",
       "author": "pbakaus",
-      "stars": 120059,
-      "starsFormatted": "120k",
+      "stars": 120891,
+      "starsFormatted": "121k",
       "description": "The design vocabulary for your coding agent. Steer with polish and bolder, review with critique and audit, catch AI slop before it ships.",
       "skillsCount": 1,
       "categoryId": "05-ui-ux",
       "categoryLabel": "UI / UX Design",
       "officialUrl": "https://github.com/pbakaus/impeccable",
-      "version": "skill-v4.12.1",
+      "version": "skill-v4.13.0",
       "license": "Apache-2.0",
       "installRecipes": {
         "antigravity": "git clone https://github.com/pbakaus/impeccable.git ~/.gemini/antigravity/skills/impeccable",
@@ -3620,7 +3620,7 @@
       "repo": "tt-a1i/archify",
       "repoName": "Archify",
       "author": "tt-a1i",
-      "stars": 102040,
+      "stars": 102492,
       "starsFormatted": "102k",
       "description": "Turn any idea, plan, or codebase into an interactive diagram or one-page answer: 10 diagram types, Architecture Diagnosis, Story video and PR walkthroughs. An Agent Skill for Claude Code, Codex, Cursor and more.",
       "skillsCount": 1,
@@ -3652,14 +3652,14 @@
       "repo": "microsoft/playwright",
       "repoName": "Playwright",
       "author": "microsoft",
-      "stars": 101494,
-      "starsFormatted": "101k",
+      "stars": 101617,
+      "starsFormatted": "102k",
       "description": "Playwright is a framework for Web Testing and Automation. It allows testing Chromium, Firefox and WebKit with a single API. ",
       "skillsCount": 1,
       "categoryId": "01-core-engineering",
       "categoryLabel": "Core Engineering",
       "officialUrl": "https://github.com/microsoft/playwright",
-      "version": "v1.65.1",
+      "version": "v1.65.2",
       "license": "Apache-2.0",
       "installRecipes": {
         "antigravity": "npx playwright install --with-deps",
@@ -3684,8 +3684,8 @@
       "repo": "egonex-ai/understand-anything",
       "repoName": "Understand Anything",
       "author": "egonex-ai",
-      "stars": 95072,
-      "starsFormatted": "95.1k",
+      "stars": 95187,
+      "starsFormatted": "95.2k",
       "description": "Graphs that teach > graphs that impress. Turn any code into an interactive knowledge graph you can explore, search, and ask questions about. Works with Claude Code, Codex, Cursor, Copilot, Gemini CLI, and more.",
       "skillsCount": 1,
       "categoryId": "09-autonomous-agents",
@@ -3716,14 +3716,14 @@
       "repo": "heygen-com/hyperframes",
       "repoName": "Hyperframes Media",
       "author": "heygen-com",
-      "stars": 93841,
-      "starsFormatted": "93.8k",
+      "stars": 94686,
+      "starsFormatted": "94.7k",
       "description": "Open-source AI video editor: edit your own footage, or create and remake any video with Claude Code, Codex or the free Studio app. Write HTML, render MP4. By HeyGen.",
       "skillsCount": 1,
       "categoryId": "12-specialized",
       "categoryLabel": "Specialized Tools",
       "officialUrl": "https://github.com/heygen-com/hyperframes",
-      "version": "v0.10.4",
+      "version": "v0.10.10",
       "license": "Apache-2.0",
       "installRecipes": {
         "antigravity": "git clone https://github.com/heygen-com/hyperframes.git ~/.gemini/antigravity/skills/hyperframes",
@@ -3748,14 +3748,14 @@
       "repo": "pingdotgg/t3code",
       "repoName": "T3 Code",
       "author": "pingdotgg",
-      "stars": 85791,
-      "starsFormatted": "85.8k",
+      "stars": 87239,
+      "starsFormatted": "87.2k",
       "description": "The best way to control Claude Code, Codex and more from any computer or phone",
       "skillsCount": 1,
       "categoryId": "09-autonomous-agents",
       "categoryLabel": "Autonomous Agents",
       "officialUrl": "https://github.com/pingdotgg/t3code",
-      "version": "v0.1.14-nightly.20261201.5550",
+      "version": "v0.1.14-nightly.20261202.5624",
       "license": "MIT",
       "installRecipes": {
         "antigravity": "git clone https://github.com/pingdotgg/t3code.git ~/.gemini/antigravity/skills/t3code",
@@ -3780,8 +3780,8 @@
       "repo": "cloudflare/security-audit-skill",
       "repoName": "Cloudflare Security",
       "author": "cloudflare",
-      "stars": 80966,
-      "starsFormatted": "81.0k",
+      "stars": 81591,
+      "starsFormatted": "81.6k",
       "description": "A coding-agent skill for multi-phase security audits with independently verified, machine-readable findings",
       "skillsCount": 1,
       "categoryId": "11-code-review",
@@ -3812,8 +3812,8 @@
       "repo": "composiohq/awesome-claude-skills",
       "repoName": "Composio Gateway",
       "author": "composiohq",
-      "stars": 80773,
-      "starsFormatted": "80.8k",
+      "stars": 80861,
+      "starsFormatted": "80.9k",
       "description": "A curated list of awesome Claude Skills, resources, and tools for customizing Claude AI workflows",
       "skillsCount": 1,
       "categoryId": "10-ai-infrastructure",
@@ -3844,8 +3844,8 @@
       "repo": "unslothai/unsloth",
       "repoName": "Unsloth AI",
       "author": "unslothai",
-      "stars": 80592,
-      "starsFormatted": "80.6k",
+      "stars": 80651,
+      "starsFormatted": "80.7k",
       "description": "Local UI to run and train LLMs and diffusion models. Supports GGUF, MLX, Qwen3.8, DeepSeek-V4.1, MiniMax-H3, Gemma 4, FLUX and more.",
       "skillsCount": 1,
       "categoryId": "10-ai-infrastructure",
@@ -3877,8 +3877,8 @@
       "repo": "upstash/context7",
       "repoName": "Context7",
       "author": "upstash",
-      "stars": 65736,
-      "starsFormatted": "65.7k",
+      "stars": 65793,
+      "starsFormatted": "65.8k",
       "description": "Context7 Platform -- Up-to-date docs for AI agents",
       "skillsCount": 1,
       "categoryId": "10-ai-infrastructure",
@@ -3909,8 +3909,8 @@
       "repo": "nutlope/hallmark",
       "repoName": "Hallmark",
       "author": "nutlope",
-      "stars": 64079,
-      "starsFormatted": "64.1k",
+      "stars": 65101,
+      "starsFormatted": "65.1k",
       "description": "Anti-AI-slop design skill for Claude Code, Cursor, and Codex.",
       "skillsCount": 1,
       "categoryId": "11-code-review",
@@ -3941,14 +3941,14 @@
       "repo": "coreyhaines31/marketingskills",
       "repoName": "Marketing Skills",
       "author": "coreyhaines31",
-      "stars": 63731,
-      "starsFormatted": "63.7k",
+      "stars": 64003,
+      "starsFormatted": "64.0k",
       "description": "Marketing skills for Claude Code and AI agents. CRO, copywriting, SEO, analytics, and growth engineering.",
       "skillsCount": 1,
       "categoryId": "12-specialized",
       "categoryLabel": "Specialized Tools",
       "officialUrl": "https://github.com/coreyhaines31/marketingskills",
-      "version": "v2.14.29",
+      "version": "v2.14.30",
       "license": "MIT",
       "installRecipes": {
         "antigravity": "git clone https://github.com/coreyhaines31/marketingskills.git ~/.gemini/antigravity/skills/marketingskills",
@@ -3973,8 +3973,8 @@
       "repo": "emilkowalski/skills",
       "repoName": "Emil Kowalski",
       "author": "emilkowalski",
-      "stars": 61748,
-      "starsFormatted": "61.7k",
+      "stars": 62144,
+      "starsFormatted": "62.1k",
       "description": "Skills for Designers and Engineers.",
       "skillsCount": 1,
       "categoryId": "05-ui-ux",
@@ -4005,8 +4005,8 @@
       "repo": "herdrdev/herdr",
       "repoName": "Herdr",
       "author": "herdrdev",
-      "stars": 53790,
-      "starsFormatted": "53.8k",
+      "stars": 53940,
+      "starsFormatted": "53.9k",
       "description": "the runtime your coding agents live on",
       "skillsCount": 1,
       "categoryId": "09-autonomous-agents",
@@ -4069,7 +4069,7 @@
       "repo": "getsentry/sentry",
       "repoName": "Sentry Diagnostics",
       "author": "getsentry",
-      "stars": 45908,
+      "stars": 45919,
       "starsFormatted": "45.9k",
       "description": "Developer-first error tracking and performance monitoring",
       "skillsCount": 1,
@@ -4101,8 +4101,8 @@
       "repo": "wshobson/agents",
       "repoName": "Agents",
       "author": "wshobson",
-      "stars": 43108,
-      "starsFormatted": "43.1k",
+      "stars": 43153,
+      "starsFormatted": "43.2k",
       "description": "Plugins, agents, skills, and commands for Claude Code, Codex CLI, Cursor, OpenCode, Antigravity CLI, GitHub Copilot, and Pi, written once in Markdown and adapted to each tool by generators with validation and evals.",
       "skillsCount": 1,
       "categoryId": "01-core-engineering",
@@ -4161,12 +4161,44 @@
       ]
     },
     {
+      "id": "vercel-labs-skills",
+      "repo": "vercel-labs/skills",
+      "repoName": "Vercel React Patterns",
+      "author": "vercel-labs",
+      "stars": 41978,
+      "starsFormatted": "42.0k",
+      "description": "The open agent skills tool - npx skills",
+      "skillsCount": 1,
+      "categoryId": "05-ui-ux",
+      "categoryLabel": "UI / UX Design",
+      "officialUrl": "https://github.com/vercel-labs/skills",
+      "version": "v1.10.0",
+      "license": "MIT",
+      "installRecipes": {
+        "antigravity": "git clone https://github.com/vercel-labs/skills.git ~/.gemini/antigravity/skills/skills",
+        "claude": "git clone https://github.com/vercel-labs/skills.git ~/.claude/skills/skills",
+        "codex": "codex install vercel-labs/skills",
+        "git": "git clone https://github.com/vercel-labs/skills.git",
+        "cli": "python scripts/install-to-project.py --repo vercel-labs/skills"
+      },
+      "skills": [
+        {
+          "id": "vercel-react-patterns",
+          "name": "vercel-react-patterns",
+          "priority": "P0",
+          "scoped": "ui-vercel-react-patterns",
+          "cli": "python scripts/install-to-project.py --skill ui-vercel-react-patterns",
+          "description": "Vercel Labs production React composition patterns, Server Components architecture, web design guidelines, and performance practices."
+        }
+      ]
+    },
+    {
       "id": "github-awesome-copilot",
       "repo": "github/awesome-copilot",
       "repoName": "Awesome Copilot",
       "author": "github",
-      "stars": 41732,
-      "starsFormatted": "41.7k",
+      "stars": 41790,
+      "starsFormatted": "41.8k",
       "description": "Community-contributed instructions, agents, skills, and configurations to help you make the most of GitHub Copilot.",
       "skillsCount": 1,
       "categoryId": "01-core-engineering",
@@ -4193,44 +4225,12 @@
       ]
     },
     {
-      "id": "vercel-labs-skills",
-      "repo": "vercel-labs/skills",
-      "repoName": "Vercel React Patterns",
-      "author": "vercel-labs",
-      "stars": 41572,
-      "starsFormatted": "41.6k",
-      "description": "The open agent skills tool - npx skills",
-      "skillsCount": 1,
-      "categoryId": "05-ui-ux",
-      "categoryLabel": "UI / UX Design",
-      "officialUrl": "https://github.com/vercel-labs/skills",
-      "version": "v1.9.1",
-      "license": "MIT",
-      "installRecipes": {
-        "antigravity": "git clone https://github.com/vercel-labs/skills.git ~/.gemini/antigravity/skills/skills",
-        "claude": "git clone https://github.com/vercel-labs/skills.git ~/.claude/skills/skills",
-        "codex": "codex install vercel-labs/skills",
-        "git": "git clone https://github.com/vercel-labs/skills.git",
-        "cli": "python scripts/install-to-project.py --repo vercel-labs/skills"
-      },
-      "skills": [
-        {
-          "id": "vercel-react-patterns",
-          "name": "vercel-react-patterns",
-          "priority": "P0",
-          "scoped": "ui-vercel-react-patterns",
-          "cli": "python scripts/install-to-project.py --skill ui-vercel-react-patterns",
-          "description": "Vercel Labs production React composition patterns, Server Components architecture, web design guidelines, and performance practices."
-        }
-      ]
-    },
-    {
       "id": "meta-astryx",
       "repo": "meta/astryx",
       "repoName": "Meta Astryx",
       "author": "meta",
-      "stars": 34261,
-      "starsFormatted": "34.3k",
+      "stars": 34454,
+      "starsFormatted": "34.5k",
       "description": "An open source design system that's fully customizable and agent ready",
       "skillsCount": 1,
       "categoryId": "05-ui-ux",
@@ -4261,14 +4261,14 @@
       "repo": "garrytan/gbrain",
       "repoName": "gbrain",
       "author": "garrytan",
-      "stars": 33791,
+      "stars": 33826,
       "starsFormatted": "33.8k",
       "description": "Garry's Opinionated OpenClaw/Hermes Agent Brain",
       "skillsCount": 1,
       "categoryId": "09-autonomous-agents",
       "categoryLabel": "Autonomous Agents",
       "officialUrl": "https://github.com/garrytan/gbrain",
-      "version": "v0.60.792.0",
+      "version": "v0.60.797.0",
       "license": "MIT",
       "installRecipes": {
         "antigravity": "git clone https://github.com/garrytan/gbrain.git ~/.gemini/antigravity/skills/gbrain",
@@ -4294,7 +4294,7 @@
       "repo": "googleworkspace/cli",
       "repoName": "Google Workspace",
       "author": "googleworkspace",
-      "stars": 32591,
+      "stars": 32608,
       "starsFormatted": "32.6k",
       "description": " Community CLI for Google Workspace APIs.",
       "skillsCount": 1,
@@ -4326,7 +4326,7 @@
       "repo": "vercel/turborepo",
       "repoName": "Turborepo",
       "author": "vercel",
-      "stars": 31408,
+      "stars": 31415,
       "starsFormatted": "31.4k",
       "description": "The build system for coding agents.",
       "skillsCount": 1,
@@ -4358,14 +4358,14 @@
       "repo": "openai/openai-agents-python",
       "repoName": "Openai Agents Python",
       "author": "openai",
-      "stars": 30972,
+      "stars": 30989,
       "starsFormatted": "31.0k",
       "description": "A lightweight, powerful framework for multi-agent workflows",
       "skillsCount": 1,
       "categoryId": "09-autonomous-agents",
       "categoryLabel": "Autonomous Agents",
       "officialUrl": "https://github.com/openai/openai-agents-python",
-      "version": "v1.0.0-alpha.2",
+      "version": "v1.0.0-alpha.3",
       "license": "MIT",
       "installRecipes": {
         "antigravity": "git clone https://github.com/openai/openai-agents-python.git ~/.gemini/antigravity/skills/openai-agents-python",
@@ -4390,7 +4390,7 @@
       "repo": "huggingface/smolagents",
       "repoName": "Smolagents",
       "author": "huggingface",
-      "stars": 30613,
+      "stars": 30633,
       "starsFormatted": "30.6k",
       "description": "\ud83e\udd17 smolagents: a barebones library for agents that think in code.",
       "skillsCount": 1,
@@ -4422,8 +4422,8 @@
       "repo": "wheresryan22/anatomy",
       "repoName": "Anatomy",
       "author": "wheresryan22",
-      "stars": 29992,
-      "starsFormatted": "30.0k",
+      "stars": 30198,
+      "starsFormatted": "30.2k",
       "description": "An agent skill for creating detailed, interactive isometric illustrations of real-world machines and complex systems. Generates polished SVGs with optional WebGL shaders and 3D effects.",
       "skillsCount": 1,
       "categoryId": "05-ui-ux",
@@ -4486,7 +4486,7 @@
       "repo": "vercel/ai",
       "repoName": "Vercel AI SDK",
       "author": "vercel",
-      "stars": 28315,
+      "stars": 28335,
       "starsFormatted": "28.3k",
       "description": "The AI Toolkit for TypeScript. From the creators of Next.js, the AI SDK is a free open-source library for building AI-powered applications and agents ",
       "skillsCount": 1,
@@ -4518,8 +4518,8 @@
       "repo": "vercel-labs/agent-desktop",
       "repoName": "Agent Desktop",
       "author": "vercel-labs",
-      "stars": 27633,
-      "starsFormatted": "27.6k",
+      "stars": 27790,
+      "starsFormatted": "27.8k",
       "description": "Computer use CLI for AI agents",
       "skillsCount": 1,
       "categoryId": "09-autonomous-agents",
@@ -4546,11 +4546,43 @@
       ]
     },
     {
+      "id": "google-research-harness2",
+      "repo": "google-research/harness2",
+      "repoName": "Harness\u00b2",
+      "author": "google-research",
+      "stars": 26449,
+      "starsFormatted": "26.4k",
+      "description": "Google Research empirical coding-agent harness and evaluation benchmarking framework.",
+      "skillsCount": 1,
+      "categoryId": "09-autonomous-agents",
+      "categoryLabel": "Autonomous Agents",
+      "officialUrl": "https://github.com/google-research/harness2",
+      "version": "latest",
+      "license": "Apache-2.0",
+      "installRecipes": {
+        "antigravity": "git clone https://github.com/google-research/harness2.git ~/.gemini/antigravity/skills/harness2",
+        "claude": "git clone https://github.com/google-research/harness2.git ~/.claude/skills/harness2",
+        "codex": "codex install google-research/harness2",
+        "git": "git clone https://github.com/google-research/harness2.git",
+        "cli": "python scripts/install-to-project.py --repo google-research/harness2"
+      },
+      "skills": [
+        {
+          "id": "harness\u00b2",
+          "name": "Harness\u00b2",
+          "priority": "P3",
+          "scoped": "harness\u00b2",
+          "cli": "python scripts/install-to-project.py --skill harness\u00b2",
+          "description": "Explore research on agent harness design and evaluation; not a standard daily coding plugin."
+        }
+      ]
+    },
+    {
       "id": "everyinc-compound-engineering-plugin",
       "repo": "everyinc/compound-engineering-plugin",
       "repoName": "Compound Engineering",
       "author": "everyinc",
-      "stars": 26289,
+      "stars": 26306,
       "starsFormatted": "26.3k",
       "description": "Official Compound Engineering plugin for Claude Code, Codex, Cursor, and more",
       "skillsCount": 1,
@@ -4579,44 +4611,12 @@
       ]
     },
     {
-      "id": "google-research-harness2",
-      "repo": "google-research/harness2",
-      "repoName": "Harness\u00b2",
-      "author": "google-research",
-      "stars": 26207,
-      "starsFormatted": "26.2k",
-      "description": "Google Research empirical coding-agent harness and evaluation benchmarking framework.",
-      "skillsCount": 1,
-      "categoryId": "09-autonomous-agents",
-      "categoryLabel": "Autonomous Agents",
-      "officialUrl": "https://github.com/google-research/harness2",
-      "version": "latest",
-      "license": "Apache-2.0",
-      "installRecipes": {
-        "antigravity": "git clone https://github.com/google-research/harness2.git ~/.gemini/antigravity/skills/harness2",
-        "claude": "git clone https://github.com/google-research/harness2.git ~/.claude/skills/harness2",
-        "codex": "codex install google-research/harness2",
-        "git": "git clone https://github.com/google-research/harness2.git",
-        "cli": "python scripts/install-to-project.py --repo google-research/harness2"
-      },
-      "skills": [
-        {
-          "id": "harness\u00b2",
-          "name": "Harness\u00b2",
-          "priority": "P3",
-          "scoped": "harness\u00b2",
-          "cli": "python scripts/install-to-project.py --skill harness\u00b2",
-          "description": "Explore research on agent harness design and evaluation; not a standard daily coding plugin."
-        }
-      ]
-    },
-    {
       "id": "heydamir-unslop",
       "repo": "heydamir/unslop",
       "repoName": "Unslop",
       "author": "heydamir",
-      "stars": 24660,
-      "starsFormatted": "24.7k",
+      "stars": 25213,
+      "starsFormatted": "25.2k",
       "description": "A Claude skill that turns vibecoded, AI-looking UI into a designed interface",
       "skillsCount": 1,
       "categoryId": "05-ui-ux",
@@ -4679,8 +4679,8 @@
       "repo": "latent-spaces/brag",
       "repoName": "Brag",
       "author": "latent-spaces",
-      "stars": 23065,
-      "starsFormatted": "23.1k",
+      "stars": 23164,
+      "starsFormatted": "23.2k",
       "description": "You built it. Now brag. Turn the project you just created into a short, shareable launch video with one command.",
       "skillsCount": 1,
       "categoryId": "01-core-engineering",
@@ -4707,11 +4707,43 @@
       ]
     },
     {
+      "id": "bradautomates-claude-video",
+      "repo": "bradautomates/claude-video",
+      "repoName": "Claude Video",
+      "author": "bradautomates",
+      "stars": 22491,
+      "starsFormatted": "22.5k",
+      "description": "Give Claude the ability to watch any video. /watch downloads, extracts frames, transcribes, hands it all to Claude.",
+      "skillsCount": 1,
+      "categoryId": "12-specialized",
+      "categoryLabel": "Specialized Tools",
+      "officialUrl": "https://github.com/bradautomates/claude-video",
+      "version": "v0.3.2",
+      "license": "MIT",
+      "installRecipes": {
+        "antigravity": "git clone https://github.com/bradautomates/claude-video.git ~/.gemini/antigravity/skills/claude-video",
+        "claude": "git clone https://github.com/bradautomates/claude-video.git ~/.claude/skills/claude-video",
+        "codex": "codex install bradautomates/claude-video",
+        "git": "git clone https://github.com/bradautomates/claude-video.git",
+        "cli": "python scripts/install-to-project.py --repo bradautomates/claude-video"
+      },
+      "skills": [
+        {
+          "id": "video-frame-analysis",
+          "name": "video-frame-analysis",
+          "priority": "P1",
+          "scoped": "spec-video-frame-analysis",
+          "cli": "python scripts/install-to-project.py --skill spec-video-frame-analysis",
+          "description": "Computer vision video frame extraction, timeline scene sampling, and automated video QA inspection."
+        }
+      ]
+    },
+    {
       "id": "snarktank-ralph",
       "repo": "snarktank/ralph",
       "repoName": "Ralph Loop",
       "author": "snarktank",
-      "stars": 22383,
+      "stars": 22393,
       "starsFormatted": "22.4k",
       "description": "Ralph is an autonomous AI agent loop that runs repeatedly until all PRD items are complete. ",
       "skillsCount": 1,
@@ -4739,50 +4771,18 @@
       ]
     },
     {
-      "id": "bradautomates-claude-video",
-      "repo": "bradautomates/claude-video",
-      "repoName": "Claude Video",
-      "author": "bradautomates",
-      "stars": 22330,
-      "starsFormatted": "22.3k",
-      "description": "Give Claude the ability to watch any video. /watch downloads, extracts frames, transcribes, hands it all to Claude.",
-      "skillsCount": 1,
-      "categoryId": "12-specialized",
-      "categoryLabel": "Specialized Tools",
-      "officialUrl": "https://github.com/bradautomates/claude-video",
-      "version": "v0.3.2",
-      "license": "MIT",
-      "installRecipes": {
-        "antigravity": "git clone https://github.com/bradautomates/claude-video.git ~/.gemini/antigravity/skills/claude-video",
-        "claude": "git clone https://github.com/bradautomates/claude-video.git ~/.claude/skills/claude-video",
-        "codex": "codex install bradautomates/claude-video",
-        "git": "git clone https://github.com/bradautomates/claude-video.git",
-        "cli": "python scripts/install-to-project.py --repo bradautomates/claude-video"
-      },
-      "skills": [
-        {
-          "id": "video-frame-analysis",
-          "name": "video-frame-analysis",
-          "priority": "P1",
-          "scoped": "spec-video-frame-analysis",
-          "cli": "python scripts/install-to-project.py --skill spec-video-frame-analysis",
-          "description": "Computer vision video frame extraction, timeline scene sampling, and automated video QA inspection."
-        }
-      ]
-    },
-    {
       "id": "pydantic-pydantic-ai",
       "repo": "pydantic/pydantic-ai",
       "repoName": "Pydantic Ai",
       "author": "pydantic",
-      "stars": 21482,
+      "stars": 21511,
       "starsFormatted": "21.5k",
       "description": "How Python does AI. Agents, realtime voice, image generation, embeddings. Every model, every interface, typed end to end.",
       "skillsCount": 1,
       "categoryId": "09-autonomous-agents",
       "categoryLabel": "Autonomous Agents",
       "officialUrl": "https://github.com/pydantic/pydantic-ai",
-      "version": "v2.77.0",
+      "version": "v2.78.0",
       "license": "MIT",
       "installRecipes": {
         "antigravity": "git clone https://github.com/pydantic/pydantic-ai.git ~/.gemini/antigravity/skills/pydantic-ai",
@@ -4835,6 +4835,38 @@
       ]
     },
     {
+      "id": "greensock-gsap-skills",
+      "repo": "greensock/gsap-skills",
+      "repoName": "GSAP Animation",
+      "author": "greensock",
+      "stars": 19445,
+      "starsFormatted": "19.4k",
+      "description": "Official AI skills for GSAP. These skills teach AI coding agents how to correctly use GSAP (GreenSock Animation Platform), including best practices, common animation patterns, and plugin usage.",
+      "skillsCount": 1,
+      "categoryId": "05-ui-ux",
+      "categoryLabel": "UI / UX Design",
+      "officialUrl": "https://github.com/greensock/gsap-skills",
+      "version": "latest",
+      "license": "MIT",
+      "installRecipes": {
+        "antigravity": "git clone https://github.com/greensock/gsap-skills.git ~/.gemini/antigravity/skills/gsap-skills",
+        "claude": "git clone https://github.com/greensock/gsap-skills.git ~/.claude/skills/gsap-skills",
+        "codex": "codex install greensock/gsap-skills",
+        "git": "git clone https://github.com/greensock/gsap-skills.git",
+        "cli": "python scripts/install-to-project.py --repo greensock/gsap-skills"
+      },
+      "skills": [
+        {
+          "id": "gsap-animation",
+          "name": "gsap-animation",
+          "priority": "P1",
+          "scoped": "ui-gsap-animation",
+          "cli": "python scripts/install-to-project.py --skill ui-gsap-animation",
+          "description": "GreenSock Animation Platform (GSAP) professional timeline sequencing, ScrollTrigger scroll-driven animations, SVG morphing, and high-performance DOM motion."
+        }
+      ]
+    },
+    {
       "id": "sourcegraph-community-sourcegraph-claudecode-plugin",
       "repo": "sourcegraph-community/sourcegraph-claudecode-plugin",
       "repoName": "Sourcegraph Claudecode Plugin",
@@ -4863,38 +4895,6 @@
           "scoped": "sourcegraph-search",
           "cli": "python scripts/install-to-project.py --skill sourcegraph-search",
           "description": "Sourcegraph Cody and universal code search plugin for Claude Code. Performs regex, structural, and cross-repository symbol indexing to uncover architectural patterns across enterprise codebases."
-        }
-      ]
-    },
-    {
-      "id": "greensock-gsap-skills",
-      "repo": "greensock/gsap-skills",
-      "repoName": "GSAP Animation",
-      "author": "greensock",
-      "stars": 19371,
-      "starsFormatted": "19.4k",
-      "description": "Official AI skills for GSAP. These skills teach AI coding agents how to correctly use GSAP (GreenSock Animation Platform), including best practices, common animation patterns, and plugin usage.",
-      "skillsCount": 1,
-      "categoryId": "05-ui-ux",
-      "categoryLabel": "UI / UX Design",
-      "officialUrl": "https://github.com/greensock/gsap-skills",
-      "version": "latest",
-      "license": "MIT",
-      "installRecipes": {
-        "antigravity": "git clone https://github.com/greensock/gsap-skills.git ~/.gemini/antigravity/skills/gsap-skills",
-        "claude": "git clone https://github.com/greensock/gsap-skills.git ~/.claude/skills/gsap-skills",
-        "codex": "codex install greensock/gsap-skills",
-        "git": "git clone https://github.com/greensock/gsap-skills.git",
-        "cli": "python scripts/install-to-project.py --repo greensock/gsap-skills"
-      },
-      "skills": [
-        {
-          "id": "gsap-animation",
-          "name": "gsap-animation",
-          "priority": "P1",
-          "scoped": "ui-gsap-animation",
-          "cli": "python scripts/install-to-project.py --skill ui-gsap-animation",
-          "description": "GreenSock Animation Platform (GSAP) professional timeline sequencing, ScrollTrigger scroll-driven animations, SVG morphing, and high-performance DOM motion."
         }
       ]
     },
@@ -4968,14 +4968,14 @@
       "repo": "larksuite/cli",
       "repoName": "Cli",
       "author": "larksuite",
-      "stars": 18265,
+      "stars": 18274,
       "starsFormatted": "18.3k",
       "description": "The official Lark/\u98de\u4e66 CLI tool, maintained by the larksuite team \u2014 built for humans and AI Agents. Covers core business domains including Messenger, Docs, Base, Sheets, Calendar, Mail, Tasks, Meetings, and more, with 200+ commands and 20+ AI Agent Skills.",
       "skillsCount": 1,
       "categoryId": "01-core-engineering",
       "categoryLabel": "Core Engineering",
       "officialUrl": "https://github.com/larksuite/cli",
-      "version": "v1.0.100",
+      "version": "v1.0.101-beta.0",
       "license": "MIT",
       "installRecipes": {
         "antigravity": "git clone https://github.com/larksuite/cli.git ~/.gemini/antigravity/skills/cli",
@@ -5032,8 +5032,8 @@
       "repo": "google-labs-code/stitch-skills",
       "repoName": "Stitch Skills",
       "author": "google-labs-code",
-      "stars": 15123,
-      "starsFormatted": "15.1k",
+      "stars": 15643,
+      "starsFormatted": "15.6k",
       "description": "A library of Agent Skills designed to work with the Stitch MCP server. Each skill follows the Agent Skills open standard, for compatibility with coding agents such as Antigravity, Gemini CLI, Claude Code, Cursor.",
       "skillsCount": 1,
       "categoryId": "05-ui-ux",
@@ -5064,8 +5064,8 @@
       "repo": "jakubkrehel/skills",
       "repoName": "Skills",
       "author": "jakubkrehel",
-      "stars": 13156,
-      "starsFormatted": "13.2k",
+      "stars": 13277,
+      "starsFormatted": "13.3k",
       "description": "A collection of agent skills that help you build great interfaces.",
       "skillsCount": 1,
       "categoryId": "05-ui-ux",
@@ -5096,8 +5096,8 @@
       "repo": "gamedev-skills/awesome-gamedev-agent-skills",
       "repoName": "Awesome Gamedev Agent Skills",
       "author": "gamedev-skills",
-      "stars": 12606,
-      "starsFormatted": "12.6k",
+      "stars": 12903,
+      "starsFormatted": "12.9k",
       "description": "Make games with your AI coding agent: 79 game-dev skills and a router for Godot, Unity, Unreal, Roblox, three.js, Phaser and 6 more engines. Checked on the real engines.",
       "skillsCount": 1,
       "categoryId": "12-specialized",
@@ -5128,8 +5128,8 @@
       "repo": "huggingface/skills",
       "repoName": "Skills",
       "author": "huggingface",
-      "stars": 11443,
-      "starsFormatted": "11.4k",
+      "stars": 11464,
+      "starsFormatted": "11.5k",
       "description": "Give your agents the power of the Hugging Face ecosystem",
       "skillsCount": 1,
       "categoryId": "10-ai-infrastructure",
@@ -5160,8 +5160,8 @@
       "repo": "ranxianglei/billion-context",
       "repoName": "Billion-Context",
       "author": "ranxianglei",
-      "stars": 8834,
-      "starsFormatted": "8.8k",
+      "stars": 8941,
+      "starsFormatted": "8.9k",
       "description": "A context-compression plugin for month-long single sessions (billions of tokens)  and small context windows (a 100K context is enough), billion-context is all you need .",
       "skillsCount": 1,
       "categoryId": "10-ai-infrastructure",
@@ -5188,11 +5188,43 @@
       ]
     },
     {
+      "id": "remotion-dev-skills",
+      "repo": "remotion-dev/skills",
+      "repoName": "Remotion",
+      "author": "remotion-dev",
+      "stars": 8623,
+      "starsFormatted": "8.6k",
+      "description": "Agent Skills",
+      "skillsCount": 1,
+      "categoryId": "12-specialized",
+      "categoryLabel": "Specialized Tools",
+      "officialUrl": "https://github.com/remotion-dev/skills",
+      "version": "latest",
+      "license": "Other",
+      "installRecipes": {
+        "antigravity": "git clone https://github.com/remotion-dev/skills.git ~/.gemini/antigravity/skills/skills",
+        "claude": "git clone https://github.com/remotion-dev/skills.git ~/.claude/skills/skills",
+        "codex": "codex install remotion-dev/skills",
+        "git": "git clone https://github.com/remotion-dev/skills.git",
+        "cli": "python scripts/install-to-project.py --repo remotion-dev/skills"
+      },
+      "skills": [
+        {
+          "id": "remotion-video",
+          "name": "remotion-video",
+          "priority": "P1",
+          "scoped": "spec-remotion-video",
+          "cli": "python scripts/install-to-project.py --skill spec-remotion-video",
+          "description": "Programmatic video creation and rendering using React, enabling dynamic motion graphics, audio visualization, video compositing, and automated MP4 rendering."
+        }
+      ]
+    },
+    {
       "id": "trailofbits-skills",
       "repo": "trailofbits/skills",
       "repoName": "Trail of Bits",
       "author": "trailofbits",
-      "stars": 8571,
+      "stars": 8615,
       "starsFormatted": "8.6k",
       "description": "Trail of Bits skills for security research, vulnerability detection, and audit workflows",
       "skillsCount": 1,
@@ -5220,43 +5252,11 @@
       ]
     },
     {
-      "id": "remotion-dev-skills",
-      "repo": "remotion-dev/skills",
-      "repoName": "Remotion",
-      "author": "remotion-dev",
-      "stars": 8529,
-      "starsFormatted": "8.5k",
-      "description": "Agent Skills",
-      "skillsCount": 1,
-      "categoryId": "12-specialized",
-      "categoryLabel": "Specialized Tools",
-      "officialUrl": "https://github.com/remotion-dev/skills",
-      "version": "latest",
-      "license": "Other",
-      "installRecipes": {
-        "antigravity": "git clone https://github.com/remotion-dev/skills.git ~/.gemini/antigravity/skills/skills",
-        "claude": "git clone https://github.com/remotion-dev/skills.git ~/.claude/skills/skills",
-        "codex": "codex install remotion-dev/skills",
-        "git": "git clone https://github.com/remotion-dev/skills.git",
-        "cli": "python scripts/install-to-project.py --repo remotion-dev/skills"
-      },
-      "skills": [
-        {
-          "id": "remotion-video",
-          "name": "remotion-video",
-          "priority": "P1",
-          "scoped": "spec-remotion-video",
-          "cli": "python scripts/install-to-project.py --skill spec-remotion-video",
-          "description": "Programmatic video creation and rendering using React, enabling dynamic motion graphics, audio visualization, video compositing, and automated MP4 rendering."
-        }
-      ]
-    },
-    {
       "id": "microsoft-tokeneconomizer",
       "repo": "microsoft/tokeneconomizer",
       "repoName": "TokenEconomizer",
       "author": "microsoft",
-      "stars": 8290,
+      "stars": 8328,
       "starsFormatted": "8.3k",
       "description": "Experience-Driven Black-Box Cost Control for Coding Agents",
       "skillsCount": 1,
@@ -5284,11 +5284,43 @@
       ]
     },
     {
+      "id": "ethanplusai-sellbird",
+      "repo": "ethanplusai/sellbird",
+      "repoName": "Sellbird",
+      "author": "ethanplusai",
+      "stars": 7866,
+      "starsFormatted": "7.9k",
+      "description": "Sellbird (formerly Harvey): the open-source outreach platform that runs on your Claude or ChatGPT plan. Finds companies and decision makers, verifies emails, writes personal cold email, sends it and handles the replies.",
+      "skillsCount": 1,
+      "categoryId": "09-autonomous-agents",
+      "categoryLabel": "Autonomous Agents",
+      "officialUrl": "https://github.com/ethanplusai/sellbird",
+      "version": "v0.5.0",
+      "license": "AGPL-3.0",
+      "installRecipes": {
+        "antigravity": "git clone https://github.com/ethanplusai/sellbird.git ~/.gemini/antigravity/skills/sellbird",
+        "claude": "git clone https://github.com/ethanplusai/sellbird.git",
+        "codex": "git clone https://github.com/ethanplusai/sellbird.git",
+        "git": "git clone https://github.com/ethanplusai/sellbird.git",
+        "cli": "pip install sellbird && sellbird setup"
+      },
+      "skills": [
+        {
+          "id": "sellbird",
+          "name": "sellbird",
+          "priority": "P1",
+          "scoped": "agent-sellbird",
+          "cli": "python scripts/install-to-project.py --skill agent-sellbird",
+          "description": "Open-source autonomous AI sales, lead enrichment, and outreach engine running on local Claude / ChatGPT / Codex plans with automated email verification and campaign triage."
+        }
+      ]
+    },
+    {
       "id": "anthropics-defending-code-reference-harness",
       "repo": "anthropics/defending-code-reference-harness",
       "repoName": "Defending Code Reference Harness",
       "author": "anthropics",
-      "stars": 7822,
+      "stars": 7843,
       "starsFormatted": "7.8k",
       "description": "Skills for threat modeling, scanning, triage, patching, plus an autonomous scanning harness you can /customize",
       "skillsCount": 1,
@@ -5316,43 +5348,11 @@
       ]
     },
     {
-      "id": "ethanplusai-sellbird",
-      "repo": "ethanplusai/sellbird",
-      "repoName": "Sellbird",
-      "author": "ethanplusai",
-      "stars": 7721,
-      "starsFormatted": "7.7k",
-      "description": "Sellbird (formerly Harvey): the open-source outreach platform that runs on your Claude or ChatGPT plan. Finds companies and decision makers, verifies emails, writes personal cold email, sends it and handles the replies.",
-      "skillsCount": 1,
-      "categoryId": "09-autonomous-agents",
-      "categoryLabel": "Autonomous Agents",
-      "officialUrl": "https://github.com/ethanplusai/sellbird",
-      "version": "v0.5.0",
-      "license": "AGPL-3.0",
-      "installRecipes": {
-        "antigravity": "git clone https://github.com/ethanplusai/sellbird.git ~/.gemini/antigravity/skills/sellbird",
-        "claude": "git clone https://github.com/ethanplusai/sellbird.git",
-        "codex": "git clone https://github.com/ethanplusai/sellbird.git",
-        "git": "git clone https://github.com/ethanplusai/sellbird.git",
-        "cli": "pip install sellbird && sellbird setup"
-      },
-      "skills": [
-        {
-          "id": "sellbird",
-          "name": "sellbird",
-          "priority": "P1",
-          "scoped": "agent-sellbird",
-          "cli": "python scripts/install-to-project.py --skill agent-sellbird",
-          "description": "Open-source autonomous AI sales, lead enrichment, and outreach engine running on local Claude / ChatGPT / Codex plans with automated email verification and campaign triage."
-        }
-      ]
-    },
-    {
       "id": "anthropics-sandbox-runtime",
       "repo": "anthropics/sandbox-runtime",
       "repoName": "Sandbox Runtime",
       "author": "anthropics",
-      "stars": 7355,
+      "stars": 7374,
       "starsFormatted": "7.4k",
       "description": "A lightweight sandboxing tool for enforcing filesystem and network restrictions on arbitrary processes at the OS level, without requiring a container.",
       "skillsCount": 1,
@@ -5448,7 +5448,7 @@
       "repo": "browser-act/skills",
       "repoName": "Skills",
       "author": "browser-act",
-      "stars": 6450,
+      "stars": 6453,
       "starsFormatted": "6.5k",
       "description": "Browser automation CLI built for AI agents. Break through anti-bot walls, hand off to humans across platforms when stuck. Parallel multi-task execution, independent multi-session operation, isolated multi-account browsing.",
       "skillsCount": 1,
@@ -5480,7 +5480,7 @@
       "repo": "jakubkrehel/make-interfaces-feel-better",
       "repoName": "Make Interfaces Feel Better",
       "author": "jakubkrehel",
-      "stars": 4421,
+      "stars": 4443,
       "starsFormatted": "4.4k",
       "description": "An agent skill that helps make your interface feel better.",
       "skillsCount": 1,
@@ -5512,8 +5512,8 @@
       "repo": "benjitaylor/skills",
       "repoName": "Skills",
       "author": "benjitaylor",
-      "stars": 4337,
-      "starsFormatted": "4.3k",
+      "stars": 4392,
+      "starsFormatted": "4.4k",
       "description": "Skills for AI coding agents.",
       "skillsCount": 1,
       "categoryId": "05-ui-ux",
@@ -5544,7 +5544,7 @@
       "repo": "cloudflare/skills",
       "repoName": "Cloudflare Edge",
       "author": "cloudflare",
-      "stars": 3559,
+      "stars": 3583,
       "starsFormatted": "3.6k",
       "description": "Skills for teaching agents how to build on Cloudflare.",
       "skillsCount": 1,
@@ -5576,7 +5576,7 @@
       "repo": "supabase/agent-skills",
       "repoName": "Supabase",
       "author": "supabase",
-      "stars": 3173,
+      "stars": 3178,
       "starsFormatted": "3.2k",
       "description": "Agent Skills to help developers using AI agents with Supabase",
       "skillsCount": 1,
@@ -5608,7 +5608,7 @@
       "repo": "addyosmani/web-quality-skills",
       "repoName": "Addy Osmani A11y",
       "author": "addyosmani",
-      "stars": 3160,
+      "stars": 3164,
       "starsFormatted": "3.2k",
       "description": "Agent Skills for optimizing web quality based on Lighthouse and Core Web Vitals.",
       "skillsCount": 1,
@@ -5640,7 +5640,7 @@
       "repo": "jeremylongshore/tons-of-skills-marketplace",
       "repoName": "Tons Of Skills Marketplace",
       "author": "jeremylongshore",
-      "stars": 2961,
+      "stars": 2964,
       "starsFormatted": "3.0k",
       "description": "Model-agnostic agent-skills platform with a harness-free canonical layer, verified adapters, and the ccpi package manager. Explore at tonsofskills.com.",
       "skillsCount": 1,
@@ -5672,7 +5672,7 @@
       "repo": "typesafe-ai/skills",
       "repoName": "Skills",
       "author": "typesafe-ai",
-      "stars": 2932,
+      "stars": 2936,
       "starsFormatted": "2.9k",
       "description": "Agent skills for building with TypeSafe's System One API",
       "skillsCount": 1,
@@ -5736,7 +5736,7 @@
       "repo": "higgsfield-ai/skills",
       "repoName": "Skills",
       "author": "higgsfield-ai",
-      "stars": 2115,
+      "stars": 2131,
       "starsFormatted": "2.1k",
       "description": "Curated tools, workflows and capabilities from Skills.",
       "skillsCount": 1,
@@ -5768,7 +5768,7 @@
       "repo": "mcollina/skills",
       "repoName": "Skills",
       "author": "mcollina",
-      "stars": 1980,
+      "stars": 1982,
       "starsFormatted": "2.0k",
       "description": "My own collection of skills for modern Node.js development",
       "skillsCount": 1,
@@ -5832,14 +5832,14 @@
       "repo": "microsoft/azure-skills",
       "repoName": "Microsoft Azure",
       "author": "microsoft",
-      "stars": 1684,
+      "stars": 1690,
       "starsFormatted": "1.7k",
       "description": "Official agent plugin providing skills and MCP server configurations for Azure scenarios.",
       "skillsCount": 1,
       "categoryId": "10-ai-infrastructure",
       "categoryLabel": "AI Infrastructure & MCP",
       "officialUrl": "https://github.com/microsoft/azure-skills",
-      "version": "v1.2.137",
+      "version": "v1.2.139",
       "license": "MIT",
       "installRecipes": {
         "antigravity": "git clone https://github.com/microsoft/azure-skills.git ~/.gemini/antigravity/skills/azure-skills",
@@ -5864,7 +5864,7 @@
       "repo": "barty-bart/motion-graphics",
       "repoName": "Motion Graphics",
       "author": "barty-bart",
-      "stars": 1632,
+      "stars": 1648,
       "starsFormatted": "1.6k",
       "description": "Motion-graphics skills for Claude Code and Codex.",
       "skillsCount": 1,
@@ -5896,7 +5896,7 @@
       "repo": "daymade/claude-code-skills",
       "repoName": "Claude Code Skills",
       "author": "daymade",
-      "stars": 1556,
+      "stars": 1559,
       "starsFormatted": "1.6k",
       "description": "Professional Claude Code skills marketplace featuring production-ready skills for enhanced development workflows.",
       "skillsCount": 1,
@@ -5928,7 +5928,7 @@
       "repo": "open-gsd/gsd-pi",
       "repoName": "GSD Pi",
       "author": "open-gsd",
-      "stars": 1399,
+      "stars": 1400,
       "starsFormatted": "1.4k",
       "description": "A powerful meta-prompting, context engineering and spec-driven development system that enables agents to work for long periods of time autonomously without losing track of the big picture",
       "skillsCount": 1,
@@ -5992,7 +5992,7 @@
       "repo": "atlassian/atlassian-mcp-server",
       "repoName": "Atlassian Mcp Server",
       "author": "atlassian",
-      "stars": 1202,
+      "stars": 1204,
       "starsFormatted": "1.2k",
       "description": "Official remote MCP server for Atlassian. Securely connect Jira, Confluence, Jira Service Management, Bitbucket, and Compass to Claude, ChatGPT, Cursor, VS Code, and other AI tools using OAuth 2.1 or API tokens.",
       "skillsCount": 1,
@@ -6024,8 +6024,8 @@
       "repo": "firecrawl/cli",
       "repoName": "Firecrawl",
       "author": "firecrawl",
-      "stars": 706,
-      "starsFormatted": "706",
+      "stars": 707,
+      "starsFormatted": "707",
       "description": "Firecrawl CLI and agent skills: search, scrape, and interact with the web from your terminal or any coding agent, plus parse, crawl, map, Agent and Monitor. Firecrawl is the context API for AI agents.",
       "skillsCount": 1,
       "categoryId": "01-core-engineering",
@@ -6089,8 +6089,8 @@
       "repo": "firebase/agent-skills",
       "repoName": "Firebase Agent Suite",
       "author": "firebase",
-      "stars": 533,
-      "starsFormatted": "533",
+      "stars": 534,
+      "starsFormatted": "534",
       "description": "Agent Skills for Firebase",
       "skillsCount": 1,
       "categoryId": "01-core-engineering",
@@ -6121,8 +6121,8 @@
       "repo": "currents-dev/playwright-best-practices-skill",
       "repoName": "Playwright Best Practices Skill",
       "author": "currents-dev",
-      "stars": 447,
-      "starsFormatted": "447",
+      "stars": 448,
+      "starsFormatted": "448",
       "description": "AI Skill for Playwright Best Practices\u2014made by Currents.dev",
       "skillsCount": 1,
       "categoryId": "11-code-review",
@@ -6153,8 +6153,8 @@
       "repo": "arvindrk/extract-design-system",
       "repoName": "Extract Design",
       "author": "arvindrk",
-      "stars": 354,
-      "starsFormatted": "354",
+      "stars": 358,
+      "starsFormatted": "358",
       "description": "Extract design tokens (colors, typography, spacing, border radius, shadows) from any public website. Generates JSON and CSS custom properties for local projects. Available as an AI agent skill (Claude, Cursor, Codex) and standalone CLI.",
       "skillsCount": 1,
       "categoryId": "05-ui-ux",
@@ -6185,8 +6185,8 @@
       "repo": "sveltejs/ai-tools",
       "repoName": "Svelte 5 Runes",
       "author": "sveltejs",
-      "stars": 349,
-      "starsFormatted": "349",
+      "stars": 350,
+      "starsFormatted": "350",
       "description": "The official svelte MCP for all your agentic needs.",
       "skillsCount": 1,
       "categoryId": "01-core-engineering",
@@ -6249,8 +6249,8 @@
       "repo": "uizze/uizze",
       "repoName": "Uizze UI Taste",
       "author": "uizze",
-      "stars": 161,
-      "starsFormatted": "161",
+      "stars": 164,
+      "starsFormatted": "164",
       "description": "Design skills for coding agents.",
       "skillsCount": 1,
       "categoryId": "05-ui-ux",
@@ -6281,8 +6281,8 @@
       "repo": "neondatabase/agent-skills",
       "repoName": "Neon Postgres",
       "author": "neondatabase",
-      "stars": 121,
-      "starsFormatted": "121",
+      "stars": 122,
+      "starsFormatted": "122",
       "description": "Agent Skills for Neon Severless Postgres",
       "skillsCount": 1,
       "categoryId": "01-core-engineering",
@@ -6377,8 +6377,8 @@
       "repo": "prisma/skills",
       "repoName": "Prisma ORM",
       "author": "prisma",
-      "stars": 80,
-      "starsFormatted": "80",
+      "stars": 81,
+      "starsFormatted": "81",
       "description": "Curated tools, workflows and capabilities from Prisma ORM.",
       "skillsCount": 1,
       "categoryId": "01-core-engineering",
@@ -6473,8 +6473,8 @@
       "repo": "prime-skills/runcomfy-agent-skills",
       "repoName": "RunComfy AI Media",
       "author": "prime-skills",
-      "stars": 66,
-      "starsFormatted": "66",
+      "stars": 67,
+      "starsFormatted": "67",
       "description": "RunComfy AI media skills for Claude agents \u2014 incremental publish test",
       "skillsCount": 1,
       "categoryId": "12-specialized",
@@ -6668,7 +6668,7 @@
       "repoName": "Modern Web Guidance Src",
       "author": "GoogleChrome",
       "stars": 0,
-      "starsFormatted": "12.2k",
+      "starsFormatted": "12.4k",
       "description": "Keep your coding agent up to date with the latest web best practices",
       "skillsCount": 1,
       "categoryId": "05-ui-ux",
@@ -6740,7 +6740,7 @@
       "cli": "python scripts/install-to-project.py --skill core-addy-agent-skills",
       "repo": "addyosmani/agent-skills",
       "repoName": "Addy Osmani",
-      "stars": 121773,
+      "stars": 122080,
       "ecosystems": [
         "android",
         "agents",
@@ -6759,7 +6759,7 @@
       "cli": "python scripts/install-to-project.py --skill superpowers-brainstorming",
       "repo": "obra/superpowers",
       "repoName": "Superpowers",
-      "stars": 331383,
+      "stars": 331317,
       "ecosystems": [
         "superpowers"
       ]
@@ -6776,7 +6776,7 @@
       "cli": "python scripts/install-to-project.py --skill workflow-find-skills",
       "repo": "obra/superpowers",
       "repoName": "Superpowers",
-      "stars": 331383,
+      "stars": 331317,
       "ecosystems": [
         "superpowers"
       ]
@@ -6793,7 +6793,7 @@
       "cli": "python scripts/install-to-project.py --skill superpowers-writing-plans",
       "repo": "obra/superpowers",
       "repoName": "Superpowers",
-      "stars": 331383,
+      "stars": 331317,
       "ecosystems": [
         "superpowers"
       ]
@@ -6810,7 +6810,7 @@
       "cli": "python scripts/install-to-project.py --skill superpowers-executing-plans",
       "repo": "obra/superpowers",
       "repoName": "Superpowers",
-      "stars": 331383,
+      "stars": 331317,
       "ecosystems": [
         "superpowers"
       ]
@@ -6827,7 +6827,7 @@
       "cli": "python scripts/install-to-project.py --skill superpowers-systematic-debugging",
       "repo": "obra/superpowers",
       "repoName": "Superpowers",
-      "stars": 331383,
+      "stars": 331317,
       "ecosystems": [
         "superpowers"
       ]
@@ -6844,7 +6844,7 @@
       "cli": "python scripts/install-to-project.py --skill mp-diagnosing-bugs",
       "repo": "obra/superpowers",
       "repoName": "Superpowers",
-      "stars": 331383,
+      "stars": 331317,
       "ecosystems": [
         "superpowers"
       ]
@@ -6861,7 +6861,7 @@
       "cli": "python scripts/install-to-project.py --skill superpowers-test-driven-development",
       "repo": "obra/superpowers",
       "repoName": "Superpowers",
-      "stars": 331383,
+      "stars": 331317,
       "ecosystems": [
         "superpowers",
         "quality"
@@ -6879,7 +6879,7 @@
       "cli": "python scripts/install-to-project.py --skill review-code-review",
       "repo": "mattpocock/skills",
       "repoName": "Matt Pocock",
-      "stars": 336879,
+      "stars": 337816,
       "ecosystems": [
         "android",
         "quality"
@@ -6897,7 +6897,7 @@
       "cli": "python scripts/install-to-project.py --skill review-requesting-code-review",
       "repo": "obra/superpowers",
       "repoName": "Superpowers",
-      "stars": 331383,
+      "stars": 331317,
       "ecosystems": [
         "android",
         "superpowers",
@@ -6916,7 +6916,7 @@
       "cli": "python scripts/install-to-project.py --skill review-receiving-code-review",
       "repo": "obra/superpowers",
       "repoName": "Superpowers",
-      "stars": 331383,
+      "stars": 331317,
       "ecosystems": [
         "android",
         "superpowers",
@@ -6935,7 +6935,7 @@
       "cli": "python scripts/install-to-project.py --skill review-verification-before-completion",
       "repo": "obra/superpowers",
       "repoName": "Superpowers",
-      "stars": 331383,
+      "stars": 331317,
       "ecosystems": [
         "superpowers",
         "quality"
@@ -6953,7 +6953,7 @@
       "cli": "python scripts/install-to-project.py --skill mp-domain-modeling",
       "repo": "mattpocock/skills",
       "repoName": "Matt Pocock",
-      "stars": 336879,
+      "stars": 337816,
       "ecosystems": [
         "general"
       ]
@@ -6970,7 +6970,7 @@
       "cli": "python scripts/install-to-project.py --skill superpowers-subagent-driven-development",
       "repo": "obra/superpowers",
       "repoName": "Superpowers",
-      "stars": 331383,
+      "stars": 331317,
       "ecosystems": [
         "superpowers",
         "agents"
@@ -6988,7 +6988,7 @@
       "cli": "python scripts/install-to-project.py --skill superpowers-dispatching-parallel-agents",
       "repo": "obra/superpowers",
       "repoName": "Superpowers",
-      "stars": 331383,
+      "stars": 331317,
       "ecosystems": [
         "superpowers",
         "agents"
@@ -7006,7 +7006,7 @@
       "cli": "python scripts/install-to-project.py --skill superpowers-using-git-worktrees",
       "repo": "obra/superpowers",
       "repoName": "Superpowers",
-      "stars": 331383,
+      "stars": 331317,
       "ecosystems": [
         "superpowers"
       ]
@@ -7023,7 +7023,7 @@
       "cli": "python scripts/install-to-project.py --skill superpowers-finishing-a-development-branch",
       "repo": "obra/superpowers",
       "repoName": "Superpowers",
-      "stars": 331383,
+      "stars": 331317,
       "ecosystems": [
         "superpowers"
       ]
@@ -7040,7 +7040,7 @@
       "cli": "python scripts/install-to-project.py --skill review-setup-pre-commit",
       "repo": "agentskills/agentskills",
       "repoName": "Agent Skills Spec",
-      "stars": 27800,
+      "stars": 27832,
       "ecosystems": [
         "agents"
       ]
@@ -7057,7 +7057,7 @@
       "cli": "python scripts/install-to-project.py --skill core-accidental-data-loss-prevention",
       "repo": "agentskills/agentskills",
       "repoName": "Agent Skills Spec",
-      "stars": 27800,
+      "stars": 27832,
       "ecosystems": [
         "agents"
       ]
@@ -7074,7 +7074,7 @@
       "cli": "python scripts/install-to-project.py --skill core-git-guardrails-claude-code",
       "repo": "anthropics/skills",
       "repoName": "Anthropic Skills",
-      "stars": 203068,
+      "stars": 203603,
       "ecosystems": [
         "quality"
       ]
@@ -7091,7 +7091,7 @@
       "cli": "python scripts/install-to-project.py --skill core-writing-for-agents",
       "repo": "agentskills/agentskills",
       "repoName": "Agent Skills Spec",
-      "stars": 27800,
+      "stars": 27832,
       "ecosystems": [
         "agents"
       ]
@@ -7108,7 +7108,7 @@
       "cli": "python scripts/install-to-project.py --skill superpowers-writing-skills",
       "repo": "agentskills/agentskills",
       "repoName": "Agent Skills Spec",
-      "stars": 27800,
+      "stars": 27832,
       "ecosystems": [
         "agents"
       ]
@@ -7125,7 +7125,7 @@
       "cli": "python scripts/install-to-project.py --skill core-skill-repair",
       "repo": "agentskills/agentskills",
       "repoName": "Agent Skills Spec",
-      "stars": 27800,
+      "stars": 27832,
       "ecosystems": [
         "agents"
       ]
@@ -7142,7 +7142,7 @@
       "cli": "python scripts/install-to-project.py --skill mp-handoff",
       "repo": "obra/superpowers",
       "repoName": "Superpowers",
-      "stars": 331383,
+      "stars": 331317,
       "ecosystems": [
         "superpowers",
         "agents"
@@ -7160,7 +7160,7 @@
       "cli": "python scripts/install-to-project.py --skill ui-prototype",
       "repo": "garrytan/gstack",
       "repoName": "gstack",
-      "stars": 143168,
+      "stars": 143269,
       "ecosystems": [
         "gstack"
       ]
@@ -7177,7 +7177,7 @@
       "cli": "python scripts/install-to-project.py --skill core-scaffold-exercises",
       "repo": "agentskills/agentskills",
       "repoName": "Agent Skills Spec",
-      "stars": 27800,
+      "stars": 27832,
       "ecosystems": [
         "agents"
       ]
@@ -7194,7 +7194,7 @@
       "cli": "python scripts/install-to-project.py --skill core-karpathy-guidelines",
       "repo": "multica-ai/andrej-karpathy-skills",
       "repoName": "Karpathy Guidelines",
-      "stars": 237713,
+      "stars": 238047,
       "ecosystems": [
         "agents"
       ]
@@ -7211,7 +7211,7 @@
       "cli": "python scripts/install-to-project.py --skill test-playwright-cli",
       "repo": "microsoft/playwright",
       "repoName": "Playwright",
-      "stars": 101494,
+      "stars": 101617,
       "ecosystems": [
         "quality"
       ]
@@ -7228,7 +7228,7 @@
       "cli": "python scripts/install-to-project.py --skill doc-obsidian-markdown",
       "repo": "kepano/obsidian-skills",
       "repoName": "Obsidian Brain",
-      "stars": 55509,
+      "stars": 55825,
       "ecosystems": [
         "obsidian"
       ]
@@ -7245,7 +7245,7 @@
       "cli": "python scripts/install-to-project.py --skill workflow-google-workspace-cli",
       "repo": "googleworkspace/cli",
       "repoName": "Google Workspace",
-      "stars": 32591,
+      "stars": 32608,
       "ecosystems": [
         "agents"
       ]
@@ -7262,7 +7262,7 @@
       "cli": "python scripts/install-to-project.py --skill workflow-typescript-tailwind-patterns",
       "repo": "wshobson/agents",
       "repoName": "Agents",
-      "stars": 43108,
+      "stars": 43153,
       "ecosystems": [
         "agents"
       ]
@@ -7279,7 +7279,7 @@
       "cli": "python scripts/install-to-project.py --skill workflow-lark-enterprise-cli",
       "repo": "larksuite/cli",
       "repoName": "Cli",
-      "stars": 18265,
+      "stars": 18274,
       "ecosystems": [
         "general"
       ]
@@ -7296,7 +7296,7 @@
       "cli": "python scripts/install-to-project.py --skill workflow-fastify-backend-perf",
       "repo": "mcollina/skills",
       "repoName": "Skills",
-      "stars": 1980,
+      "stars": 1982,
       "ecosystems": [
         "general"
       ]
@@ -7313,7 +7313,7 @@
       "cli": "python scripts/install-to-project.py --skill workflow-vercel-agent-browser",
       "repo": "vercel-labs/agent-browser",
       "repoName": "Agent Browser",
-      "stars": 54926,
+      "stars": 55144,
       "ecosystems": [
         "agents"
       ]
@@ -7330,7 +7330,7 @@
       "cli": "python scripts/install-to-project.py --skill workflow-github-copilot-patterns",
       "repo": "github/awesome-copilot",
       "repoName": "Awesome Copilot",
-      "stars": 41732,
+      "stars": 41790,
       "ecosystems": [
         "general"
       ]
@@ -7347,7 +7347,7 @@
       "cli": "python scripts/install-to-project.py --skill doc-brag-document-generator",
       "repo": "latent-spaces/brag",
       "repoName": "Brag",
-      "stars": 23065,
+      "stars": 23164,
       "ecosystems": [
         "general"
       ]
@@ -7364,7 +7364,7 @@
       "cli": "python scripts/install-to-project.py --skill workflow-firecrawl-web-scrape",
       "repo": "firecrawl/cli",
       "repoName": "Firecrawl",
-      "stars": 706,
+      "stars": 707,
       "ecosystems": [
         "general"
       ]
@@ -7449,7 +7449,7 @@
       "cli": "python scripts/install-to-project.py --skill workflow-firebase-agent-suite",
       "repo": "firebase/agent-skills",
       "repoName": "Firebase Agent Suite",
-      "stars": 533,
+      "stars": 534,
       "ecosystems": [
         "agents",
         "quality"
@@ -7467,7 +7467,7 @@
       "cli": "python scripts/install-to-project.py --skill workflow-svelte5-runes-patterns",
       "repo": "sveltejs/ai-tools",
       "repoName": "Svelte 5 Runes",
-      "stars": 349,
+      "stars": 350,
       "ecosystems": [
         "general"
       ]
@@ -7484,7 +7484,7 @@
       "cli": "python scripts/install-to-project.py --skill workflow-neon-serverless-postgres",
       "repo": "neondatabase/agent-skills",
       "repoName": "Neon Postgres",
-      "stars": 121,
+      "stars": 122,
       "ecosystems": [
         "agents"
       ]
@@ -7518,7 +7518,7 @@
       "cli": "python scripts/install-to-project.py --skill workflow-prisma-orm-patterns",
       "repo": "prisma/skills",
       "repoName": "Prisma ORM",
-      "stars": 80,
+      "stars": 81,
       "ecosystems": [
         "general"
       ]
@@ -7535,7 +7535,7 @@
       "cli": "python scripts/install-to-project.py --skill workflow-stripe-link-checkout",
       "repo": "stripe/link-cli",
       "repoName": "Stripe",
-      "stars": 922,
+      "stars": 925,
       "ecosystems": [
         "general"
       ]
@@ -7552,7 +7552,7 @@
       "cli": "python scripts/install-to-project.py --skill doc-obsidian-developer-second-brain",
       "repo": "kepano/obsidian-skills",
       "repoName": "Obsidian Brain",
-      "stars": 55509,
+      "stars": 55825,
       "ecosystems": [
         "android",
         "obsidian"
@@ -7570,7 +7570,7 @@
       "cli": "python scripts/install-to-project.py --skill core-claude-3-7-hybrid-reasoning",
       "repo": "anthropics/skills",
       "repoName": "Anthropic Skills",
-      "stars": 203068,
+      "stars": 203603,
       "ecosystems": [
         "quality"
       ]
@@ -7604,7 +7604,7 @@
       "cli": "python scripts/install-to-project.py --skill core-compound-engineering",
       "repo": "everyinc/compound-engineering-plugin",
       "repoName": "Compound Engineering",
-      "stars": 26289,
+      "stars": 26306,
       "ecosystems": [
         "android",
         "quality"
@@ -7622,7 +7622,7 @@
       "cli": "python scripts/install-to-project.py --skill core-anthropic-defending-code",
       "repo": "anthropics/defending-code-reference-harness",
       "repoName": "Defending Code Reference Harness",
-      "stars": 7822,
+      "stars": 7843,
       "ecosystems": [
         "mattpocock",
         "quality"
@@ -7640,7 +7640,7 @@
       "cli": "python scripts/install-to-project.py --skill core-anthropic-sandbox-runtime",
       "repo": "anthropics/sandbox-runtime",
       "repoName": "Sandbox Runtime",
-      "stars": 7355,
+      "stars": 7374,
       "ecosystems": [
         "general"
       ]
@@ -7674,7 +7674,7 @@
       "cli": "python scripts/install-to-project.py --skill mp-grill-me",
       "repo": "mattpocock/skills",
       "repoName": "Matt Pocock",
-      "stars": 336879,
+      "stars": 337816,
       "ecosystems": [
         "mattpocock"
       ]
@@ -7691,7 +7691,7 @@
       "cli": "python scripts/install-to-project.py --skill mp-grill-with-docs",
       "repo": "mattpocock/skills",
       "repoName": "Matt Pocock",
-      "stars": 336879,
+      "stars": 337816,
       "ecosystems": [
         "mattpocock"
       ]
@@ -7708,7 +7708,7 @@
       "cli": "python scripts/install-to-project.py --skill mp-to-spec",
       "repo": "mattpocock/skills",
       "repoName": "Matt Pocock",
-      "stars": 336879,
+      "stars": 337816,
       "ecosystems": [
         "mattpocock"
       ]
@@ -7725,7 +7725,7 @@
       "cli": "python scripts/install-to-project.py --skill mp-to-tickets",
       "repo": "mattpocock/skills",
       "repoName": "Matt Pocock",
-      "stars": 336879,
+      "stars": 337816,
       "ecosystems": [
         "mattpocock"
       ]
@@ -7742,7 +7742,7 @@
       "cli": "python scripts/install-to-project.py --skill mp-implement",
       "repo": "mattpocock/skills",
       "repoName": "Matt Pocock",
-      "stars": 336879,
+      "stars": 337816,
       "ecosystems": [
         "mattpocock"
       ]
@@ -7759,7 +7759,7 @@
       "cli": "python scripts/install-to-project.py --skill mp-tdd",
       "repo": "mattpocock/skills",
       "repoName": "Matt Pocock",
-      "stars": 336879,
+      "stars": 337816,
       "ecosystems": [
         "superpowers",
         "mattpocock",
@@ -7778,7 +7778,7 @@
       "cli": "python scripts/install-to-project.py --skill mp-diagnosing-bugs",
       "repo": "obra/superpowers",
       "repoName": "Superpowers",
-      "stars": 331383,
+      "stars": 331317,
       "ecosystems": [
         "superpowers",
         "mattpocock"
@@ -7796,7 +7796,7 @@
       "cli": "python scripts/install-to-project.py --skill review-code-review",
       "repo": "mattpocock/skills",
       "repoName": "Matt Pocock",
-      "stars": 336879,
+      "stars": 337816,
       "ecosystems": [
         "android",
         "mattpocock",
@@ -7815,7 +7815,7 @@
       "cli": "python scripts/install-to-project.py --skill mp-codebase-design",
       "repo": "mattpocock/skills",
       "repoName": "Matt Pocock",
-      "stars": 336879,
+      "stars": 337816,
       "ecosystems": [
         "mattpocock"
       ]
@@ -7832,7 +7832,7 @@
       "cli": "python scripts/install-to-project.py --skill mp-domain-modeling",
       "repo": "mattpocock/skills",
       "repoName": "Matt Pocock",
-      "stars": 336879,
+      "stars": 337816,
       "ecosystems": [
         "mattpocock"
       ]
@@ -7849,7 +7849,7 @@
       "cli": "python scripts/install-to-project.py --skill mp-improve-codebase-architecture",
       "repo": "mattpocock/skills",
       "repoName": "Matt Pocock",
-      "stars": 336879,
+      "stars": 337816,
       "ecosystems": [
         "mattpocock"
       ]
@@ -7866,7 +7866,7 @@
       "cli": "python scripts/install-to-project.py --skill mp-research",
       "repo": "mattpocock/skills",
       "repoName": "Matt Pocock",
-      "stars": 336879,
+      "stars": 337816,
       "ecosystems": [
         "mattpocock"
       ]
@@ -7883,7 +7883,7 @@
       "cli": "python scripts/install-to-project.py --skill ui-prototype",
       "repo": "garrytan/gstack",
       "repoName": "gstack",
-      "stars": 143168,
+      "stars": 143269,
       "ecosystems": [
         "gstack",
         "mattpocock"
@@ -7901,7 +7901,7 @@
       "cli": "python scripts/install-to-project.py --skill mp-wayfinder",
       "repo": "mattpocock/skills",
       "repoName": "Matt Pocock",
-      "stars": 336879,
+      "stars": 337816,
       "ecosystems": [
         "mattpocock"
       ]
@@ -7918,7 +7918,7 @@
       "cli": "python scripts/install-to-project.py --skill mp-resolving-merge-conflicts",
       "repo": "mattpocock/skills",
       "repoName": "Matt Pocock",
-      "stars": 336879,
+      "stars": 337816,
       "ecosystems": [
         "mattpocock"
       ]
@@ -7935,7 +7935,7 @@
       "cli": "python scripts/install-to-project.py --skill mp-handoff",
       "repo": "obra/superpowers",
       "repoName": "Superpowers",
-      "stars": 331383,
+      "stars": 331317,
       "ecosystems": [
         "superpowers",
         "mattpocock"
@@ -7953,7 +7953,7 @@
       "cli": "python scripts/install-to-project.py --skill mp-ask-matt",
       "repo": "mattpocock/skills",
       "repoName": "Matt Pocock",
-      "stars": 336879,
+      "stars": 337816,
       "ecosystems": [
         "mattpocock"
       ]
@@ -7970,7 +7970,7 @@
       "cli": "python scripts/install-to-project.py --skill mp-setup-matt-pocock-skills",
       "repo": "mattpocock/skills",
       "repoName": "Matt Pocock",
-      "stars": 336879,
+      "stars": 337816,
       "ecosystems": [
         "mattpocock"
       ]
@@ -7987,7 +7987,7 @@
       "cli": "python scripts/install-to-project.py --skill mp-triage",
       "repo": "mattpocock/skills",
       "repoName": "Matt Pocock",
-      "stars": 336879,
+      "stars": 337816,
       "ecosystems": [
         "mattpocock"
       ]
@@ -8004,7 +8004,7 @@
       "cli": "python scripts/install-to-project.py --skill mp-teach",
       "repo": "mattpocock/skills",
       "repoName": "Matt Pocock",
-      "stars": 336879,
+      "stars": 337816,
       "ecosystems": [
         "mattpocock"
       ]
@@ -8021,7 +8021,7 @@
       "cli": "python scripts/install-to-project.py --skill mp-writing-great-skills",
       "repo": "mattpocock/skills",
       "repoName": "Matt Pocock",
-      "stars": 336879,
+      "stars": 337816,
       "ecosystems": [
         "agents",
         "mattpocock"
@@ -8039,7 +8039,7 @@
       "cli": "python scripts/install-to-project.py --skill android-cli",
       "repo": "android/skills",
       "repoName": "Android SDK",
-      "stars": 10825,
+      "stars": 10841,
       "ecosystems": [
         "android"
       ]
@@ -8056,7 +8056,7 @@
       "cli": "python scripts/install-to-project.py --skill android-adaptive",
       "repo": "android/skills",
       "repoName": "Android SDK",
-      "stars": 10825,
+      "stars": 10841,
       "ecosystems": [
         "android"
       ]
@@ -8073,7 +8073,7 @@
       "cli": "python scripts/install-to-project.py --skill android-navigation-3",
       "repo": "android/skills",
       "repoName": "Android SDK",
-      "stars": 10825,
+      "stars": 10841,
       "ecosystems": [
         "android"
       ]
@@ -8090,7 +8090,7 @@
       "cli": "python scripts/install-to-project.py --skill android-jetpack-compose-performance",
       "repo": "android/skills",
       "repoName": "Android SDK",
-      "stars": 10825,
+      "stars": 10841,
       "ecosystems": [
         "android"
       ]
@@ -8107,7 +8107,7 @@
       "cli": "python scripts/install-to-project.py --skill android-profiler",
       "repo": "android/skills",
       "repoName": "Android SDK",
-      "stars": 10825,
+      "stars": 10841,
       "ecosystems": [
         "android"
       ]
@@ -8124,7 +8124,7 @@
       "cli": "python scripts/install-to-project.py --skill android-anr-audit-and-fix",
       "repo": "android/skills",
       "repoName": "Android SDK",
-      "stars": 10825,
+      "stars": 10841,
       "ecosystems": [
         "android",
         "quality"
@@ -8142,7 +8142,7 @@
       "cli": "python scripts/install-to-project.py --skill android-r8-analyzer",
       "repo": "android/skills",
       "repoName": "Android SDK",
-      "stars": 10825,
+      "stars": 10841,
       "ecosystems": [
         "android",
         "quality"
@@ -8160,7 +8160,7 @@
       "cli": "python scripts/install-to-project.py --skill android-intent-security",
       "repo": "android/skills",
       "repoName": "Android SDK",
-      "stars": 10825,
+      "stars": 10841,
       "ecosystems": [
         "android",
         "quality"
@@ -8178,7 +8178,7 @@
       "cli": "python scripts/install-to-project.py --skill android-permissions-security",
       "repo": "android/skills",
       "repoName": "Android SDK",
-      "stars": 10825,
+      "stars": 10841,
       "ecosystems": [
         "android",
         "quality"
@@ -8196,7 +8196,7 @@
       "cli": "python scripts/install-to-project.py --skill android-testing-setup",
       "repo": "android/skills",
       "repoName": "Android SDK",
-      "stars": 10825,
+      "stars": 10841,
       "ecosystems": [
         "android",
         "quality"
@@ -8214,7 +8214,7 @@
       "cli": "python scripts/install-to-project.py --skill android-agp-9-upgrade",
       "repo": "android/skills",
       "repoName": "Android SDK",
-      "stars": 10825,
+      "stars": 10841,
       "ecosystems": [
         "android"
       ]
@@ -8231,7 +8231,7 @@
       "cli": "python scripts/install-to-project.py --skill android-edge-to-edge",
       "repo": "android/skills",
       "repoName": "Android SDK",
-      "stars": 10825,
+      "stars": 10841,
       "ecosystems": [
         "android"
       ]
@@ -8248,7 +8248,7 @@
       "cli": "python scripts/install-to-project.py --skill android-migrate-xml-views-to-jetpack-compose",
       "repo": "android/skills",
       "repoName": "Android SDK",
-      "stars": 10825,
+      "stars": 10841,
       "ecosystems": [
         "android"
       ]
@@ -8265,7 +8265,7 @@
       "cli": "python scripts/install-to-project.py --skill android-camerax",
       "repo": "android/skills",
       "repoName": "Android SDK",
-      "stars": 10825,
+      "stars": 10841,
       "ecosystems": [
         "android"
       ]
@@ -8282,7 +8282,7 @@
       "cli": "python scripts/install-to-project.py --skill android-appfunctions",
       "repo": "android/skills",
       "repoName": "Android SDK",
-      "stars": 10825,
+      "stars": 10841,
       "ecosystems": [
         "android",
         "agents"
@@ -8300,7 +8300,7 @@
       "cli": "python scripts/install-to-project.py --skill android-navigation-event",
       "repo": "android/skills",
       "repoName": "Android SDK",
-      "stars": 10825,
+      "stars": 10841,
       "ecosystems": [
         "android"
       ]
@@ -8317,7 +8317,7 @@
       "cli": "python scripts/install-to-project.py --skill android-ml-kit-genai-prompt-api",
       "repo": "android/skills",
       "repoName": "Android SDK",
-      "stars": 10825,
+      "stars": 10841,
       "ecosystems": [
         "android"
       ]
@@ -8334,7 +8334,7 @@
       "cli": "python scripts/install-to-project.py --skill android-mlkit-agent-api",
       "repo": "android/skills",
       "repoName": "Android SDK",
-      "stars": 10825,
+      "stars": 10841,
       "ecosystems": [
         "android",
         "agents"
@@ -8387,7 +8387,7 @@
       "cli": "python scripts/install-to-project.py --skill android-media3-cast-integration",
       "repo": "android/skills",
       "repoName": "Android SDK",
-      "stars": 10825,
+      "stars": 10841,
       "ecosystems": [
         "android"
       ]
@@ -8404,7 +8404,7 @@
       "cli": "python scripts/install-to-project.py --skill android-play-billing-library-version-upgrade",
       "repo": "android/skills",
       "repoName": "Android SDK",
-      "stars": 10825,
+      "stars": 10841,
       "ecosystems": [
         "android"
       ]
@@ -8421,7 +8421,7 @@
       "cli": "python scripts/install-to-project.py --skill android-play-policy-insights",
       "repo": "android/skills",
       "repoName": "Android SDK",
-      "stars": 10825,
+      "stars": 10841,
       "ecosystems": [
         "android",
         "quality"
@@ -8439,7 +8439,7 @@
       "cli": "python scripts/install-to-project.py --skill android-restore-credentials",
       "repo": "android/skills",
       "repoName": "Android SDK",
-      "stars": 10825,
+      "stars": 10841,
       "ecosystems": [
         "android"
       ]
@@ -8456,7 +8456,7 @@
       "cli": "python scripts/install-to-project.py --skill android-verified-email",
       "repo": "android/skills",
       "repoName": "Android SDK",
-      "stars": 10825,
+      "stars": 10841,
       "ecosystems": [
         "android"
       ]
@@ -8473,7 +8473,7 @@
       "cli": "python scripts/install-to-project.py --skill android-engage-sdk-integration",
       "repo": "android/skills",
       "repoName": "Android SDK",
-      "stars": 10825,
+      "stars": 10841,
       "ecosystems": [
         "android"
       ]
@@ -8490,7 +8490,7 @@
       "cli": "python scripts/install-to-project.py --skill android-glance-appwidget-updates-and-memory",
       "repo": "android/skills",
       "repoName": "Android SDK",
-      "stars": 10825,
+      "stars": 10841,
       "ecosystems": [
         "android"
       ]
@@ -8507,7 +8507,7 @@
       "cli": "python scripts/install-to-project.py --skill android-glance-canonical-layouts",
       "repo": "android/skills",
       "repoName": "Android SDK",
-      "stars": 10825,
+      "stars": 10841,
       "ecosystems": [
         "android"
       ]
@@ -8524,7 +8524,7 @@
       "cli": "python scripts/install-to-project.py --skill android-for-cars-parked-apps",
       "repo": "android/skills",
       "repoName": "Android SDK",
-      "stars": 10825,
+      "stars": 10841,
       "ecosystems": [
         "android"
       ]
@@ -8541,7 +8541,7 @@
       "cli": "python scripts/install-to-project.py --skill android-leanback-to-compose-tv-migration",
       "repo": "android/skills",
       "repoName": "Android SDK",
-      "stars": 10825,
+      "stars": 10841,
       "ecosystems": [
         "android"
       ]
@@ -8558,7 +8558,7 @@
       "cli": "python scripts/install-to-project.py --skill android-wear-compose-m3",
       "repo": "android/skills",
       "repoName": "Android SDK",
-      "stars": 10825,
+      "stars": 10841,
       "ecosystems": [
         "android"
       ]
@@ -8575,7 +8575,7 @@
       "cli": "python scripts/install-to-project.py --skill android-wear-widgets",
       "repo": "android/skills",
       "repoName": "Android SDK",
-      "stars": 10825,
+      "stars": 10841,
       "ecosystems": [
         "android"
       ]
@@ -8592,7 +8592,7 @@
       "cli": "python scripts/install-to-project.py --skill android-display-glasses-with-jetpack-compose-glimmer",
       "repo": "android/skills",
       "repoName": "Android SDK",
-      "stars": 10825,
+      "stars": 10841,
       "ecosystems": [
         "android"
       ]
@@ -8609,7 +8609,7 @@
       "cli": "python scripts/install-to-project.py --skill android-projected-hardware",
       "repo": "android/skills",
       "repoName": "Android SDK",
-      "stars": 10825,
+      "stars": 10841,
       "ecosystems": [
         "android"
       ]
@@ -8626,7 +8626,7 @@
       "cli": "python scripts/install-to-project.py --skill android-ink-app-builder",
       "repo": "android/skills",
       "repoName": "Android SDK",
-      "stars": 10825,
+      "stars": 10841,
       "ecosystems": [
         "android"
       ]
@@ -8643,7 +8643,7 @@
       "cli": "python scripts/install-to-project.py --skill android-ink-custom-brush-builder",
       "repo": "android/skills",
       "repoName": "Android SDK",
-      "stars": 10825,
+      "stars": 10841,
       "ecosystems": [
         "android"
       ]
@@ -8660,7 +8660,7 @@
       "cli": "python scripts/install-to-project.py --skill android-expo-mobile",
       "repo": "android/skills",
       "repoName": "Android SDK",
-      "stars": 10825,
+      "stars": 10841,
       "ecosystems": [
         "android"
       ]
@@ -8677,7 +8677,7 @@
       "cli": "python scripts/install-to-project.py --skill kmp-kotlin-tooling-kotlin-toolchain",
       "repo": "kotlin/kotlin-agent-skills",
       "repoName": "Kotlin & KMP",
-      "stars": 1150,
+      "stars": 1153,
       "ecosystems": [
         "kmp",
         "agents"
@@ -8695,7 +8695,7 @@
       "cli": "python scripts/install-to-project.py --skill kmp-kotlin-tooling-agp9-migration",
       "repo": "kotlin/kotlin-agent-skills",
       "repoName": "Kotlin & KMP",
-      "stars": 1150,
+      "stars": 1153,
       "ecosystems": [
         "android",
         "kmp",
@@ -8714,7 +8714,7 @@
       "cli": "python scripts/install-to-project.py --skill kmp-kotlin-tooling-java-to-kotlin",
       "repo": "kotlin/kotlin-agent-skills",
       "repoName": "Kotlin & KMP",
-      "stars": 1150,
+      "stars": 1153,
       "ecosystems": [
         "kmp",
         "agents"
@@ -8732,7 +8732,7 @@
       "cli": "python scripts/install-to-project.py --skill kmp-kotlin-tooling-native-build-performance",
       "repo": "kotlin/kotlin-agent-skills",
       "repoName": "Kotlin & KMP",
-      "stars": 1150,
+      "stars": 1153,
       "ecosystems": [
         "kmp",
         "agents"
@@ -8750,7 +8750,7 @@
       "cli": "python scripts/install-to-project.py --skill kmp-kotlin-tooling-immutable-collections-0-5-x-migration",
       "repo": "kotlin/kotlin-agent-skills",
       "repoName": "Kotlin & KMP",
-      "stars": 1150,
+      "stars": 1153,
       "ecosystems": [
         "kmp",
         "agents"
@@ -8768,7 +8768,7 @@
       "cli": "python scripts/install-to-project.py --skill kmp-kotlin-tooling-cocoapods-spm-migration",
       "repo": "kotlin/kotlin-agent-skills",
       "repoName": "Kotlin & KMP",
-      "stars": 1150,
+      "stars": 1153,
       "ecosystems": [
         "kmp",
         "agents"
@@ -8786,7 +8786,7 @@
       "cli": "python scripts/install-to-project.py --skill kmp-kotlin-tooling-gradle-to-kotlin-toolchain-project",
       "repo": "kotlin/kotlin-agent-skills",
       "repoName": "Kotlin & KMP",
-      "stars": 1150,
+      "stars": 1153,
       "ecosystems": [
         "android",
         "kmp",
@@ -8805,7 +8805,7 @@
       "cli": "python scripts/install-to-project.py --skill kmp-kotlin-tooling-gradle-to-kotlin-toolchain-plugin",
       "repo": "kotlin/kotlin-agent-skills",
       "repoName": "Kotlin & KMP",
-      "stars": 1150,
+      "stars": 1153,
       "ecosystems": [
         "android",
         "kmp",
@@ -8824,7 +8824,7 @@
       "cli": "python scripts/install-to-project.py --skill kmp-kotlin-tooling-kotlin-toolchain-plugin-authoring",
       "repo": "kotlin/kotlin-agent-skills",
       "repoName": "Kotlin & KMP",
-      "stars": 1150,
+      "stars": 1153,
       "ecosystems": [
         "kmp",
         "agents"
@@ -8860,7 +8860,7 @@
       "cli": "python scripts/install-to-project.py --skill swiftui-expert-skill-(avdlee)",
       "repo": "kotlin/kotlin-agent-skills",
       "repoName": "Kotlin & KMP",
-      "stars": 1150,
+      "stars": 1153,
       "ecosystems": [
         "android",
         "kmp",
@@ -8880,7 +8880,7 @@
       "cli": "python scripts/install-to-project.py --skill ui-archify",
       "repo": "tt-a1i/archify",
       "repoName": "Archify",
-      "stars": 102040,
+      "stars": 102492,
       "ecosystems": [
         "general"
       ]
@@ -8897,7 +8897,7 @@
       "cli": "python scripts/install-to-project.py --skill ui-astryx",
       "repo": "meta/astryx",
       "repoName": "Meta Astryx",
-      "stars": 34261,
+      "stars": 34454,
       "ecosystems": [
         "agents"
       ]
@@ -8914,7 +8914,7 @@
       "cli": "python scripts/install-to-project.py --skill ui-ux-pro-max",
       "repo": "nextlevelbuilder/ui-ux-pro-max-skill",
       "repoName": "UI/UX Pro Max",
-      "stars": 156779,
+      "stars": 157549,
       "ecosystems": [
         "android",
         "kmp",
@@ -8933,7 +8933,7 @@
       "cli": "python scripts/install-to-project.py --skill ui-impeccable",
       "repo": "pbakaus/impeccable",
       "repoName": "Impeccable",
-      "stars": 120059,
+      "stars": 120891,
       "ecosystems": [
         "ecc",
         "impeccable",
@@ -8953,7 +8953,7 @@
       "cli": "python scripts/install-to-project.py --skill ui-taste",
       "repo": "uizze/uizze",
       "repoName": "Uizze UI Taste",
-      "stars": 161,
+      "stars": 164,
       "ecosystems": [
         "agents",
         "quality"
@@ -8988,7 +8988,7 @@
       "cli": "python scripts/install-to-project.py --skill ui-taste-skill",
       "repo": "leonxlnx/taste-skill",
       "repoName": "Taste Skill",
-      "stars": 123969,
+      "stars": 124637,
       "ecosystems": [
         "agents"
       ]
@@ -9005,7 +9005,7 @@
       "cli": "python scripts/install-to-project.py --skill ui-unslop",
       "repo": "heydamir/unslop",
       "repoName": "Unslop",
-      "stars": 24660,
+      "stars": 25213,
       "ecosystems": [
         "android",
         "quality"
@@ -9023,7 +9023,7 @@
       "cli": "python scripts/install-to-project.py --skill ui-compose-preview",
       "repo": "android/skills",
       "repoName": "Android SDK",
-      "stars": 10825,
+      "stars": 10841,
       "ecosystems": [
         "android",
         "quality"
@@ -9041,7 +9041,7 @@
       "cli": "python scripts/install-to-project.py --skill ui-prototype",
       "repo": "garrytan/gstack",
       "repoName": "gstack",
-      "stars": 143168,
+      "stars": 143269,
       "ecosystems": [
         "gstack"
       ]
@@ -9058,7 +9058,7 @@
       "cli": "python scripts/install-to-project.py --skill gstack-design-consultation",
       "repo": "garrytan/gstack",
       "repoName": "gstack",
-      "stars": 143168,
+      "stars": 143269,
       "ecosystems": [
         "gstack"
       ]
@@ -9075,7 +9075,7 @@
       "cli": "python scripts/install-to-project.py --skill ui-shadcn-ui",
       "repo": "shadcn/ui",
       "repoName": "shadcn/ui",
-      "stars": 129638,
+      "stars": 129792,
       "ecosystems": [
         "general"
       ]
@@ -9092,7 +9092,7 @@
       "cli": "python scripts/install-to-project.py --skill ui-emil-design-eng",
       "repo": "emilkowalski/skills",
       "repoName": "Emil Kowalski",
-      "stars": 61748,
+      "stars": 62144,
       "ecosystems": [
         "general"
       ]
@@ -9109,7 +9109,7 @@
       "cli": "python scripts/install-to-project.py --skill ui-vercel-react-patterns",
       "repo": "vercel-labs/skills",
       "repoName": "Vercel React Patterns",
-      "stars": 41572,
+      "stars": 41978,
       "ecosystems": [
         "general"
       ]
@@ -9126,7 +9126,7 @@
       "cli": "python scripts/install-to-project.py --skill ui-gsap-animation",
       "repo": "greensock/gsap-skills",
       "repoName": "GSAP Animation",
-      "stars": 19371,
+      "stars": 19445,
       "ecosystems": [
         "general"
       ]
@@ -9143,7 +9143,7 @@
       "cli": "python scripts/install-to-project.py --skill ui-typography-layout-polish",
       "repo": "jakubkrehel/skills",
       "repoName": "Skills",
-      "stars": 13156,
+      "stars": 13277,
       "ecosystems": [
         "general"
       ]
@@ -9160,7 +9160,7 @@
       "cli": "python scripts/install-to-project.py --skill ui-stitch-design-system",
       "repo": "google-labs-code/stitch-skills",
       "repoName": "Stitch Skills",
-      "stars": 15123,
+      "stars": 15643,
       "ecosystems": [
         "general"
       ]
@@ -9177,7 +9177,7 @@
       "cli": "python scripts/install-to-project.py --skill ui-component-anatomy-specs",
       "repo": "wheresryan22/anatomy",
       "repoName": "Anatomy",
-      "stars": 29992,
+      "stars": 30198,
       "ecosystems": [
         "general"
       ]
@@ -9194,7 +9194,7 @@
       "cli": "python scripts/install-to-project.py --skill ui-data-viz-html-reports",
       "repo": "daymade/claude-code-skills",
       "repoName": "Claude Code Skills",
-      "stars": 1556,
+      "stars": 1559,
       "ecosystems": [
         "general"
       ]
@@ -9211,7 +9211,7 @@
       "cli": "python scripts/install-to-project.py --skill ui-interface-feel-polish",
       "repo": "jakubkrehel/make-interfaces-feel-better",
       "repoName": "Make Interfaces Feel Better",
-      "stars": 4421,
+      "stars": 4443,
       "ecosystems": [
         "general"
       ]
@@ -9228,7 +9228,7 @@
       "cli": "python scripts/install-to-project.py --skill ui-stageshow-ui-presentation",
       "repo": "benjitaylor/skills",
       "repoName": "Skills",
-      "stars": 4337,
+      "stars": 4392,
       "ecosystems": [
         "general"
       ]
@@ -9245,7 +9245,7 @@
       "cli": "python scripts/install-to-project.py --skill ui-extract-design-tokens",
       "repo": "arvindrk/extract-design-system",
       "repoName": "Extract Design",
-      "stars": 354,
+      "stars": 358,
       "ecosystems": [
         "general"
       ]
@@ -9314,7 +9314,7 @@
       "cli": "python scripts/install-to-project.py --skill gsd-new-project",
       "repo": "open-gsd/gsd-core",
       "repoName": "GSD Core",
-      "stars": 11969,
+      "stars": 12004,
       "ecosystems": [
         "gsd"
       ]
@@ -9331,7 +9331,7 @@
       "cli": "python scripts/install-to-project.py --skill gsd-onboard",
       "repo": "open-gsd/gsd-core",
       "repoName": "GSD Core",
-      "stars": 11969,
+      "stars": 12004,
       "ecosystems": [
         "gsd"
       ]
@@ -9348,7 +9348,7 @@
       "cli": "python scripts/install-to-project.py --skill discuss-\u2192-plan-\u2192-execute-\u2192-verify-\u2192-ship",
       "repo": "open-gsd/gsd-core",
       "repoName": "GSD Core",
-      "stars": 11969,
+      "stars": 12004,
       "ecosystems": [
         "gsd"
       ]
@@ -9365,7 +9365,7 @@
       "cli": "python scripts/install-to-project.py --skill gsd-core-host-integration",
       "repo": "open-gsd/gsd-core",
       "repoName": "GSD Core",
-      "stars": 11969,
+      "stars": 12004,
       "ecosystems": [
         "gsd",
         "agents"
@@ -9383,7 +9383,7 @@
       "cli": "python scripts/install-to-project.py --skill gsd-companion-mcp-server",
       "repo": "open-gsd/gsd-core",
       "repoName": "GSD Core",
-      "stars": 11969,
+      "stars": 12004,
       "ecosystems": [
         "gsd"
       ]
@@ -9400,7 +9400,7 @@
       "cli": "python scripts/install-to-project.py --skill gsd-pi",
       "repo": "open-gsd/gsd-pi",
       "repoName": "GSD Pi",
-      "stars": 1399,
+      "stars": 1400,
       "ecosystems": [
         "gsd",
         "agents"
@@ -9418,7 +9418,7 @@
       "cli": "python scripts/install-to-project.py --skill gsd-capability-framework",
       "repo": "open-gsd/gsd-core",
       "repoName": "GSD Core",
-      "stars": 11969,
+      "stars": 12004,
       "ecosystems": [
         "gsd"
       ]
@@ -9435,7 +9435,7 @@
       "cli": "python scripts/install-to-project.py --skill gsd-security-/-verification-gates",
       "repo": "open-gsd/gsd-core",
       "repoName": "GSD Core",
-      "stars": 11969,
+      "stars": 12004,
       "ecosystems": [
         "gsd",
         "quality"
@@ -9453,7 +9453,7 @@
       "cli": "python scripts/install-to-project.py --skill gstack-office-hours",
       "repo": "garrytan/gstack",
       "repoName": "gstack",
-      "stars": 143168,
+      "stars": 143269,
       "ecosystems": [
         "gstack"
       ]
@@ -9470,7 +9470,7 @@
       "cli": "python scripts/install-to-project.py --skill gstack-plan-ceo-review",
       "repo": "garrytan/gstack",
       "repoName": "gstack",
-      "stars": 143168,
+      "stars": 143269,
       "ecosystems": [
         "android",
         "gstack",
@@ -9489,7 +9489,7 @@
       "cli": "python scripts/install-to-project.py --skill gstack-plan-eng-review",
       "repo": "garrytan/gstack",
       "repoName": "gstack",
-      "stars": 143168,
+      "stars": 143269,
       "ecosystems": [
         "android",
         "gstack",
@@ -9508,7 +9508,7 @@
       "cli": "python scripts/install-to-project.py --skill gstack-plan-design-review",
       "repo": "garrytan/gstack",
       "repoName": "gstack",
-      "stars": 143168,
+      "stars": 143269,
       "ecosystems": [
         "android",
         "gstack",
@@ -9527,7 +9527,7 @@
       "cli": "python scripts/install-to-project.py --skill gstack-autoplan",
       "repo": "garrytan/gstack",
       "repoName": "gstack",
-      "stars": 143168,
+      "stars": 143269,
       "ecosystems": [
         "gstack"
       ]
@@ -9544,7 +9544,7 @@
       "cli": "python scripts/install-to-project.py --skill gstack-design-consultation",
       "repo": "garrytan/gstack",
       "repoName": "gstack",
-      "stars": 143168,
+      "stars": 143269,
       "ecosystems": [
         "gstack"
       ]
@@ -9561,7 +9561,7 @@
       "cli": "python scripts/install-to-project.py --skill gstack-design-review",
       "repo": "garrytan/gstack",
       "repoName": "gstack",
-      "stars": 143168,
+      "stars": 143269,
       "ecosystems": [
         "android",
         "gstack",
@@ -9580,7 +9580,7 @@
       "cli": "python scripts/install-to-project.py --skill gstack-review",
       "repo": "garrytan/gstack",
       "repoName": "gstack",
-      "stars": 143168,
+      "stars": 143269,
       "ecosystems": [
         "android",
         "gstack",
@@ -9599,7 +9599,7 @@
       "cli": "python scripts/install-to-project.py --skill gstack-qa",
       "repo": "garrytan/gstack",
       "repoName": "gstack",
-      "stars": 143168,
+      "stars": 143269,
       "ecosystems": [
         "gstack",
         "quality"
@@ -9617,7 +9617,7 @@
       "cli": "python scripts/install-to-project.py --skill gstack-ship",
       "repo": "garrytan/gstack",
       "repoName": "gstack",
-      "stars": 143168,
+      "stars": 143269,
       "ecosystems": [
         "gstack"
       ]
@@ -9634,7 +9634,7 @@
       "cli": "python scripts/install-to-project.py --skill gstack-land-and-deploy",
       "repo": "garrytan/gstack",
       "repoName": "gstack",
-      "stars": 143168,
+      "stars": 143269,
       "ecosystems": [
         "gstack"
       ]
@@ -9651,7 +9651,7 @@
       "cli": "python scripts/install-to-project.py --skill gstack-investigate",
       "repo": "garrytan/gstack",
       "repoName": "gstack",
-      "stars": 143168,
+      "stars": 143269,
       "ecosystems": [
         "gstack"
       ]
@@ -9668,7 +9668,7 @@
       "cli": "python scripts/install-to-project.py --skill gstack-careful",
       "repo": "garrytan/gstack",
       "repoName": "gstack",
-      "stars": 143168,
+      "stars": 143269,
       "ecosystems": [
         "gstack"
       ]
@@ -9685,7 +9685,7 @@
       "cli": "python scripts/install-to-project.py --skill gstack-guard",
       "repo": "garrytan/gstack",
       "repoName": "gstack",
-      "stars": 143168,
+      "stars": 143269,
       "ecosystems": [
         "gstack",
         "quality"
@@ -9703,7 +9703,7 @@
       "cli": "python scripts/install-to-project.py --skill gstack-benchmark",
       "repo": "garrytan/gstack",
       "repoName": "gstack",
-      "stars": 143168,
+      "stars": 143269,
       "ecosystems": [
         "gstack",
         "quality"
@@ -9721,7 +9721,7 @@
       "cli": "python scripts/install-to-project.py --skill gstack-retro",
       "repo": "garrytan/gstack",
       "repoName": "gstack",
-      "stars": 143168,
+      "stars": 143269,
       "ecosystems": [
         "android",
         "gstack",
@@ -9740,7 +9740,7 @@
       "cli": "python scripts/install-to-project.py --skill gstack-document-release",
       "repo": "garrytan/gstack",
       "repoName": "gstack",
-      "stars": 143168,
+      "stars": 143269,
       "ecosystems": [
         "gstack"
       ]
@@ -9757,7 +9757,7 @@
       "cli": "python scripts/install-to-project.py --skill superpowers-brainstorming",
       "repo": "obra/superpowers",
       "repoName": "Superpowers",
-      "stars": 331383,
+      "stars": 331317,
       "ecosystems": [
         "superpowers"
       ]
@@ -9774,7 +9774,7 @@
       "cli": "python scripts/install-to-project.py --skill superpowers-writing-plans",
       "repo": "obra/superpowers",
       "repoName": "Superpowers",
-      "stars": 331383,
+      "stars": 331317,
       "ecosystems": [
         "superpowers"
       ]
@@ -9791,7 +9791,7 @@
       "cli": "python scripts/install-to-project.py --skill superpowers-executing-plans",
       "repo": "obra/superpowers",
       "repoName": "Superpowers",
-      "stars": 331383,
+      "stars": 331317,
       "ecosystems": [
         "superpowers"
       ]
@@ -9808,7 +9808,7 @@
       "cli": "python scripts/install-to-project.py --skill superpowers-test-driven-development",
       "repo": "obra/superpowers",
       "repoName": "Superpowers",
-      "stars": 331383,
+      "stars": 331317,
       "ecosystems": [
         "superpowers",
         "quality"
@@ -9826,7 +9826,7 @@
       "cli": "python scripts/install-to-project.py --skill superpowers-systematic-debugging",
       "repo": "obra/superpowers",
       "repoName": "Superpowers",
-      "stars": 331383,
+      "stars": 331317,
       "ecosystems": [
         "superpowers"
       ]
@@ -9843,7 +9843,7 @@
       "cli": "python scripts/install-to-project.py --skill superpowers-subagent-driven-development",
       "repo": "obra/superpowers",
       "repoName": "Superpowers",
-      "stars": 331383,
+      "stars": 331317,
       "ecosystems": [
         "superpowers",
         "agents"
@@ -9861,7 +9861,7 @@
       "cli": "python scripts/install-to-project.py --skill review-requesting-code-review",
       "repo": "obra/superpowers",
       "repoName": "Superpowers",
-      "stars": 331383,
+      "stars": 331317,
       "ecosystems": [
         "android",
         "superpowers",
@@ -9880,7 +9880,7 @@
       "cli": "python scripts/install-to-project.py --skill review-receiving-code-review",
       "repo": "obra/superpowers",
       "repoName": "Superpowers",
-      "stars": 331383,
+      "stars": 331317,
       "ecosystems": [
         "android",
         "superpowers",
@@ -9899,7 +9899,7 @@
       "cli": "python scripts/install-to-project.py --skill superpowers-using-git-worktrees",
       "repo": "obra/superpowers",
       "repoName": "Superpowers",
-      "stars": 331383,
+      "stars": 331317,
       "ecosystems": [
         "superpowers"
       ]
@@ -9916,7 +9916,7 @@
       "cli": "python scripts/install-to-project.py --skill superpowers-finishing-a-development-branch",
       "repo": "obra/superpowers",
       "repoName": "Superpowers",
-      "stars": 331383,
+      "stars": 331317,
       "ecosystems": [
         "superpowers"
       ]
@@ -9933,7 +9933,7 @@
       "cli": "python scripts/install-to-project.py --skill research-understand-anything",
       "repo": "egonex-ai/understand-anything",
       "repoName": "Understand Anything",
-      "stars": 95072,
+      "stars": 95187,
       "ecosystems": [
         "agents"
       ]
@@ -9950,7 +9950,7 @@
       "cli": "python scripts/install-to-project.py --skill agent-ralph-loop",
       "repo": "snarktank/ralph",
       "repoName": "Ralph Loop",
-      "stars": 22383,
+      "stars": 22393,
       "ecosystems": [
         "superpowers",
         "agents",
@@ -9969,7 +9969,7 @@
       "cli": "python scripts/install-to-project.py --skill agent-wiggum-cli",
       "repo": "google/agents-cli",
       "repoName": "Google Agents CLI",
-      "stars": 6471,
+      "stars": 6480,
       "ecosystems": [
         "agents"
       ]
@@ -9986,7 +9986,7 @@
       "cli": "python scripts/install-to-project.py --skill agent-openhands",
       "repo": "openhands/openhands",
       "repoName": "OpenHands",
-      "stars": 94678,
+      "stars": 94761,
       "ecosystems": [
         "agents"
       ]
@@ -10003,7 +10003,7 @@
       "cli": "python scripts/install-to-project.py --skill agent-codex",
       "repo": "openai/codex",
       "repoName": "OpenAI Codex",
-      "stars": 136987,
+      "stars": 137118,
       "ecosystems": [
         "agents"
       ]
@@ -10020,7 +10020,7 @@
       "cli": "python scripts/install-to-project.py --skill agent-ponytail",
       "repo": "dietrichgebert/ponytail",
       "repoName": "Ponytail",
-      "stars": 202669,
+      "stars": 203584,
       "ecosystems": [
         "agents",
         "quality"
@@ -10127,7 +10127,7 @@
       "cli": "python scripts/install-to-project.py --skill harness\u00b2",
       "repo": "google-research/harness2",
       "repoName": "Harness\u00b2",
-      "stars": 26207,
+      "stars": 26449,
       "ecosystems": [
         "agents"
       ]
@@ -10144,7 +10144,7 @@
       "cli": "python scripts/install-to-project.py --skill agent-mempalace",
       "repo": "mempalace/mempalace",
       "repoName": "MemPalace",
-      "stars": 60774,
+      "stars": 60796,
       "ecosystems": [
         "agents",
         "obsidian"
@@ -10162,7 +10162,7 @@
       "cli": "python scripts/install-to-project.py --skill agent-mempalace-data-governance-note",
       "repo": "mempalace/mempalace",
       "repoName": "MemPalace",
-      "stars": 60774,
+      "stars": 60796,
       "ecosystems": [
         "agents",
         "obsidian"
@@ -10180,7 +10180,7 @@
       "cli": "python scripts/install-to-project.py --skill agent-t3-code",
       "repo": "pingdotgg/t3code",
       "repoName": "T3 Code",
-      "stars": 85791,
+      "stars": 87239,
       "ecosystems": [
         "android",
         "agents"
@@ -10198,7 +10198,7 @@
       "cli": "python scripts/install-to-project.py --skill agent-safety-note",
       "repo": "openhands/openhands",
       "repoName": "OpenHands",
-      "stars": 94678,
+      "stars": 94761,
       "ecosystems": [
         "agents",
         "quality"
@@ -10216,7 +10216,7 @@
       "cli": "python scripts/install-to-project.py --skill everything-claude-code-(ecc)",
       "repo": "affaan-m/ecc",
       "repoName": "ECC (Everything Claude Code)",
-      "stars": 314170,
+      "stars": 315209,
       "ecosystems": [
         "android",
         "gsd",
@@ -10240,7 +10240,7 @@
       "cli": "python scripts/install-to-project.py --skill workflow-browser-use",
       "repo": "browser-use/browser-use",
       "repoName": "browser-use",
-      "stars": 122484,
+      "stars": 122583,
       "ecosystems": [
         "agents"
       ]
@@ -10257,7 +10257,7 @@
       "cli": "python scripts/install-to-project.py --skill infra-orca-agent",
       "repo": "stablyai/orca",
       "repoName": "Orca Agent",
-      "stars": 148832,
+      "stars": 151420,
       "ecosystems": [
         "agents"
       ]
@@ -10274,7 +10274,7 @@
       "cli": "python scripts/install-to-project.py --skill agent-herdr-orchestration",
       "repo": "herdrdev/herdr",
       "repoName": "Herdr",
-      "stars": 53790,
+      "stars": 53940,
       "ecosystems": [
         "agents"
       ]
@@ -10291,7 +10291,7 @@
       "cli": "python scripts/install-to-project.py --skill agent-desktop-gui",
       "repo": "vercel-labs/agent-desktop",
       "repoName": "Agent Desktop",
-      "stars": 27633,
+      "stars": 27790,
       "ecosystems": [
         "agents"
       ]
@@ -10325,7 +10325,7 @@
       "cli": "python scripts/install-to-project.py --skill agent-sellbird",
       "repo": "ethanplusai/sellbird",
       "repoName": "Sellbird",
-      "stars": 7721,
+      "stars": 7866,
       "ecosystems": [
         "agents",
         "mattpocock"
@@ -10360,7 +10360,7 @@
       "cli": "python scripts/install-to-project.py --skill agent-gbrain",
       "repo": "garrytan/gbrain",
       "repoName": "gbrain",
-      "stars": 33791,
+      "stars": 33826,
       "ecosystems": [
         "agents"
       ]
@@ -10377,7 +10377,7 @@
       "cli": "python scripts/install-to-project.py --skill pydantic-ai",
       "repo": "pydantic/pydantic-ai",
       "repoName": "Pydantic Ai",
-      "stars": 21482,
+      "stars": 21511,
       "ecosystems": [
         "agents",
         "quality"
@@ -10395,7 +10395,7 @@
       "cli": "python scripts/install-to-project.py --skill openai-agents-sdk",
       "repo": "openai/openai-agents-python",
       "repoName": "Openai Agents Python",
-      "stars": 30972,
+      "stars": 30989,
       "ecosystems": [
         "agents",
         "quality"
@@ -10430,7 +10430,7 @@
       "cli": "python scripts/install-to-project.py --skill smolagents",
       "repo": "huggingface/smolagents",
       "repoName": "Smolagents",
-      "stars": 30613,
+      "stars": 30633,
       "ecosystems": [
         "agents"
       ]
@@ -10447,7 +10447,7 @@
       "cli": "python scripts/install-to-project.py --skill infra-composio-skills",
       "repo": "composiohq/awesome-claude-skills",
       "repoName": "Composio Gateway",
-      "stars": 80773,
+      "stars": 80861,
       "ecosystems": [
         "agents",
         "quality"
@@ -10465,7 +10465,7 @@
       "cli": "python scripts/install-to-project.py --skill infra-caveman",
       "repo": "juliusbrussee/caveman",
       "repoName": "Caveman",
-      "stars": 124150,
+      "stars": 124443,
       "ecosystems": [
         "agents"
       ]
@@ -10482,7 +10482,7 @@
       "cli": "python scripts/install-to-project.py --skill infra-billion-context",
       "repo": "ranxianglei/billion-context",
       "repoName": "Billion-Context",
-      "stars": 8834,
+      "stars": 8941,
       "ecosystems": [
         "agents"
       ]
@@ -10499,7 +10499,7 @@
       "cli": "python scripts/install-to-project.py --skill atlassian-mcp",
       "repo": "atlassian/atlassian-mcp-server",
       "repoName": "Atlassian Mcp Server",
-      "stars": 1202,
+      "stars": 1204,
       "ecosystems": [
         "agents"
       ]
@@ -10516,7 +10516,7 @@
       "cli": "python scripts/install-to-project.py --skill huggingface-skills",
       "repo": "huggingface/skills",
       "repoName": "Skills",
-      "stars": 11443,
+      "stars": 11464,
       "ecosystems": [
         "general"
       ]
@@ -10533,7 +10533,7 @@
       "cli": "python scripts/install-to-project.py --skill infra-anthropic-skills",
       "repo": "anthropics/skills",
       "repoName": "Anthropic Skills",
-      "stars": 203068,
+      "stars": 203603,
       "ecosystems": [
         "agents"
       ]
@@ -10550,7 +10550,7 @@
       "cli": "python scripts/install-to-project.py --skill infra-google-skills",
       "repo": "google/skills",
       "repoName": "Google Agent Skills",
-      "stars": 25370,
+      "stars": 25473,
       "ecosystems": [
         "android",
         "agents"
@@ -10568,7 +10568,7 @@
       "cli": "python scripts/install-to-project.py --skill infra-gemini-api",
       "repo": "googleapis/python-genai",
       "repoName": "Google GenAI SDK",
-      "stars": 4106,
+      "stars": 4111,
       "ecosystems": [
         "general"
       ]
@@ -10585,7 +10585,7 @@
       "cli": "python scripts/install-to-project.py --skill infra-gemini-live-api",
       "repo": "googleapis/python-genai",
       "repoName": "Google GenAI SDK",
-      "stars": 4106,
+      "stars": 4111,
       "ecosystems": [
         "general"
       ]
@@ -10602,7 +10602,7 @@
       "cli": "python scripts/install-to-project.py --skill infra-gemini-omni-flash-api",
       "repo": "googleapis/python-genai",
       "repoName": "Google GenAI SDK",
-      "stars": 4106,
+      "stars": 4111,
       "ecosystems": [
         "general"
       ]
@@ -10619,7 +10619,7 @@
       "cli": "python scripts/install-to-project.py --skill spec-graphify",
       "repo": "graphify-labs/graphify",
       "repoName": "Graphify",
-      "stars": 155724,
+      "stars": 156247,
       "ecosystems": [
         "agents"
       ]
@@ -10636,7 +10636,7 @@
       "cli": "python scripts/install-to-project.py --skill infra-context7",
       "repo": "upstash/context7",
       "repoName": "Context7",
-      "stars": 65736,
+      "stars": 65793,
       "ecosystems": [
         "general"
       ]
@@ -10653,7 +10653,7 @@
       "cli": "python scripts/install-to-project.py --skill infra-selection-guidance",
       "repo": "graphify-labs/graphify",
       "repoName": "Graphify",
-      "stars": 155724,
+      "stars": 156247,
       "ecosystems": [
         "obsidian"
       ]
@@ -10670,7 +10670,7 @@
       "cli": "python scripts/install-to-project.py --skill infra-tokeneconomizer",
       "repo": "microsoft/tokeneconomizer",
       "repoName": "TokenEconomizer",
-      "stars": 8290,
+      "stars": 8328,
       "ecosystems": [
         "agents"
       ]
@@ -10687,7 +10687,7 @@
       "cli": "python scripts/install-to-project.py --skill infra-google-agents-cli",
       "repo": "google/agents-cli",
       "repoName": "Google Agents CLI",
-      "stars": 6471,
+      "stars": 6480,
       "ecosystems": [
         "android",
         "agents"
@@ -10705,7 +10705,7 @@
       "cli": "python scripts/install-to-project.py --skill infra-agent-skills-spec",
       "repo": "agentskills/agentskills",
       "repoName": "Agent Skills Spec",
-      "stars": 27800,
+      "stars": 27832,
       "ecosystems": [
         "agents"
       ]
@@ -10722,7 +10722,7 @@
       "cli": "python scripts/install-to-project.py --skill infra-turborepo",
       "repo": "vercel/turborepo",
       "repoName": "Turborepo",
-      "stars": 31408,
+      "stars": 31415,
       "ecosystems": [
         "general"
       ]
@@ -10739,7 +10739,7 @@
       "cli": "python scripts/install-to-project.py --skill infra-vercel-ai-sdk",
       "repo": "vercel/ai",
       "repoName": "Vercel AI SDK",
-      "stars": 28315,
+      "stars": 28335,
       "ecosystems": [
         "agents"
       ]
@@ -10756,7 +10756,7 @@
       "cli": "python scripts/install-to-project.py --skill infra-cloudflare-skills",
       "repo": "cloudflare/skills",
       "repoName": "Cloudflare Edge",
-      "stars": 3559,
+      "stars": 3583,
       "ecosystems": [
         "general"
       ]
@@ -10773,7 +10773,7 @@
       "cli": "python scripts/install-to-project.py --skill infra-supabase-skills",
       "repo": "supabase/agent-skills",
       "repoName": "Supabase",
-      "stars": 3173,
+      "stars": 3178,
       "ecosystems": [
         "agents",
         "quality"
@@ -10791,7 +10791,7 @@
       "cli": "python scripts/install-to-project.py --skill infra-azure-skills",
       "repo": "microsoft/azure-skills",
       "repoName": "Microsoft Azure",
-      "stars": 1684,
+      "stars": 1690,
       "ecosystems": [
         "general"
       ]
@@ -10808,7 +10808,7 @@
       "cli": "python scripts/install-to-project.py --skill infra-typesafe-ai-schemas",
       "repo": "typesafe-ai/skills",
       "repoName": "Skills",
-      "stars": 2932,
+      "stars": 2936,
       "ecosystems": [
         "quality"
       ]
@@ -10825,7 +10825,7 @@
       "cli": "python scripts/install-to-project.py --skill infra-unsloth",
       "repo": "unslothai/unsloth",
       "repoName": "Unsloth AI",
-      "stars": 80592,
+      "stars": 80651,
       "ecosystems": [
         "general"
       ]
@@ -10896,7 +10896,7 @@
       "cli": "python scripts/install-to-project.py --skill review-cloudflare-security-audit",
       "repo": "cloudflare/security-audit-skill",
       "repoName": "Cloudflare Security",
-      "stars": 80966,
+      "stars": 81591,
       "ecosystems": [
         "android",
         "agents",
@@ -10915,7 +10915,7 @@
       "cli": "python scripts/install-to-project.py --skill review-coderabbit",
       "repo": "coderabbitai/skills",
       "repoName": "CodeRabbit",
-      "stars": 231,
+      "stars": 232,
       "ecosystems": [
         "android",
         "quality"
@@ -10933,7 +10933,7 @@
       "cli": "python scripts/install-to-project.py --skill review-open-code-review",
       "repo": "openhands/openhands",
       "repoName": "OpenHands",
-      "stars": 94678,
+      "stars": 94761,
       "ecosystems": [
         "android",
         "agents",
@@ -10952,7 +10952,7 @@
       "cli": "python scripts/install-to-project.py --skill review-code-review-skill",
       "repo": "coderabbitai/skills",
       "repoName": "CodeRabbit",
-      "stars": 231,
+      "stars": 232,
       "ecosystems": [
         "android",
         "agents",
@@ -10971,7 +10971,7 @@
       "cli": "python scripts/install-to-project.py --skill review-requesting-code-review",
       "repo": "obra/superpowers",
       "repoName": "Superpowers",
-      "stars": 331383,
+      "stars": 331317,
       "ecosystems": [
         "android",
         "superpowers",
@@ -10990,7 +10990,7 @@
       "cli": "python scripts/install-to-project.py --skill review-receiving-code-review",
       "repo": "obra/superpowers",
       "repoName": "Superpowers",
-      "stars": 331383,
+      "stars": 331317,
       "ecosystems": [
         "android",
         "superpowers",
@@ -11009,7 +11009,7 @@
       "cli": "python scripts/install-to-project.py --skill review-verification-before-completion",
       "repo": "obra/superpowers",
       "repoName": "Superpowers",
-      "stars": 331383,
+      "stars": 331317,
       "ecosystems": [
         "android",
         "superpowers",
@@ -11028,7 +11028,7 @@
       "cli": "python scripts/install-to-project.py --skill review-setup-pre-commit",
       "repo": "agentskills/agentskills",
       "repoName": "Agent Skills Spec",
-      "stars": 27800,
+      "stars": 27832,
       "ecosystems": [
         "android",
         "agents",
@@ -11047,7 +11047,7 @@
       "cli": "python scripts/install-to-project.py --skill debug-sentry-diagnostics",
       "repo": "getsentry/sentry",
       "repoName": "Sentry Diagnostics",
-      "stars": 45908,
+      "stars": 45919,
       "ecosystems": [
         "android",
         "agents",
@@ -11066,7 +11066,7 @@
       "cli": "python scripts/install-to-project.py --skill review-trailofbits-security",
       "repo": "trailofbits/skills",
       "repoName": "Trail of Bits",
-      "stars": 8571,
+      "stars": 8615,
       "ecosystems": [
         "android",
         "quality"
@@ -11084,7 +11084,7 @@
       "cli": "python scripts/install-to-project.py --skill review-web-quality-a11y",
       "repo": "addyosmani/web-quality-skills",
       "repoName": "Addy Osmani A11y",
-      "stars": 3160,
+      "stars": 3164,
       "ecosystems": [
         "android",
         "quality"
@@ -11102,7 +11102,7 @@
       "cli": "python scripts/install-to-project.py --skill test-hallmark-frontend-eval",
       "repo": "nutlope/hallmark",
       "repoName": "Hallmark",
-      "stars": 64079,
+      "stars": 65101,
       "ecosystems": [
         "android",
         "quality"
@@ -11120,7 +11120,7 @@
       "cli": "python scripts/install-to-project.py --skill test-browser-act-testing",
       "repo": "browser-act/skills",
       "repoName": "Skills",
-      "stars": 6450,
+      "stars": 6453,
       "ecosystems": [
         "android",
         "quality"
@@ -11138,7 +11138,7 @@
       "cli": "python scripts/install-to-project.py --skill test-network-latency-benchmarks",
       "repo": "jeremylongshore/tons-of-skills-marketplace",
       "repoName": "Tons Of Skills Marketplace",
-      "stars": 2961,
+      "stars": 2964,
       "ecosystems": [
         "android",
         "quality"
@@ -11193,7 +11193,7 @@
       "cli": "python scripts/install-to-project.py --skill test-currents-playwright-sharding",
       "repo": "currents-dev/playwright-best-practices-skill",
       "repoName": "Playwright Best Practices Skill",
-      "stars": 447,
+      "stars": 448,
       "ecosystems": [
         "android",
         "quality"
@@ -11263,7 +11263,7 @@
       "cli": "python scripts/install-to-project.py --skill spec-google-maps-platform",
       "repo": "google/skills",
       "repoName": "Google Agent Skills",
-      "stars": 25370,
+      "stars": 25473,
       "ecosystems": [
         "general"
       ]
@@ -11280,7 +11280,7 @@
       "cli": "python scripts/install-to-project.py --skill spec-agent-browser",
       "repo": "vercel-labs/agent-browser",
       "repoName": "Agent Browser",
-      "stars": 54926,
+      "stars": 55144,
       "ecosystems": [
         "agents"
       ]
@@ -11314,7 +11314,7 @@
       "cli": "python scripts/install-to-project.py --skill spec-kotlin-backend-jpa-entity-mapping",
       "repo": "kotlin/kotlin-agent-skills",
       "repoName": "Kotlin & KMP",
-      "stars": 1150,
+      "stars": 1153,
       "ecosystems": [
         "kmp",
         "agents"
@@ -11332,7 +11332,7 @@
       "cli": "python scripts/install-to-project.py --skill spec-cloud-databases-onboarding",
       "repo": "google/skills",
       "repoName": "Google Agent Skills",
-      "stars": 25370,
+      "stars": 25473,
       "ecosystems": [
         "general"
       ]
@@ -11536,7 +11536,7 @@
       "cli": "python scripts/install-to-project.py --skill spec-ml-best-practices",
       "repo": "google/skills",
       "repoName": "Google Agent Skills",
-      "stars": 25370,
+      "stars": 25473,
       "ecosystems": [
         "general"
       ]
@@ -11604,7 +11604,7 @@
       "cli": "python scripts/install-to-project.py --skill spec-graphify",
       "repo": "graphify-labs/graphify",
       "repoName": "Graphify",
-      "stars": 155724,
+      "stars": 156247,
       "ecosystems": [
         "general"
       ]
@@ -11621,7 +11621,7 @@
       "cli": "python scripts/install-to-project.py --skill spec-hyperframes-media",
       "repo": "heygen-com/hyperframes",
       "repoName": "Hyperframes Media",
-      "stars": 93841,
+      "stars": 94686,
       "ecosystems": [
         "general"
       ]
@@ -11638,7 +11638,7 @@
       "cli": "python scripts/install-to-project.py --skill spec-marketing-growth-engine",
       "repo": "coreyhaines31/marketingskills",
       "repoName": "Marketing Skills",
-      "stars": 63731,
+      "stars": 64003,
       "ecosystems": [
         "quality"
       ]
@@ -11655,7 +11655,7 @@
       "cli": "python scripts/install-to-project.py --skill spec-video-frame-analysis",
       "repo": "bradautomates/claude-video",
       "repoName": "Claude Video",
-      "stars": 22330,
+      "stars": 22491,
       "ecosystems": [
         "quality"
       ]
@@ -11672,7 +11672,7 @@
       "cli": "python scripts/install-to-project.py --skill spec-gamedev-mechanics",
       "repo": "gamedev-skills/awesome-gamedev-agent-skills",
       "repoName": "Awesome Gamedev Agent Skills",
-      "stars": 12606,
+      "stars": 12903,
       "ecosystems": [
         "agents"
       ]
@@ -11689,7 +11689,7 @@
       "cli": "python scripts/install-to-project.py --skill spec-higgsfield-visual-media",
       "repo": "higgsfield-ai/skills",
       "repoName": "Skills",
-      "stars": 2115,
+      "stars": 2131,
       "ecosystems": [
         "general"
       ]
@@ -11723,7 +11723,7 @@
       "cli": "python scripts/install-to-project.py --skill spec-motion-sound-effects",
       "repo": "barty-bart/motion-graphics",
       "repoName": "Motion Graphics",
-      "stars": 1632,
+      "stars": 1648,
       "ecosystems": [
         "general"
       ]
@@ -11740,7 +11740,7 @@
       "cli": "python scripts/install-to-project.py --skill spec-runcomfy-cli",
       "repo": "prime-skills/runcomfy-agent-skills",
       "repoName": "RunComfy AI Media",
-      "stars": 66,
+      "stars": 67,
       "ecosystems": [
         "agents"
       ]
@@ -11757,7 +11757,7 @@
       "cli": "python scripts/install-to-project.py --skill spec-remotion-video",
       "repo": "remotion-dev/skills",
       "repoName": "Remotion",
-      "stars": 8529,
+      "stars": 8623,
       "ecosystems": [
         "general"
       ]
@@ -11774,7 +11774,7 @@
       "cli": "python scripts/install-to-project.py --skill spec-stripe-payments",
       "repo": "stripe/link-cli",
       "repoName": "Stripe",
-      "stars": 922,
+      "stars": 925,
       "ecosystems": [
         "general"
       ]
@@ -11791,7 +11791,7 @@
       "cli": "python scripts/install-to-project.py --skill readme.md",
       "repo": "agentskills/agentskills",
       "repoName": "Agent Skills Spec",
-      "stars": 27800,
+      "stars": 27832,
       "ecosystems": [
         "android",
         "agents",
@@ -11810,7 +11810,7 @@
       "cli": "python scripts/install-to-project.py --skill license",
       "repo": "agentskills/agentskills",
       "repoName": "Agent Skills Spec",
-      "stars": 27800,
+      "stars": 27832,
       "ecosystems": [
         "agents"
       ]
@@ -11827,7 +11827,7 @@
       "cli": "python scripts/install-to-project.py --skill contributing.md",
       "repo": "agentskills/agentskills",
       "repoName": "Agent Skills Spec",
-      "stars": 27800,
+      "stars": 27832,
       "ecosystems": [
         "agents"
       ]
@@ -11844,7 +11844,7 @@
       "cli": "python scripts/install-to-project.py --skill changelog.md",
       "repo": "agentskills/agentskills",
       "repoName": "Agent Skills Spec",
-      "stars": 27800,
+      "stars": 27832,
       "ecosystems": [
         "agents"
       ]
@@ -11861,7 +11861,7 @@
       "cli": "python scripts/install-to-project.py --skill security.md",
       "repo": "agentskills/agentskills",
       "repoName": "Agent Skills Spec",
-      "stars": 27800,
+      "stars": 27832,
       "ecosystems": [
         "agents",
         "quality"
@@ -11879,7 +11879,7 @@
       "cli": "python scripts/install-to-project.py --skill code_of_conduct.md",
       "repo": "agentskills/agentskills",
       "repoName": "Agent Skills Spec",
-      "stars": 27800,
+      "stars": 27832,
       "ecosystems": [
         "agents"
       ]
@@ -11896,7 +11896,7 @@
       "cli": "python scripts/install-to-project.py --skill mrd.md",
       "repo": "agentskills/agentskills",
       "repoName": "Agent Skills Spec",
-      "stars": 27800,
+      "stars": 27832,
       "ecosystems": [
         "agents"
       ]
@@ -11913,7 +11913,7 @@
       "cli": "python scripts/install-to-project.py --skill brd.md",
       "repo": "agentskills/agentskills",
       "repoName": "Agent Skills Spec",
-      "stars": 27800,
+      "stars": 27832,
       "ecosystems": [
         "agents"
       ]
@@ -11930,7 +11930,7 @@
       "cli": "python scripts/install-to-project.py --skill prd.md",
       "repo": "agentskills/agentskills",
       "repoName": "Agent Skills Spec",
-      "stars": 27800,
+      "stars": 27832,
       "ecosystems": [
         "agents"
       ]
@@ -11947,7 +11947,7 @@
       "cli": "python scripts/install-to-project.py --skill roadmap.md",
       "repo": "agentskills/agentskills",
       "repoName": "Agent Skills Spec",
-      "stars": 27800,
+      "stars": 27832,
       "ecosystems": [
         "agents"
       ]
@@ -11964,7 +11964,7 @@
       "cli": "python scripts/install-to-project.py --skill features.md",
       "repo": "agentskills/agentskills",
       "repoName": "Agent Skills Spec",
-      "stars": 27800,
+      "stars": 27832,
       "ecosystems": [
         "agents"
       ]
@@ -11981,7 +11981,7 @@
       "cli": "python scripts/install-to-project.py --skill personas.md",
       "repo": "agentskills/agentskills",
       "repoName": "Agent Skills Spec",
-      "stars": 27800,
+      "stars": 27832,
       "ecosystems": [
         "agents"
       ]
@@ -11998,7 +11998,7 @@
       "cli": "python scripts/install-to-project.py --skill architecture.md",
       "repo": "agentskills/agentskills",
       "repoName": "Agent Skills Spec",
-      "stars": 27800,
+      "stars": 27832,
       "ecosystems": [
         "agents"
       ]
@@ -12015,7 +12015,7 @@
       "cli": "python scripts/install-to-project.py --skill trd.md",
       "repo": "agentskills/agentskills",
       "repoName": "Agent Skills Spec",
-      "stars": 27800,
+      "stars": 27832,
       "ecosystems": [
         "agents"
       ]
@@ -12032,7 +12032,7 @@
       "cli": "python scripts/install-to-project.py --skill srd.md",
       "repo": "agentskills/agentskills",
       "repoName": "Agent Skills Spec",
-      "stars": 27800,
+      "stars": 27832,
       "ecosystems": [
         "agents"
       ]
@@ -12049,7 +12049,7 @@
       "cli": "python scripts/install-to-project.py --skill ssd.md",
       "repo": "agentskills/agentskills",
       "repoName": "Agent Skills Spec",
-      "stars": 27800,
+      "stars": 27832,
       "ecosystems": [
         "agents"
       ]
@@ -12066,7 +12066,7 @@
       "cli": "python scripts/install-to-project.py --skill tsd.md",
       "repo": "agentskills/agentskills",
       "repoName": "Agent Skills Spec",
-      "stars": 27800,
+      "stars": 27832,
       "ecosystems": [
         "agents"
       ]
@@ -12083,7 +12083,7 @@
       "cli": "python scripts/install-to-project.py --skill api-specification.md",
       "repo": "agentskills/agentskills",
       "repoName": "Agent Skills Spec",
-      "stars": 27800,
+      "stars": 27832,
       "ecosystems": [
         "agents"
       ]
@@ -12100,7 +12100,7 @@
       "cli": "python scripts/install-to-project.py --skill data-model.md",
       "repo": "agentskills/agentskills",
       "repoName": "Agent Skills Spec",
-      "stars": 27800,
+      "stars": 27832,
       "ecosystems": [
         "agents"
       ]
@@ -12117,7 +12117,7 @@
       "cli": "python scripts/install-to-project.py --skill adr/",
       "repo": "agentskills/agentskills",
       "repoName": "Agent Skills Spec",
-      "stars": 27800,
+      "stars": 27832,
       "ecosystems": [
         "agents"
       ]
@@ -12134,7 +12134,7 @@
       "cli": "python scripts/install-to-project.py --skill agents.md",
       "repo": "agentskills/agentskills",
       "repoName": "Agent Skills Spec",
-      "stars": 27800,
+      "stars": 27832,
       "ecosystems": [
         "agents"
       ]
@@ -12151,7 +12151,7 @@
       "cli": "python scripts/install-to-project.py --skill docs/governance/rules.md",
       "repo": "agentskills/agentskills",
       "repoName": "Agent Skills Spec",
-      "stars": 27800,
+      "stars": 27832,
       "ecosystems": [
         "agents",
         "quality"
@@ -12169,7 +12169,7 @@
       "cli": "python scripts/install-to-project.py --skill docs/governance/sprint-rules.md",
       "repo": "agentskills/agentskills",
       "repoName": "Agent Skills Spec",
-      "stars": 27800,
+      "stars": 27832,
       "ecosystems": [
         "agents"
       ]
@@ -12186,7 +12186,7 @@
       "cli": "python scripts/install-to-project.py --skill docs/governance/branching.md",
       "repo": "agentskills/agentskills",
       "repoName": "Agent Skills Spec",
-      "stars": 27800,
+      "stars": 27832,
       "ecosystems": [
         "agents"
       ]
@@ -12203,7 +12203,7 @@
       "cli": "python scripts/install-to-project.py --skill docs/governance/memory.md",
       "repo": "agentskills/agentskills",
       "repoName": "Agent Skills Spec",
-      "stars": 27800,
+      "stars": 27832,
       "ecosystems": [
         "agents"
       ]
@@ -12220,7 +12220,7 @@
       "cli": "python scripts/install-to-project.py --skill glossary.md",
       "repo": "agentskills/agentskills",
       "repoName": "Agent Skills Spec",
-      "stars": 27800,
+      "stars": 27832,
       "ecosystems": [
         "agents"
       ]
@@ -12237,7 +12237,7 @@
       "cli": "python scripts/install-to-project.py --skill docs/governance/ai-workflow.md",
       "repo": "agentskills/agentskills",
       "repoName": "Agent Skills Spec",
-      "stars": 27800,
+      "stars": 27832,
       "ecosystems": [
         "android",
         "agents",
@@ -12256,7 +12256,7 @@
       "cli": "python scripts/install-to-project.py --skill tasks/ralph/prd.json",
       "repo": "agentskills/agentskills",
       "repoName": "Agent Skills Spec",
-      "stars": 27800,
+      "stars": 27832,
       "ecosystems": [
         "superpowers",
         "agents"
@@ -12274,7 +12274,7 @@
       "cli": "python scripts/install-to-project.py --skill tasks/ralph/progress.txt",
       "repo": "agentskills/agentskills",
       "repoName": "Agent Skills Spec",
-      "stars": 27800,
+      "stars": 27832,
       "ecosystems": [
         "superpowers",
         "agents",
@@ -12293,7 +12293,7 @@
       "cli": "python scripts/install-to-project.py --skill sprint-plan.md-/-sprint-plans",
       "repo": "agentskills/agentskills",
       "repoName": "Agent Skills Spec",
-      "stars": 27800,
+      "stars": 27832,
       "ecosystems": [
         "agents"
       ]
@@ -12310,7 +12310,7 @@
       "cli": "python scripts/install-to-project.py --skill docs/implementation-status.md",
       "repo": "agentskills/agentskills",
       "repoName": "Agent Skills Spec",
-      "stars": 27800,
+      "stars": 27832,
       "ecosystems": [
         "agents"
       ]
@@ -12327,7 +12327,7 @@
       "cli": "python scripts/install-to-project.py --skill docs/testing/test-strategy.md",
       "repo": "agentskills/agentskills",
       "repoName": "Agent Skills Spec",
-      "stars": 27800,
+      "stars": 27832,
       "ecosystems": [
         "agents",
         "quality"
@@ -12345,7 +12345,7 @@
       "cli": "python scripts/install-to-project.py --skill docs/testing/test-cases.md",
       "repo": "agentskills/agentskills",
       "repoName": "Agent Skills Spec",
-      "stars": 27800,
+      "stars": 27832,
       "ecosystems": [
         "agents",
         "quality"
@@ -12363,7 +12363,7 @@
       "cli": "python scripts/install-to-project.py --skill docs/security/threat-model.md",
       "repo": "agentskills/agentskills",
       "repoName": "Agent Skills Spec",
-      "stars": 27800,
+      "stars": 27832,
       "ecosystems": [
         "agents",
         "quality"
@@ -12381,7 +12381,7 @@
       "cli": "python scripts/install-to-project.py --skill docs/security.md",
       "repo": "agentskills/agentskills",
       "repoName": "Agent Skills Spec",
-      "stars": 27800,
+      "stars": 27832,
       "ecosystems": [
         "agents",
         "quality"
@@ -12399,7 +12399,7 @@
       "cli": "python scripts/install-to-project.py --skill docs/performance.md",
       "repo": "agentskills/agentskills",
       "repoName": "Agent Skills Spec",
-      "stars": 27800,
+      "stars": 27832,
       "ecosystems": [
         "agents",
         "quality"
@@ -12417,7 +12417,7 @@
       "cli": "python scripts/install-to-project.py --skill docs/accessibility.md",
       "repo": "agentskills/agentskills",
       "repoName": "Agent Skills Spec",
-      "stars": 27800,
+      "stars": 27832,
       "ecosystems": [
         "agents"
       ]
@@ -12434,7 +12434,7 @@
       "cli": "python scripts/install-to-project.py --skill docs/reports/",
       "repo": "agentskills/agentskills",
       "repoName": "Agent Skills Spec",
-      "stars": 27800,
+      "stars": 27832,
       "ecosystems": [
         "android",
         "agents",
@@ -12453,7 +12453,7 @@
       "cli": "python scripts/install-to-project.py --skill docs/build-guide.md",
       "repo": "agentskills/agentskills",
       "repoName": "Agent Skills Spec",
-      "stars": 27800,
+      "stars": 27832,
       "ecosystems": [
         "agents"
       ]
@@ -12470,7 +12470,7 @@
       "cli": "python scripts/install-to-project.py --skill docs/environment.md",
       "repo": "agentskills/agentskills",
       "repoName": "Agent Skills Spec",
-      "stars": 27800,
+      "stars": 27832,
       "ecosystems": [
         "agents"
       ]
@@ -12487,7 +12487,7 @@
       "cli": "python scripts/install-to-project.py --skill docs/release-process.md",
       "repo": "agentskills/agentskills",
       "repoName": "Agent Skills Spec",
-      "stars": 27800,
+      "stars": 27832,
       "ecosystems": [
         "agents"
       ]
@@ -12504,7 +12504,7 @@
       "cli": "python scripts/install-to-project.py --skill docs/deployment.md",
       "repo": "agentskills/agentskills",
       "repoName": "Agent Skills Spec",
-      "stars": 27800,
+      "stars": 27832,
       "ecosystems": [
         "agents"
       ]
@@ -12521,7 +12521,7 @@
       "cli": "python scripts/install-to-project.py --skill docs/troubleshooting.md",
       "repo": "agentskills/agentskills",
       "repoName": "Agent Skills Spec",
-      "stars": 27800,
+      "stars": 27832,
       "ecosystems": [
         "agents"
       ]
@@ -12538,7 +12538,7 @@
       "cli": "python scripts/install-to-project.py --skill docs/runbook.md",
       "repo": "agentskills/agentskills",
       "repoName": "Agent Skills Spec",
-      "stars": 27800,
+      "stars": 27832,
       "ecosystems": [
         "agents"
       ]
@@ -12555,7 +12555,7 @@
       "cli": "python scripts/install-to-project.py --skill platform-/-integration-/-privacy-documents",
       "repo": "agentskills/agentskills",
       "repoName": "Agent Skills Spec",
-      "stars": 27800,
+      "stars": 27832,
       "ecosystems": [
         "agents"
       ]
@@ -12572,7 +12572,7 @@
       "cli": "python scripts/install-to-project.py --skill docs/governance/decision.md",
       "repo": "agentskills/agentskills",
       "repoName": "Agent Skills Spec",
-      "stars": 27800,
+      "stars": 27832,
       "ecosystems": [
         "agents"
       ]
@@ -12589,7 +12589,7 @@
       "cli": "python scripts/install-to-project.py --skill docs/architecture/flow.md",
       "repo": "agentskills/agentskills",
       "repoName": "Agent Skills Spec",
-      "stars": 27800,
+      "stars": 27832,
       "ecosystems": [
         "agents"
       ]
@@ -12606,7 +12606,7 @@
       "cli": "python scripts/install-to-project.py --skill organize-the-project-into-a-clear,-predictable-structure-with-documented-module-boundaries.",
       "repo": "agentskills/agentskills",
       "repoName": "Agent Skills Spec",
-      "stars": 27800,
+      "stars": 27832,
       "ecosystems": [
         "agents"
       ]
@@ -12623,7 +12623,7 @@
       "cli": "python scripts/install-to-project.py --skill keep-business/domain-logic-separate-from-ui,-presentation-and-framework-specific-code.",
       "repo": "agentskills/agentskills",
       "repoName": "Agent Skills Spec",
-      "stars": 27800,
+      "stars": 27832,
       "ecosystems": [
         "agents"
       ]
@@ -12640,7 +12640,7 @@
       "cli": "python scripts/install-to-project.py --skill remove-genuinely-unused,-unreachable-and-duplicated-code-after-checking-references,-build-variants-and-generated-code.",
       "repo": "agentskills/agentskills",
       "repoName": "Agent Skills Spec",
-      "stars": 27800,
+      "stars": 27832,
       "ecosystems": [
         "agents"
       ]
@@ -12657,7 +12657,7 @@
       "cli": "python scripts/install-to-project.py --skill use-consistent,-descriptive-naming-for-packages,-modules,-types,-functions,-variables,-resources-and-files.",
       "repo": "agentskills/agentskills",
       "repoName": "Agent Skills Spec",
-      "stars": 27800,
+      "stars": 27832,
       "ecosystems": [
         "agents"
       ]
@@ -12674,7 +12674,7 @@
       "cli": "python scripts/install-to-project.py --skill handle-expected-failures-explicitly;-preserve-useful-context,-avoid-swallowed-exceptions-and-provide-safe-user-facing-fallbacks.",
       "repo": "agentskills/agentskills",
       "repoName": "Agent Skills Spec",
-      "stars": 27800,
+      "stars": 27832,
       "ecosystems": [
         "agents"
       ]
@@ -12691,7 +12691,7 @@
       "cli": "python scripts/install-to-project.py --skill separate-environment-specific-configuration-from-source;-validate-required-values-and-never-commit-secrets.",
       "repo": "agentskills/agentskills",
       "repoName": "Agent Skills Spec",
-      "stars": 27800,
+      "stars": 27832,
       "ecosystems": [
         "agents"
       ]
@@ -12708,7 +12708,7 @@
       "cli": "python scripts/install-to-project.py --skill extract-components-and-utilities-when-reuse-improves-consistency;-avoid-premature-abstraction-and-oversized-shared-modules.",
       "repo": "agentskills/agentskills",
       "repoName": "Agent Skills Spec",
-      "stars": 27800,
+      "stars": 27832,
       "ecosystems": [
         "agents"
       ]
@@ -12725,7 +12725,7 @@
       "cli": "python scripts/install-to-project.py --skill define-state-ownership,-lifecycle,-events,-loading/error/empty-states-and-concurrency-rules-consistently.",
       "repo": "agentskills/agentskills",
       "repoName": "Agent Skills Spec",
-      "stars": 27800,
+      "stars": 27832,
       "ecosystems": [
         "agents"
       ]
@@ -12742,7 +12742,7 @@
       "cli": "python scripts/install-to-project.py --skill document-module-responsibilities,-non-obvious-logic,-public-contracts-and-important-setup/maintenance-workflows.",
       "repo": "agentskills/agentskills",
       "repoName": "Agent Skills Spec",
-      "stars": 27800,
+      "stars": 27832,
       "ecosystems": [
         "agents"
       ]
@@ -12759,7 +12759,7 @@
       "cli": "python scripts/install-to-project.py --skill use-explicit-api-contracts,-versioning-strategy-where-needed,-consistent-error-models,-validation-and-clear-client/server-boundaries.",
       "repo": "agentskills/agentskills",
       "repoName": "Agent Skills Spec",
-      "stars": 27800,
+      "stars": 27832,
       "ecosystems": [
         "agents"
       ]
