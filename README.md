@@ -45,7 +45,7 @@
 
 ## 📊 Top Upstream Skills by Community Stars (Live Sample)
 
-> Synchronized automatically from [**`docs/LIVE-STATS.md`**](docs/LIVE-STATS.md) and [`data/github-metrics.json`](data/github-metrics.json) via `.github/workflows/sync-metrics.yml`.
+> The [nightly telemetry workflow](.github/workflows/telemetry-sync.yml) refreshes [`docs/LIVE-STATS.md`](docs/LIVE-STATS.md) and [`data/github-metrics.json`](data/github-metrics.json) through a pull request.
 
 <!-- START_LIVE_STATS -->
 | Rank | Framework / Repository | Stars | Release | License | Last Active | Live Badge |
