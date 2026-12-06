@@ -33,6 +33,17 @@ jobs:
           python scripts/setup-project-agents.py
           python scripts/verify-lock.py
 
+      - name: Set up Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+
+      - name: Install & Build React Application
+        run: |
+          cd web
+          npm install
+          npm run build
+
       - name: 4. Execute Full Unit Test Suite (33+ Tests)
         run: |
           python -m unittest discover tests "test_*.py" -v
@@ -58,16 +69,3 @@ jobs:
           assert len(skills) >= 228, f'Skill catalog verification failed! Found only {len(skills)}'
           print('[OK] Full catalog threshold satisfied!')
           "
-
-      - name: 7. Set up Node.js & Verify React 19 Build
-        uses: actions/setup-node@v4
-        with:
-          node-version: '22'
-
-      - name: Install & Build React Application
-        run: |
-          cd web
-          npm install
-          npm run build
-
-

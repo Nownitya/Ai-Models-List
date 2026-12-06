@@ -51,6 +51,7 @@ class TestMCPServer(unittest.TestCase):
         self.assertIn("writing-plans", text)
 
     def test_tool_get_skill(self):
+        expected_responses = []
         for category, scoped_name in (
             ("01-core-engineering", "core-writing-plans"),
             ("08-superpowers", "superpowers-writing-plans"),
@@ -59,7 +60,10 @@ class TestMCPServer(unittest.TestCase):
                 skill_file = self.repo_root / "skills" / category / "writing-plans" / "SKILL.md"
                 expected = f"# Skill: /{scoped_name} [{category}]\n\n"
                 expected += skill_file.read_text(encoding="utf-8")
+                expected_responses.append(expected)
                 self.assertEqual(self.call_get_skill(f"/{scoped_name}"), expected)
+
+        self.assertIn(self.call_get_skill("writing-plans"), expected_responses)
 
     def test_tool_get_skill_missing(self):
         self.assertEqual(
