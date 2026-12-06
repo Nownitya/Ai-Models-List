@@ -12,16 +12,24 @@ on:
       - 'AI-Coding-Skills-and-Tools-Matrix.md'
 
 permissions:
-  contents: write
+  contents: read
+
+concurrency:
+  group: telemetry-update
+  cancel-in-progress: false
 
 jobs:
   telemetry-sync:
+    if: github.event_name != 'push' || !startsWith(github.event.head_commit.message, 'chore(telemetry):')
     runs-on: ubuntu-latest
+    timeout-minutes: 25
     steps:
       - name: Checkout repository
         uses: actions/checkout@v4
         with:
           fetch-depth: 0
+          ref: main
+          persist-credentials: false
 
       - name: Set up Python
         uses: actions/setup-python@v5
@@ -53,16 +61,52 @@ jobs:
         run: |
           python scripts/deploy-skilldock.py
 
-      - name: Commit and Push Telemetry Update
+      - name: Publish or Update Telemetry Pull Request
+        shell: bash
+        env:
+          GH_TOKEN: ${{ secrets.TELEMETRY_PR_TOKEN }}
+          TELEMETRY_BRANCH: automation/nightly-telemetry
         run: |
-          git config --global user.name "github-actions[bot]"
-          git config --global user.email "github-actions[bot]@users.noreply.github.com"
-
-          if [ -n "$(git status --porcelain data/ docs/LIVE-STATS.md web/src/data/matrix.json index.html assets/ AI-Coding-Skills-and-Tools-Matrix.md AI-Coding-Skills-and-Tools-Matrix.csv)" ]; then
-            git add data/ docs/LIVE-STATS.md web/src/data/matrix.json index.html assets/ AI-Coding-Skills-and-Tools-Matrix.md AI-Coding-Skills-and-Tools-Matrix.csv
-            git commit -m "chore(telemetry): update upstream stars, releases, and web bundle [skip ci]"
-            git push origin main
-            echo "Telemetry and production bundle successfully updated and pushed."
-          else
-            echo "No telemetry changes detected. Working tree clean."
+          git add -- data/ docs/LIVE-STATS.md web/src/data/matrix.json index.html assets/ AI-Coding-Skills-and-Tools-Matrix.md AI-Coding-Skills-and-Tools-Matrix.csv
+          if git diff --cached --quiet; then
+            echo "No telemetry changes detected."
+            exit 0
           fi
+
+          if [ -z "$GH_TOKEN" ]; then
+            echo "::error::Set TELEMETRY_PR_TOKEN to a repository-scoped credential with Contents and Pull requests write access and Checks read access."
+            exit 1
+          fi
+          gh auth setup-git
+          git -c user.name="github-actions[bot]" \
+              -c user.email="41898282+github-actions[bot]@users.noreply.github.com" \
+              commit -m "chore(telemetry): update metrics and web bundle"
+          branch_ref="refs/heads/$TELEMETRY_BRANCH"
+          previous_head=$(git ls-remote origin "$branch_ref" | cut -f1)
+          git push --force-with-lease="$branch_ref:$previous_head" origin "HEAD:$branch_ref"
+
+          pr=$(gh pr list --base main --head "$TELEMETRY_BRANCH" --state open --json number --jq '.[0].number // empty')
+          if [ -z "$pr" ]; then
+            gh pr create --base main --head "$TELEMETRY_BRANCH" \
+              --title "chore(telemetry): update metrics and web bundle" \
+              --body "Scheduled refresh of upstream metrics and the staged GitHub Pages bundle."
+            pr=$(gh pr view "$TELEMETRY_BRANCH" --json number --jq .number)
+          fi
+
+          head=$(git rev-parse HEAD)
+          check="Dual-Matrix Parity, Skills Quality & Test Pyramid"
+          for attempt in {1..60}; do
+            conclusion=$(gh api "repos/$GITHUB_REPOSITORY/commits/$head/check-runs" \
+              --method GET -f check_name="$check" -f filter=latest \
+              --jq '[.check_runs[] | select(.app.slug == "github-actions")][0].conclusion // empty')
+            case "$conclusion" in
+              success)
+                gh pr merge "$pr" --auto --squash --match-head-commit "$head"
+                exit 0
+                ;;
+              "") sleep 10 ;;
+              *) echo "::error::Telemetry CI concluded $conclusion. See PR #$pr."; exit 1 ;;
+            esac
+          done
+          echo "::error::Timed out waiting for telemetry CI. See PR #$pr."
+          exit 1
