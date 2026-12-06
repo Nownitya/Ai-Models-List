@@ -51,20 +51,36 @@ class TestMCPServer(unittest.TestCase):
         self.assertIn("writing-plans", text)
 
     def test_tool_get_skill(self):
+        for category, scoped_name in (
+            ("01-core-engineering", "core-writing-plans"),
+            ("08-superpowers", "superpowers-writing-plans"),
+        ):
+            with self.subTest(scoped_name=scoped_name):
+                skill_file = self.repo_root / "skills" / category / "writing-plans" / "SKILL.md"
+                expected = f"# Skill: /{scoped_name} [{category}]\n\n"
+                expected += skill_file.read_text(encoding="utf-8")
+                self.assertEqual(self.call_get_skill(f"/{scoped_name}"), expected)
+
+    def test_tool_get_skill_missing(self):
+        self.assertEqual(
+            self.call_get_skill("missing-test-skill"),
+            "Error: Skill 'missing-test-skill' not found in catalog.",
+        )
+
+    def call_get_skill(self, skill_name):
         req = {
             "jsonrpc": "2.0",
             "id": 4,
             "method": "tools/call",
             "params": {
                 "name": "get_skill",
-                "arguments": {"skill_name": "writing-plans"}
+                "arguments": {"skill_name": skill_name}
             }
         }
         res = handle_jsonrpc_request(req, self.server)
-        self.assertFalse(res.get("isError", False))
-        text = res["result"]["content"][0]["text"]
-        self.assertIn("writing-plans", text)
-        self.assertIn("superpowers", text)
+        self.assertNotIn("error", res)
+        self.assertFalse(res["result"].get("isError", False))
+        return res["result"]["content"][0]["text"]
 
     def test_tool_list_presets(self):
         req = {
