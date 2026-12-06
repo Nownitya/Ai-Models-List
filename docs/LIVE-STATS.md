@@ -1,6 +1,6 @@
 # Live Upstream Skills Radar
 
-> **Last Synchronized:** `2026-12-06 14:50:54Z` | **Tracked Repositories:** `153`
+> **Last Synchronized:** `2026-12-06 16:53:52Z` | **Tracked Repositories:** `153`
 
 Real-time tracking of community engagement, release versions, and maintenance activity across all upstream AI coding skill repositories.
 
@@ -9,7 +9,7 @@ Real-time tracking of community engagement, release versions, and maintenance ac
 |  1 | [freeCodeCamp/freeCodeCamp](https://github.com/freeCodeCamp/freeCodeCamp) | **⭐ 460k** | `latest` | `BSD-3-Clause` | 2026-12-05 | ![Stars](https://img.shields.io/github/stars/freeCodeCamp/freeCodeCamp?style=flat&label=stars) |
 |  2 | [mattpocock/skills](https://github.com/mattpocock/skills) | **⭐ 341k** | `v1.3.2` | `MIT` | 2026-12-06 | ![Stars](https://img.shields.io/github/stars/mattpocock/skills?style=flat&label=stars) |
 |  3 | [obra/superpowers](https://github.com/obra/superpowers) | **⭐ 334k** | `v7.0.2` | `MIT` | 2026-11-28 | ![Stars](https://img.shields.io/github/stars/obra/superpowers?style=flat&label=stars) |
-|  4 | [affaan-m/ECC](https://github.com/affaan-m/ECC) | **⭐ 317k** | `v2.2.3` | `MIT` | 2026-12-01 | ![Stars](https://img.shields.io/github/stars/affaan-m/ECC?style=flat&label=stars) |
+|  4 | [affaan-m/ECC](https://github.com/affaan-m/ECC) | **⭐ 318k** | `v2.2.3` | `MIT` | 2026-12-01 | ![Stars](https://img.shields.io/github/stars/affaan-m/ECC?style=flat&label=stars) |
 |  5 | [NousResearch/hermes-agent](https://github.com/NousResearch/hermes-agent) | **⭐ 269k** | `v2026.9.24` | `MIT` | 2026-12-06 | ![Stars](https://img.shields.io/github/stars/NousResearch/hermes-agent?style=flat&label=stars) |
 |  6 | [multica-ai/andrej-karpathy-skills](https://github.com/multica-ai/andrej-karpathy-skills) | **⭐ 239k** | `latest` | `Other` | 2026-04-20 | ![Stars](https://img.shields.io/github/stars/multica-ai/andrej-karpathy-skills?style=flat&label=stars) |
 |  7 | [DietrichGebert/ponytail](https://github.com/DietrichGebert/ponytail) | **⭐ 206k** | `v5.3.3` | `MIT` | 2026-11-22 | ![Stars](https://img.shields.io/github/stars/DietrichGebert/ponytail?style=flat&label=stars) |
@@ -28,19 +28,19 @@ Real-time tracking of community engagement, release versions, and maintenance ac
 | 20 | [Panniantong/Agent-Reach](https://github.com/Panniantong/Agent-Reach) | **⭐ 118k** | `v1.6.1` | `MIT` | 2026-12-04 | ![Stars](https://img.shields.io/github/stars/Panniantong/Agent-Reach?style=flat&label=stars) |
 | 21 | [tt-a1i/archify](https://github.com/tt-a1i/archify) | **⭐ 104k** | `v3.3.5` | `Apache-2.0` | 2026-12-06 | ![Stars](https://img.shields.io/github/stars/tt-a1i/archify?style=flat&label=stars) |
 | 22 | [microsoft/playwright](https://github.com/microsoft/playwright) | **⭐ 102k** | `v1.65.2` | `Apache-2.0` | 2026-12-06 | ![Stars](https://img.shields.io/github/stars/microsoft/playwright?style=flat&label=stars) |
-| 23 | [heygen-com/hyperframes](https://github.com/heygen-com/hyperframes) | **⭐ 96.5k** | `v0.10.15` | `Apache-2.0` | 2026-12-06 | ![Stars](https://img.shields.io/github/stars/heygen-com/hyperframes?style=flat&label=stars) |
+| 23 | [heygen-com/hyperframes](https://github.com/heygen-com/hyperframes) | **⭐ 96.6k** | `v0.10.15` | `Apache-2.0` | 2026-12-06 | ![Stars](https://img.shields.io/github/stars/heygen-com/hyperframes?style=flat&label=stars) |
 | 24 | [Egonex-AI/Understand-Anything](https://github.com/Egonex-AI/Understand-Anything) | **⭐ 95.6k** | `v2.9.8` | `MIT` | 2026-11-25 | ![Stars](https://img.shields.io/github/stars/Egonex-AI/Understand-Anything?style=flat&label=stars) |
 | 25 | [OpenHands/OpenHands](https://github.com/OpenHands/OpenHands) | **⭐ 95.0k** | `v1.49.0` | `MIT` | 2026-12-06 | ![Stars](https://img.shields.io/github/stars/OpenHands/OpenHands?style=flat&label=stars) |
 | 26 | [deepseek-ai/DeepSeek-R1](https://github.com/deepseek-ai/DeepSeek-R1) | **⭐ 92.1k** | `v1.0.0` | `MIT` | 2025-06-27 | ![Stars](https://img.shields.io/github/stars/deepseek-ai/DeepSeek-R1?style=flat&label=stars) |
-| 27 | [pingdotgg/t3code](https://github.com/pingdotgg/t3code) | **⭐ 90.8k** | `v0.1.15-nightly.20261206.5812` | `MIT` | 2026-12-06 | ![Stars](https://img.shields.io/github/stars/pingdotgg/t3code?style=flat&label=stars) |
+| 27 | [pingdotgg/t3code](https://github.com/pingdotgg/t3code) | **⭐ 90.9k** | `v0.1.15-nightly.20261206.5825` | `MIT` | 2026-12-06 | ![Stars](https://img.shields.io/github/stars/pingdotgg/t3code?style=flat&label=stars) |
 | 28 | [cloudflare/security-audit-skill](https://github.com/cloudflare/security-audit-skill) | **⭐ 82.7k** | `latest` | `MIT` | 2026-09-14 | ![Stars](https://img.shields.io/github/stars/cloudflare/security-audit-skill?style=flat&label=stars) |
 | 29 | [unslothai/unsloth](https://github.com/unslothai/unsloth) | **⭐ 81.5k** | `v0.1.929-beta` | `Apache-2.0` | 2026-12-06 | ![Stars](https://img.shields.io/github/stars/unslothai/unsloth?style=flat&label=stars) |
 | 30 | [ComposioHQ/awesome-claude-skills](https://github.com/ComposioHQ/awesome-claude-skills) | **⭐ 81.1k** | `latest` | `Other` | 2026-09-18 | ![Stars](https://img.shields.io/github/stars/ComposioHQ/awesome-claude-skills?style=flat&label=stars) |
-| 31 | [Nutlope/hallmark](https://github.com/Nutlope/hallmark) | **⭐ 67.6k** | `latest` | `MIT` | 2026-11-11 | ![Stars](https://img.shields.io/github/stars/Nutlope/hallmark?style=flat&label=stars) |
+| 31 | [Nutlope/hallmark](https://github.com/Nutlope/hallmark) | **⭐ 67.7k** | `latest` | `MIT` | 2026-11-11 | ![Stars](https://img.shields.io/github/stars/Nutlope/hallmark?style=flat&label=stars) |
 | 32 | [upstash/context7](https://github.com/upstash/context7) | **⭐ 66.0k** | `v1.0.30` | `MIT` | 2026-12-06 | ![Stars](https://img.shields.io/github/stars/upstash/context7?style=flat&label=stars) |
 | 33 | [coreyhaines31/marketingskills](https://github.com/coreyhaines31/marketingskills) | **⭐ 64.7k** | `v2.14.31` | `MIT` | 2026-12-06 | ![Stars](https://img.shields.io/github/stars/coreyhaines31/marketingskills?style=flat&label=stars) |
 | 34 | [emilkowalski/skills](https://github.com/emilkowalski/skills) | **⭐ 63.2k** | `latest` | `MIT` | 2026-12-02 | ![Stars](https://img.shields.io/github/stars/emilkowalski/skills?style=flat&label=stars) |
-| 35 | [tashfeenahmed/freellmapi](https://github.com/tashfeenahmed/freellmapi) | **⭐ 62.8k** | `v0.16.67` | `MIT` | 2026-12-06 | ![Stars](https://img.shields.io/github/stars/tashfeenahmed/freellmapi?style=flat&label=stars) |
+| 35 | [tashfeenahmed/freellmapi](https://github.com/tashfeenahmed/freellmapi) | **⭐ 62.9k** | `v0.16.67` | `MIT` | 2026-12-06 | ![Stars](https://img.shields.io/github/stars/tashfeenahmed/freellmapi?style=flat&label=stars) |
 | 36 | [MemPalace/mempalace](https://github.com/MemPalace/mempalace) | **⭐ 60.8k** | `v3.12.0` | `MIT` | 2026-12-06 | ![Stars](https://img.shields.io/github/stars/MemPalace/mempalace?style=flat&label=stars) |
 | 37 | [obsidianmd/obsidian-skills](https://github.com/obsidianmd/obsidian-skills) | **⭐ 56.7k** | `1.2.3` | `MIT` | 2026-11-26 | ![Stars](https://img.shields.io/github/stars/obsidianmd/obsidian-skills?style=flat&label=stars) |
 | 38 | [vercel-labs/agent-browser](https://github.com/vercel-labs/agent-browser) | **⭐ 55.7k** | `v0.45.0` | `Apache-2.0` | 2026-12-06 | ![Stars](https://img.shields.io/github/stars/vercel-labs/agent-browser?style=flat&label=stars) |
@@ -61,13 +61,13 @@ Real-time tracking of community engagement, release versions, and maintenance ac
 | 53 | [huggingface/smolagents](https://github.com/huggingface/smolagents) | **⭐ 30.7k** | `v1.26.0` | `Apache-2.0` | 2026-12-06 | ![Stars](https://img.shields.io/github/stars/huggingface/smolagents?style=flat&label=stars) |
 | 54 | [wheresryan22/anatomy](https://github.com/wheresryan22/anatomy) | **⭐ 30.6k** | `v1.1.0` | `MIT` | 2026-10-18 | ![Stars](https://img.shields.io/github/stars/wheresryan22/anatomy?style=flat&label=stars) |
 | 55 | [greptileai/claude-plugin](https://github.com/greptileai/claude-plugin) | **⭐ 29.8k** | `v1.1.2` | `MIT` | 2026-11-08 | ![Stars](https://img.shields.io/github/stars/greptileai/claude-plugin?style=flat&label=stars) |
-| 56 | [NVIDIA/SkillSpector](https://github.com/NVIDIA/SkillSpector) | **⭐ 28.9k** | `v2.13.9` | `Apache-2.0` | 2026-12-04 | ![Stars](https://img.shields.io/github/stars/NVIDIA/SkillSpector?style=flat&label=stars) |
+| 56 | [NVIDIA/SkillSpector](https://github.com/NVIDIA/SkillSpector) | **⭐ 29.0k** | `v2.13.9` | `Apache-2.0` | 2026-12-04 | ![Stars](https://img.shields.io/github/stars/NVIDIA/SkillSpector?style=flat&label=stars) |
 | 57 | [vercel/ai](https://github.com/vercel/ai) | **⭐ 28.4k** | `vundefined` | `Other` | 2026-12-06 | ![Stars](https://img.shields.io/github/stars/vercel/ai?style=flat&label=stars) |
 | 58 | [vercel-labs/agent-desktop](https://github.com/vercel-labs/agent-desktop) | **⭐ 28.3k** | `v1.4.0` | `Apache-2.0` | 2026-12-05 | ![Stars](https://img.shields.io/github/stars/vercel-labs/agent-desktop?style=flat&label=stars) |
 | 59 | [agentskills/agentskills](https://github.com/agentskills/agentskills) | **⭐ 27.9k** | `latest` | `Apache-2.0` | 2026-11-04 | ![Stars](https://img.shields.io/github/stars/agentskills/agentskills?style=flat&label=stars) |
 | 60 | [google-research/harness2](https://github.com/google-research/harness2) | **⭐ 27.3k** | `latest` | `Apache-2.0` | 2026-11-02 | ![Stars](https://img.shields.io/github/stars/google-research/harness2?style=flat&label=stars) |
 | 61 | [heydamir/unslop](https://github.com/heydamir/unslop) | **⭐ 26.8k** | `latest` | `CC-BY-4.0` | 2026-12-04 | ![Stars](https://img.shields.io/github/stars/heydamir/unslop?style=flat&label=stars) |
-| 62 | [EveryInc/compound-engineering-plugin](https://github.com/EveryInc/compound-engineering-plugin) | **⭐ 26.3k** | `v2.42.0` | `MIT` | 2026-12-06 | ![Stars](https://img.shields.io/github/stars/EveryInc/compound-engineering-plugin?style=flat&label=stars) |
+| 62 | [EveryInc/compound-engineering-plugin](https://github.com/EveryInc/compound-engineering-plugin) | **⭐ 26.4k** | `v2.42.0` | `MIT` | 2026-12-06 | ![Stars](https://img.shields.io/github/stars/EveryInc/compound-engineering-plugin?style=flat&label=stars) |
 | 63 | [lemomo-ai/lemo-opuscar](https://github.com/lemomo-ai/lemo-opuscar) | **⭐ 26.2k** | `web` | `Other` | 2026-11-26 | ![Stars](https://img.shields.io/github/stars/lemomo-ai/lemo-opuscar?style=flat&label=stars) |
 | 64 | [google/skills](https://github.com/google/skills) | **⭐ 25.7k** | `latest` | `Apache-2.0` | 2026-12-06 | ![Stars](https://img.shields.io/github/stars/google/skills?style=flat&label=stars) |
 | 65 | [datadog-labs/claude-code-plugin](https://github.com/datadog-labs/claude-code-plugin) | **⭐ 24.5k** | `v1.0.4` | `Apache-2.0` | 2026-11-07 | ![Stars](https://img.shields.io/github/stars/datadog-labs/claude-code-plugin?style=flat&label=stars) |
@@ -84,7 +84,7 @@ Real-time tracking of community engagement, release versions, and maintenance ac
 | 76 | [google-labs-code/stitch-skills](https://github.com/google-labs-code/stitch-skills) | **⭐ 16.9k** | `v1.0` | `Apache-2.0` | 2026-12-05 | ![Stars](https://img.shields.io/github/stars/google-labs-code/stitch-skills?style=flat&label=stars) |
 | 77 | [astronomer/agents](https://github.com/astronomer/agents) | **⭐ 16.2k** | `v0.8.2` | `Apache-2.0` | 2026-11-08 | ![Stars](https://img.shields.io/github/stars/astronomer/agents?style=flat&label=stars) |
 | 78 | [microsoft/playwright-cli](https://github.com/microsoft/playwright-cli) | **⭐ 15.2k** | `v0.180.0` | `Apache-2.0` | 2026-11-11 | ![Stars](https://img.shields.io/github/stars/microsoft/playwright-cli?style=flat&label=stars) |
-| 79 | [jakubkrehel/skills](https://github.com/jakubkrehel/skills) | **⭐ 13.7k** | `latest` | `MIT` | 2026-11-19 | ![Stars](https://img.shields.io/github/stars/jakubkrehel/skills?style=flat&label=stars) |
+| 79 | [jakubkrehel/skills](https://github.com/jakubkrehel/skills) | **⭐ 13.7k** | `latest` | `MIT` | 2026-12-06 | ![Stars](https://img.shields.io/github/stars/jakubkrehel/skills?style=flat&label=stars) |
 | 80 | [gamedev-skills/awesome-gamedev-agent-skills](https://github.com/gamedev-skills/awesome-gamedev-agent-skills) | **⭐ 13.6k** | `v2.0.0` | `Apache-2.0` | 2026-12-04 | ![Stars](https://img.shields.io/github/stars/gamedev-skills/awesome-gamedev-agent-skills?style=flat&label=stars) |
 | 81 | [GoogleChrome/modern-web-guidance-src](https://github.com/GoogleChrome/modern-web-guidance-src) | **⭐ 12.7k** | `v1.0.3` | `Apache-2.0` | 2026-12-06 | ![Stars](https://img.shields.io/github/stars/GoogleChrome/modern-web-guidance-src?style=flat&label=stars) |
 | 82 | [open-gsd/gsd-core](https://github.com/open-gsd/gsd-core) | **⭐ 12.1k** | `v1.24.0` | `MIT` | 2026-12-06 | ![Stars](https://img.shields.io/github/stars/open-gsd/gsd-core?style=flat&label=stars) |
@@ -115,9 +115,9 @@ Real-time tracking of community engagement, release versions, and maintenance ac
 | 107 | [jeremylongshore/tons-of-skills-marketplace](https://github.com/jeremylongshore/tons-of-skills-marketplace) | **⭐ 3.0k** | `v4.33.0` | `MIT` | 2026-12-06 | ![Stars](https://img.shields.io/github/stars/jeremylongshore/tons-of-skills-marketplace?style=flat&label=stars) |
 | 108 | [typesafe-ai/skills](https://github.com/typesafe-ai/skills) | **⭐ 2.9k** | `v0.6.2` | `MIT` | 2026-10-23 | ![Stars](https://img.shields.io/github/stars/typesafe-ai/skills?style=flat&label=stars) |
 | 109 | [jaywcjlove/github-rank](https://github.com/jaywcjlove/github-rank) | **⭐ 2.3k** | `v26.12.1` | `MIT` | 2026-12-01 | ![Stars](https://img.shields.io/github/stars/jaywcjlove/github-rank?style=flat&label=stars) |
-| 110 | [google-ai-edge/LiteRT-LM](https://github.com/google-ai-edge/LiteRT-LM) | **⭐ 2.2k** | `v0.5.1` | `Apache-2.0` | 2026-11-14 | ![Stars](https://img.shields.io/github/stars/google-ai-edge/LiteRT-LM?style=flat&label=stars) |
+| 110 | [higgsfield-ai/skills](https://github.com/higgsfield-ai/skills) | **⭐ 2.1k** | `latest` | `MIT` | 2026-12-06 | ![Stars](https://img.shields.io/github/stars/higgsfield-ai/skills?style=flat&label=stars) |
 | 111 | [google-ai-edge/LiteRT-LM](https://github.com/google-ai-edge/LiteRT-LM) | **⭐ 2.2k** | `v0.5.1` | `Apache-2.0` | 2026-11-14 | ![Stars](https://img.shields.io/github/stars/google-ai-edge/LiteRT-LM?style=flat&label=stars) |
-| 112 | [higgsfield-ai/skills](https://github.com/higgsfield-ai/skills) | **⭐ 2.1k** | `latest` | `MIT` | 2026-12-06 | ![Stars](https://img.shields.io/github/stars/higgsfield-ai/skills?style=flat&label=stars) |
+| 112 | [google-ai-edge/LiteRT-LM](https://github.com/google-ai-edge/LiteRT-LM) | **⭐ 2.2k** | `v0.5.1` | `Apache-2.0` | 2026-11-14 | ![Stars](https://img.shields.io/github/stars/google-ai-edge/LiteRT-LM?style=flat&label=stars) |
 | 113 | [stripe/ai](https://github.com/stripe/ai) | **⭐ 2.1k** | `ai-packages-final` | `MIT` | 2026-12-04 | ![Stars](https://img.shields.io/github/stars/stripe/ai?style=flat&label=stars) |
 | 114 | [mcollina/skills](https://github.com/mcollina/skills) | **⭐ 2.0k** | `latest` | `MIT` | 2026-11-16 | ![Stars](https://img.shields.io/github/stars/mcollina/skills?style=flat&label=stars) |
 | 115 | [pypa/packaging](https://github.com/pypa/packaging) | **⭐ 1.9k** | `24.2` | `Apache-2.0 / BSD-2-Clause` | 2026-11-08 | ![Stars](https://img.shields.io/github/stars/pypa/packaging?style=flat&label=stars) |
@@ -130,8 +130,8 @@ Real-time tracking of community engagement, release versions, and maintenance ac
 | 122 | [binance/binance-skills-hub](https://github.com/binance/binance-skills-hub) | **⭐ 1.2k** | `latest` | `Other` | 2026-12-04 | ![Stars](https://img.shields.io/github/stars/binance/binance-skills-hub?style=flat&label=stars) |
 | 123 | [atlassian/atlassian-mcp-server](https://github.com/atlassian/atlassian-mcp-server) | **⭐ 1.2k** | `latest` | `Apache-2.0` | 2026-12-01 | ![Stars](https://img.shields.io/github/stars/atlassian/atlassian-mcp-server?style=flat&label=stars) |
 | 124 | [Kotlin/kotlin-agent-skills](https://github.com/Kotlin/kotlin-agent-skills) | **⭐ 1.2k** | `latest` | `Apache-2.0` | 2026-12-03 | ![Stars](https://img.shields.io/github/stars/Kotlin/kotlin-agent-skills?style=flat&label=stars) |
-| 125 | [TIGER-AI-Lab/WebsiteBench](https://github.com/TIGER-AI-Lab/WebsiteBench) | **⭐ 968** | `latest` | `Apache-2.0` | 2026-11-17 | ![Stars](https://img.shields.io/github/stars/TIGER-AI-Lab/WebsiteBench?style=flat&label=stars) |
-| 126 | [stripe/link-cli](https://github.com/stripe/link-cli) | **⭐ 933** | `@stripe/link-sdk@3.3.1` | `MIT` | 2026-12-04 | ![Stars](https://img.shields.io/github/stars/stripe/link-cli?style=flat&label=stars) |
+| 125 | [TIGER-AI-Lab/WebsiteBench](https://github.com/TIGER-AI-Lab/WebsiteBench) | **⭐ 972** | `latest` | `Apache-2.0` | 2026-11-17 | ![Stars](https://img.shields.io/github/stars/TIGER-AI-Lab/WebsiteBench?style=flat&label=stars) |
+| 126 | [stripe/link-cli](https://github.com/stripe/link-cli) | **⭐ 934** | `@stripe/link-sdk@3.3.1` | `MIT` | 2026-12-04 | ![Stars](https://img.shields.io/github/stars/stripe/link-cli?style=flat&label=stars) |
 | 127 | [firecrawl/cli](https://github.com/firecrawl/cli) | **⭐ 710** | `v1.30.0` | `Other` | 2026-12-04 | ![Stars](https://img.shields.io/github/stars/firecrawl/cli?style=flat&label=stars) |
 | 128 | [elevenlabs/skills](https://github.com/elevenlabs/skills) | **⭐ 612** | `latest` | `MIT` | 2026-12-04 | ![Stars](https://img.shields.io/github/stars/elevenlabs/skills?style=flat&label=stars) |
 | 129 | [solana-foundation/solana-dev-skill](https://github.com/solana-foundation/solana-dev-skill) | **⭐ 600** | `v2.9.0` | `MIT` | 2026-12-03 | ![Stars](https://img.shields.io/github/stars/solana-foundation/solana-dev-skill?style=flat&label=stars) |
