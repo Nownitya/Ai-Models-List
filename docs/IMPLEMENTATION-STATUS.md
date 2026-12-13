@@ -2,6 +2,8 @@
 
 Truthful tracking of features, files, and deliverables across the repository and Obsidian vault.
 
+The MCP telemetry test reads a fixed metrics fixture and checks the parsed JSON response. This fixes the stale star-count assertion exposed by GitHub Actions run 48997960003. All eight MCP tests passed on a clean checkout of the proposed change.
+
 | Deliverable | Priority | Status | Evidence / Location |
 | :--- | :--- | :--- | :--- |
 | **Automated Nightly GitHub Telemetry & Star Freshness Engine (Wave 3)** | P1 | Verified | Configured [`.github/workflows/telemetry-sync.yml`](file:///d:/Codes/Antigravity/Project4/Ai-Models-List/.github/workflows/telemetry-sync.yml) running nightly at 02:00 UTC and on workflow dispatch. Automatically queries GitHub API for live stars, forks, and releases, updates `data/github-metrics.json`, syncs Markdown and CSV matrices via `sync-matrix.py`, exports `web/src/data/matrix.json`, and rebuilds/stages GitHub Pages bundle via `deploy-skilldock.py`. Authored unit test suite in [`tests/test_telemetry_sync.py`](file:///d:/Codes/Antigravity/Project4/Ai-Models-List/tests/test_telemetry_sync.py) (95/95 unit tests green). |
