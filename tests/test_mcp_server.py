@@ -1,6 +1,7 @@
 import unittest
 import json
 from pathlib import Path
+from tempfile import TemporaryDirectory
 from scripts.mcp_server import MCPServer, handle_jsonrpc_request
 
 class TestMCPServer(unittest.TestCase):
@@ -106,19 +107,27 @@ class TestMCPServer(unittest.TestCase):
         self.assertIn("testing", text)
 
     def test_tool_get_upstream_metrics(self):
+        repo = "agentskills/agentskills"
+        metrics = {"repo": repo, "stars": 28082}
         req = {
             "jsonrpc": "2.0",
             "id": 6,
             "method": "tools/call",
             "params": {
                 "name": "get_upstream_metrics",
-                "arguments": {"repo": "agentskills/agentskills"}
+                "arguments": {"repo": repo}
             }
         }
-        res = handle_jsonrpc_request(req, self.server)
+        with TemporaryDirectory() as repo_dir:
+            server = MCPServer(repo_root=Path(repo_dir))
+            server.metrics_file.parent.mkdir()
+            server.metrics_file.write_text(
+                json.dumps({"repositories": {repo: metrics}}), encoding="utf-8"
+            )
+            res = handle_jsonrpc_request(req, server)
+
         text = res["result"]["content"][0]["text"]
-        self.assertIn("agentskills/agentskills", text)
-        self.assertIn("27", text)
+        self.assertEqual(json.loads(text), metrics)
 
     def test_resources_list_and_read(self):
         # List
